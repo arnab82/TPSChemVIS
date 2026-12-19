@@ -1,0 +1,495 @@
+[driver_cmf] loading integrals from /tmp/claude-0/s/114072053949/scratchpad/h6.qcproj/active_space/h0.npy
+[driver_cmf] running cmf_oo_newton (Newton solver)
+ Solve OO-CMF with newton
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCISolver'>
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.26870861
+ MOCluster   2 E = -2.60219274
+ MOCluster   3 E = -2.25741128
+ CMF-CI Curr: Elec  -5.37248460 Total  -2.81479475
+ CMF-CI Energy:  -2.81479475 | Change: RDM: 2.9e+00 Energy -2.8e+00
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.25876437
+ MOCluster   2 E = -2.61209200
+ MOCluster   3 E = -2.25813558
+ CMF-CI Curr: Elec  -5.39407195 Total  -2.83638210
+ CMF-CI Energy:  -2.83638210 | Change: RDM: 2.2e-01 Energy -2.2e-02
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 3
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.25814126
+ MOCluster   2 E = -2.61209204
+ MOCluster   3 E = -2.25813992
+ CMF-CI Curr: Elec  -5.39408252 Total  -2.83639266
+ CMF-CI Energy:  -2.83639266 | Change: RDM: 4.4e-03 Energy -1.1e-05
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 4
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.25813994
+ MOCluster   2 E = -2.61209204
+ MOCluster   3 E = -2.25813993
+ CMF-CI Curr: Elec  -5.39408252 Total  -2.83639266
+ CMF-CI Energy:  -2.83639266 | Change: RDM: 9.1e-06 Energy -4.6e-11
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 5
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.25813993
+ MOCluster   2 E = -2.61209204
+ MOCluster   3 E = -2.25813993
+ CMF-CI Curr: Elec  -5.39408252 Total  -2.83639266
+ CMF-CI Energy:  -2.83639266 | Change: RDM: 3.6e-08 Energy -1.3e-15
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 6
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.25813993
+ MOCluster   2 E = -2.61209204
+ MOCluster   3 E = -2.25813993
+ CMF-CI Curr: Elec  -5.39408252 Total  -2.83639266
+ CMF-CI Energy:  -2.83639266 | Change: RDM: 1.1e-10 Energy -1.8e-15
+
+*CMF-CI: Elec  -5.39408252 Total  -2.83639266
+ Energy per Iteration:
+ Elec:  -5.37248460 Total:  -2.81479475
+ Elec:  -5.39407195 Total:  -2.83638210
+ Elec:  -5.39408252 Total:  -2.83639266
+ Elec:  -5.39408252 Total:  -2.83639266
+ Elec:  -5.39408252 Total:  -2.83639266
+ Elec:  -5.39408252 Total:  -2.83639266
+ Step:    1 E:  -2.836392664845 G:     2.65e-01 step_size:     2.15e-01 
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23603535
+ MOCluster   2 E = -2.60685918
+ MOCluster   3 E = -2.23602804
+ CMF-CI Curr: Elec  -5.42196399 Total  -2.86427414
+ CMF-CI Energy:  -2.86427414 | Change: RDM: 3.9e-01 Energy -2.9e+00
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23602533
+ MOCluster   2 E = -2.60686069
+ MOCluster   3 E = -2.23602536
+ CMF-CI Curr: Elec  -5.42196400 Total  -2.86427415
+ CMF-CI Energy:  -2.86427415 | Change: RDM: 1.6e-04 Energy -5.7e-09
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 3
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23602535
+ MOCluster   2 E = -2.60686069
+ MOCluster   3 E = -2.23602536
+ CMF-CI Curr: Elec  -5.42196400 Total  -2.86427415
+ CMF-CI Energy:  -2.86427415 | Change: RDM: 5.9e-07 Energy -2.1e-13
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 4
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23602536
+ MOCluster   2 E = -2.60686069
+ MOCluster   3 E = -2.23602536
+ CMF-CI Curr: Elec  -5.42196400 Total  -2.86427415
+ CMF-CI Energy:  -2.86427415 | Change: RDM: 1.7e-08 Energy -2.2e-15
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 5
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23602536
+ MOCluster   2 E = -2.60686069
+ MOCluster   3 E = -2.23602536
+ CMF-CI Curr: Elec  -5.42196400 Total  -2.86427415
+ CMF-CI Energy:  -2.86427415 | Change: RDM: 3.7e-11 Energy 5.3e-15
+
+*CMF-CI: Elec  -5.42196400 Total  -2.86427415
+ Energy per Iteration:
+ Elec:  -5.42196399 Total:  -2.86427414
+ Elec:  -5.42196400 Total:  -2.86427415
+ Elec:  -5.42196400 Total:  -2.86427415
+ Elec:  -5.42196400 Total:  -2.86427415
+ Elec:  -5.42196400 Total:  -2.86427415
+ Step:    2 E:  -2.864274145065 G:     1.63e-02 step_size:     1.30e-02 
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23677619
+ MOCluster   2 E = -2.60704243
+ MOCluster   3 E = -2.23677586
+ CMF-CI Curr: Elec  -5.42207319 Total  -2.86438334
+ CMF-CI Energy:  -2.86438334 | Change: RDM: 1.7e-02 Energy -2.9e+00
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23677620
+ MOCluster   2 E = -2.60704238
+ MOCluster   3 E = -2.23677622
+ CMF-CI Curr: Elec  -5.42207319 Total  -2.86438334
+ CMF-CI Energy:  -2.86438334 | Change: RDM: 8.8e-06 Energy -2.5e-11
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 3
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23677622
+ MOCluster   2 E = -2.60704238
+ MOCluster   3 E = -2.23677622
+ CMF-CI Curr: Elec  -5.42207319 Total  -2.86438334
+ CMF-CI Energy:  -2.86438334 | Change: RDM: 1.8e-07 Energy -2.0e-14
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 4
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23677622
+ MOCluster   2 E = -2.60704238
+ MOCluster   3 E = -2.23677622
+ CMF-CI Curr: Elec  -5.42207319 Total  -2.86438334
+ CMF-CI Energy:  -2.86438334 | Change: RDM: 2.2e-09 Energy -8.9e-16
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 5
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23677622
+ MOCluster   2 E = -2.60704238
+ MOCluster   3 E = -2.23677622
+ CMF-CI Curr: Elec  -5.42207319 Total  -2.86438334
+ CMF-CI Energy:  -2.86438334 | Change: RDM: 4.1e-12 Energy 0.0e+00
+
+*CMF-CI: Elec  -5.42207319 Total  -2.86438334
+ Energy per Iteration:
+ Elec:  -5.42207319 Total:  -2.86438334
+ Elec:  -5.42207319 Total:  -2.86438334
+ Elec:  -5.42207319 Total:  -2.86438334
+ Elec:  -5.42207319 Total:  -2.86438334
+ Elec:  -5.42207319 Total:  -2.86438334
+ Step:    3 E:  -2.864383341269 G:     8.77e-04 step_size:     8.44e-04 
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680892
+ MOCluster   2 E = -2.60703546
+ MOCluster   3 E = -2.23680884
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 7.0e-04 Energy -2.9e+00
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680884
+ MOCluster   2 E = -2.60703547
+ MOCluster   3 E = -2.23680884
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 1.1e-06 Energy -3.2e-13
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 3
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680884
+ MOCluster   2 E = -2.60703547
+ MOCluster   3 E = -2.23680884
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 8.4e-09 Energy -1.8e-15
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 4
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680884
+ MOCluster   2 E = -2.60703547
+ MOCluster   3 E = -2.23680884
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 3.5e-11 Energy 1.3e-15
+
+*CMF-CI: Elec  -5.42207359 Total  -2.86438374
+ Energy per Iteration:
+ Elec:  -5.42207359 Total:  -2.86438374
+ Elec:  -5.42207359 Total:  -2.86438374
+ Elec:  -5.42207359 Total:  -2.86438374
+ Elec:  -5.42207359 Total:  -2.86438374
+ Step:    4 E:  -2.864383735621 G:     7.44e-05 step_size:     7.72e-05 
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680982
+ MOCluster   2 E = -2.60703338
+ MOCluster   3 E = -2.23680981
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 5.1e-05 Energy -2.9e+00
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680981
+ MOCluster   2 E = -2.60703338
+ MOCluster   3 E = -2.23680981
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 1.3e-07 Energy -1.8e-15
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 3
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680981
+ MOCluster   2 E = -2.60703338
+ MOCluster   3 E = -2.23680981
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 7.6e-10 Energy -2.2e-15
+
+*CMF-CI: Elec  -5.42207359 Total  -2.86438374
+ Energy per Iteration:
+ Elec:  -5.42207359 Total:  -2.86438374
+ Elec:  -5.42207359 Total:  -2.86438374
+ Elec:  -5.42207359 Total:  -2.86438374
+ Step:    5 E:  -2.864383738799 G:     8.37e-06 step_size:     8.49e-06 
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680980
+ MOCluster   2 E = -2.60703307
+ MOCluster   3 E = -2.23680980
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 6.3e-06 Energy -2.9e+00
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680980
+ MOCluster   2 E = -2.60703307
+ MOCluster   3 E = -2.23680980
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 1.6e-08 Energy -3.1e-15
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 3
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680980
+ MOCluster   2 E = -2.60703307
+ MOCluster   3 E = -2.23680980
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 7.9e-11 Energy 1.8e-15
+
+*CMF-CI: Elec  -5.42207359 Total  -2.86438374
+ Energy per Iteration:
+ Elec:  -5.42207359 Total:  -2.86438374
+ Elec:  -5.42207359 Total:  -2.86438374
+ Elec:  -5.42207359 Total:  -2.86438374
+ Step:    6 E:  -2.864383738838 G:     9.85e-07 step_size:     9.81e-07 
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680979
+ MOCluster   2 E = -2.60703304
+ MOCluster   3 E = -2.23680979
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 7.9e-07 Energy -2.9e+00
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680979
+ MOCluster   2 E = -2.60703304
+ MOCluster   3 E = -2.23680979
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 1.9e-09 Energy 2.2e-15
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 3
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680979
+ MOCluster   2 E = -2.60703304
+ MOCluster   3 E = -2.23680979
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 8.8e-12 Energy -2.7e-15
+
+*CMF-CI: Elec  -5.42207359 Total  -2.86438374
+ Energy per Iteration:
+ Elec:  -5.42207359 Total:  -2.86438374
+ Elec:  -5.42207359 Total:  -2.86438374
+ Elec:  -5.42207359 Total:  -2.86438374
+ Step:    7 E:  -2.864383738839 G:     1.16e-07 step_size:     1.15e-07 
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680979
+ MOCluster   2 E = -2.60703303
+ MOCluster   3 E = -2.23680979
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 9.6e-08 Energy -2.9e+00
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680979
+ MOCluster   2 E = -2.60703303
+ MOCluster   3 E = -2.23680979
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 2.3e-10 Energy -2.2e-15
+
+*CMF-CI: Elec  -5.42207359 Total  -2.86438374
+ Energy per Iteration:
+ Elec:  -5.42207359 Total:  -2.86438374
+ Elec:  -5.42207359 Total:  -2.86438374
+ Step:    8 E:  -2.864383738839 G:     1.37e-08 step_size:     1.34e-08 
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680979
+ MOCluster   2 E = -2.60703303
+ MOCluster   3 E = -2.23680979
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 1.1e-08 Energy -2.9e+00
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ FCIAnsatz:: #Orbs = 2   #α = 1  #β = 1  Dimension: 4        
+ MOCluster   1 E = -2.23680979
+ MOCluster   2 E = -2.60703303
+ MOCluster   3 E = -2.23680979
+ CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 2.7e-11 Energy -4.4e-16
+
+*CMF-CI: Elec  -5.42207359 Total  -2.86438374
+ Energy per Iteration:
+ Elec:  -5.42207359 Total:  -2.86438374
+ Elec:  -5.42207359 Total:  -2.86438374
+ Step:    9 E:  -2.864383738839 G:     1.61e-09   
+[driver_cmf] E(CMF) = -2.8643837388 Ha
+[driver_cmf] done

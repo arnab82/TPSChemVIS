@@ -1,0 +1,413 @@
+{
+ "slug": "h6",
+ "title": "H₆ chain",
+ "subtitle": "Six H atoms, 1.8 Å apart · three H₂ clusters",
+ "blurb": "A stretched hydrogen chain is the textbook strongly correlated system: RHF misses most of the bond-breaking correlation, while three two-orbital clusters capture it almost entirely at the CMF level.",
+ "tags": [
+  "STO-3G",
+  "RHF",
+  "SPADE · 3 clusters",
+  "6e, 6o"
+ ],
+ "molecule": {
+  "natoms": 6,
+  "formula": "H6",
+  "basis": "sto-3g",
+  "charge": 0,
+  "spin": 0,
+  "nelec": [
+   3,
+   3
+  ],
+  "nao": 6,
+  "nmo": 6,
+  "method": null
+ },
+ "h0": 2.5576898527800007,
+ "e_scf": -2.5064402766656504,
+ "e_cmf": -2.8643837388,
+ "e_fci": -2.8875693764357826,
+ "active": {
+  "n_orb": 6,
+  "n_elec": 6
+ },
+ "clusters": [
+  {
+   "id": 1,
+   "name": "H1H2",
+   "atoms": [
+    0,
+    1
+   ],
+   "ao_types": [],
+   "orbitals": [
+    1,
+    2
+   ],
+   "fspace": [
+    1,
+    1
+   ],
+   "molden": "cluster_1_H1H2.molden"
+  },
+  {
+   "id": 2,
+   "name": "H3H4",
+   "atoms": [
+    2,
+    3
+   ],
+   "ao_types": [],
+   "orbitals": [
+    3,
+    4
+   ],
+   "fspace": [
+    1,
+    1
+   ],
+   "molden": "cluster_2_H3H4.molden"
+  },
+  {
+   "id": 3,
+   "name": "H5H6",
+   "atoms": [
+    4,
+    5
+   ],
+   "ao_types": [],
+   "orbitals": [
+    5,
+    6
+   ],
+   "fspace": [
+    1,
+    1
+   ],
+   "molden": "cluster_3_H5H6.molden"
+  }
+ ],
+ "cmf": {
+  "e_cmf": -2.8643837388,
+  "steps": [
+   {
+    "step": 1,
+    "e": -2.836392664845,
+    "g": 0.265
+   },
+   {
+    "step": 2,
+    "e": -2.864274145065,
+    "g": 0.0163
+   },
+   {
+    "step": 3,
+    "e": -2.864383341269,
+    "g": 0.000877
+   },
+   {
+    "step": 4,
+    "e": -2.864383735621,
+    "g": 7.44e-05
+   },
+   {
+    "step": 5,
+    "e": -2.864383738799,
+    "g": 8.37e-06
+   },
+   {
+    "step": 6,
+    "e": -2.864383738838,
+    "g": 9.85e-07
+   },
+   {
+    "step": 7,
+    "e": -2.864383738839,
+    "g": 1.16e-07
+   },
+   {
+    "step": 8,
+    "e": -2.864383738839,
+    "g": 1.37e-08
+   },
+   {
+    "step": 9,
+    "e": -2.864383738839,
+    "g": 1.61e-09
+   }
+  ],
+  "cluster_e": {
+   "1": -2.23680979,
+   "2": -2.60703303,
+   "3": -2.23680979
+  }
+ },
+ "tpsci": {
+  "iterations": [
+   {
+    "roots": [
+     {
+      "e": -2.8643837372199994,
+      "s2": 0.0
+     }
+    ],
+    "dim": 1,
+    "e_pt2_total": [
+     -2.875594987219999
+    ]
+   },
+   {
+    "roots": [
+     {
+      "e": -2.8849106672199993,
+      "s2": 0.0
+     }
+    ],
+    "dim": 63,
+    "e_pt2_total": [
+     -2.885988257219999
+    ]
+   },
+   {
+    "roots": [
+     {
+      "e": -2.8871930772199996,
+      "s2": 0.00012382
+     }
+    ],
+    "dim": 183,
+    "e_pt2_total": [
+     -2.8874456172199996
+    ]
+   },
+   {
+    "roots": [
+     {
+      "e": -2.8875455872199995,
+      "s2": 0.0
+     }
+    ],
+    "dim": 216,
+    "e_pt2_total": [
+     -2.887564817219999
+    ]
+   },
+   {
+    "roots": [
+     {
+      "e": -2.8875543672199995,
+      "s2": 1.095e-05
+     }
+    ],
+    "dim": 222,
+    "e_pt2_total": [
+     -2.8875679172199997
+    ]
+   },
+   {
+    "roots": [
+     {
+      "e": -2.8875543672199995,
+      "s2": 1.095e-05
+     }
+    ],
+    "dim": 222,
+    "e_pt2_total": [
+     -2.8875679172199997
+    ]
+   }
+  ],
+  "roots": [
+   {
+    "e_tpsci": -2.887554369389156,
+    "e_tpsci_pt2": -2.887568762327136,
+    "s2": 1.0945443685917387e-05,
+    "s": 0.0
+   }
+  ],
+  "final_dim": 222
+ },
+ "orbitals": [
+  {
+   "i": 1,
+   "e": -0.36795082775041593,
+   "occ": 2.0
+  },
+  {
+   "i": 2,
+   "e": -0.31550463914150173,
+   "occ": 2.0
+  },
+  {
+   "i": 3,
+   "e": -0.23652142176321705,
+   "occ": 2.0
+  },
+  {
+   "i": 4,
+   "e": 0.05463532423573403,
+   "occ": 0.0
+  },
+  {
+   "i": 5,
+   "e": 0.16248234867399275,
+   "occ": 0.0
+  },
+  {
+   "i": 6,
+   "e": 0.24932828263781154,
+   "occ": 0.0
+  }
+ ],
+ "scf": {
+  "cycles": [
+   {
+    "n": 1,
+    "e": -2.49548087780055
+   },
+   {
+    "n": 2,
+    "e": -2.50352322720898
+   },
+   {
+    "n": 3,
+    "e": -2.50641962502288
+   },
+   {
+    "n": 4,
+    "e": -2.50643932843943
+   },
+   {
+    "n": 5,
+    "e": -2.50644022526957
+   },
+   {
+    "n": 6,
+    "e": -2.50644027666315
+   },
+   {
+    "n": 7,
+    "e": -2.5064402766649
+   }
+  ],
+  "e_guess": null,
+  "converged": true
+ },
+ "scan": [
+  {
+   "thresh": "3e-2",
+   "e_var": [
+    -2.8651361442498993
+   ],
+   "e_tot": [
+    -2.8773145485514067
+   ],
+   "dim": 7
+  },
+  {
+   "thresh": "1e-2",
+   "e_var": [
+    -2.8846470015865813
+   ],
+   "e_tot": [
+    -2.885935889691851
+   ],
+   "dim": 41
+  },
+  {
+   "thresh": "5e-3",
+   "e_var": [
+    -2.8851715262052475
+   ],
+   "e_tot": [
+    -2.886133809680412
+   ],
+   "dim": 57
+  },
+  {
+   "thresh": "2e-3",
+   "e_var": [
+    -2.8867333092508303
+   ],
+   "e_tot": [
+    -2.8872442429097966
+   ],
+   "dim": 129
+  },
+  {
+   "thresh": "1e-3",
+   "e_var": [
+    -2.887554369389156
+   ],
+   "e_tot": [
+    -2.887568762327136
+   ],
+   "dim": 222
+  }
+ ],
+ "extrapolation": [
+  {
+   "root": 0,
+   "e_extrap": -2.8876975543934624,
+   "slope": -2.4073529730686163,
+   "rms": 0.00017959243097518922,
+   "points": [
+    {
+     "de_pt2": -0.012178404301507406,
+     "e_var": -2.8651361442498993,
+     "thresh": "3e-2",
+     "fit": false
+    },
+    {
+     "de_pt2": -0.0012888881052699475,
+     "e_var": -2.8846470015865813,
+     "thresh": "1e-2",
+     "fit": true
+    },
+    {
+     "de_pt2": -0.0009622834751645826,
+     "e_var": -2.8851715262052475,
+     "thresh": "5e-3",
+     "fit": true
+    },
+    {
+     "de_pt2": -0.0005109336589663727,
+     "e_var": -2.8867333092508303,
+     "thresh": "2e-3",
+     "fit": true
+    },
+    {
+     "de_pt2": -1.4392937980112208e-05,
+     "e_var": -2.887554369389156,
+     "thresh": "1e-3",
+     "fit": true
+    }
+   ]
+  }
+ ],
+ "frozen_docc": 0,
+ "settings": {
+  "scf": "RHF",
+  "cmf": "Newton (cmf_oo_newton), gconv 1e-8",
+  "tpsci": "thresh_cipsi 1e-3, thresh_foi 1e-4",
+  "ansatz": "FCI per cluster",
+  "spin_adapt": false
+ },
+ "orbital_pictures": [
+  "orbitals/act_1.png",
+  "orbitals/act_2.png",
+  "orbitals/act_3.png",
+  "orbitals/act_4.png",
+  "orbitals/act_5.png",
+  "orbitals/act_6.png"
+ ],
+ "files": {
+  "xyz": "geometry.xyz",
+  "orbitals": "orbitals.molden",
+  "active": "Cact.molden",
+  "cmf_log": "cmf.out",
+  "tpsci_log": "export.out",
+  "scf_log": "scf.log",
+  "scan_log": "scan.out"
+ }
+}

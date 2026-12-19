@@ -6,6 +6,11 @@
 <title>TPSChemVIS — Tensor Product State Quantum Chemistry</title>
 <meta name="description" content="GUI for tensor product state CI methods — build active spaces, run CMF orbital optimization, and launch TPSCI/SPT calculations through TPSChem.jl.">
 
+<script>
+(function(){var t;try{t=localStorage.getItem('tpschemvis-theme')}catch(e){}
+if(t!=='light'&&t!=='dark')t=matchMedia('(prefers-color-scheme: light)').matches?'light':'dark';
+document.documentElement.setAttribute('data-theme',t);})();
+</script>
 <style>
 :root {
   --bg:          #080c10;
@@ -23,6 +28,42 @@
   --mono: 'Courier New', Courier, monospace;
   --sans: system-ui, -apple-system, 'Helvetica Neue', Arial, sans-serif;
   --max: 1080px;
+  --nav-bg:      rgba(8,12,16,0.85);
+  --on-accent:   #080c10;
+  --tip-bg:      #111c27;
+  --row-line:    rgba(26,45,66,.6);
+  --ink:         #dde6f0;
+  --ink-2:       #8aa3b9;
+  --art-fill:    #0f1820;
+  --hero-bg:     radial-gradient(ellipse at 85% 10%, rgba(15,184,212,.08) 0, transparent 45%), linear-gradient(180deg,#0a1016 0%,#080c10 100%);
+  --strip-bg:    #0b1218;
+  --card-shadow: 0 1px 2px rgba(0,0,0,.3),0 10px 28px rgba(0,0,0,.25);
+  color-scheme: dark;
+}
+:root[data-theme="light"]{
+  --bg:          #f5f8fb;
+  --surface:     #ffffff;
+  --surface-2:   #eef2f6;
+  --border:      #d5dee7;
+  --pos:         #0e8fa3;
+  --neg:         #c95a50;
+  --pos-dim:     rgba(14,143,163,0.08);
+  --neg-dim:     rgba(201,90,80,0.08);
+  --pos-glow:    rgba(14,143,163,0.18);
+  --text:        #1b2a3a;
+  --text-2:      #4f6072;
+  --text-muted:  #7f8f9e;
+  --nav-bg:      rgba(245,248,251,0.88);
+  --on-accent:   #ffffff;
+  --tip-bg:      #ffffff;
+  --row-line:    #e3e9ef;
+  --ink:         #1b2a3a;
+  --ink-2:       #5b6b7b;
+  --art-fill:    #ffffff;
+  --hero-bg:     radial-gradient(ellipse at 85% 10%, rgba(14,143,163,.07) 0, transparent 45%), linear-gradient(180deg,#f7f9fb 0%,#eef2f6 100%);
+  --strip-bg:    #eef2f6;
+  --card-shadow: 0 1px 2px rgba(27,42,58,.05),0 10px 28px rgba(27,42,58,.06);
+  color-scheme: light;
 }
 
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0}
@@ -42,7 +83,7 @@ nav{
   position:fixed;top:0;left:0;right:0;
   z-index:100;
   height:52px;
-  background:rgba(8,12,16,0.85);
+  background:var(--nav-bg);
   backdrop-filter:blur(12px);
   border-bottom:1px solid var(--border);
 }
@@ -81,6 +122,18 @@ nav{
   transition:border-color .15s, color .15s !important;
 }
 .gh-btn:hover{border-color:var(--pos) !important;color:var(--pos) !important}
+
+.theme-btn{
+  display:flex;align-items:center;justify-content:center;
+  width:32px;height:32px;padding:0;cursor:pointer;
+  background:none;border:1px solid var(--border);color:var(--text-2);
+  transition:border-color .15s,color .15s;
+}
+.theme-btn:hover{border-color:var(--pos);color:var(--pos)}
+.theme-btn svg{width:16px;height:16px}
+.theme-btn .sun{display:none}
+:root[data-theme="light"] .theme-btn .sun{display:block}
+:root[data-theme="light"] .theme-btn .moon{display:none}
 
 /* ── HERO ── */
 .hero{
@@ -162,7 +215,7 @@ nav{
 .btn-primary{
   padding:.7rem 1.6rem;
   background:var(--pos);
-  color:#080c10;
+  color:var(--on-accent);
   font-family:var(--mono);
   font-size:.85rem;
   font-weight:700;
@@ -517,7 +570,7 @@ td:first-child{font-family:var(--mono);color:var(--text)}
   color:var(--text-muted);padding:.4rem .6rem;text-align:left;
   border-bottom:1px solid var(--border);
 }
-.mt td{padding:.4rem .6rem;color:var(--text-2);font-family:var(--mono);border-bottom:1px solid rgba(26,45,66,.5)}
+.mt td{padding:.4rem .6rem;color:var(--text-2);font-family:var(--mono);border-bottom:1px solid var(--row-line)}
 .mt tr:last-child td{border-bottom:none}
 .mt tr:hover td{background:var(--surface)}
 
@@ -583,6 +636,87 @@ td:first-child{font-family:var(--mono);color:var(--text)}
   .info-grid{grid-template-columns:1fr}
 }
 
+
+/* ── WORKFLOW DEMO ── */
+.wz-steps{list-style:none;display:grid;grid-template-columns:repeat(9,1fr);gap:0;margin:0 0 2rem;border-bottom:1px solid var(--border);counter-reset:wz}
+.wz-step button{width:100%;background:none;border:0;border-bottom:2px solid transparent;padding:.55rem .25rem .7rem;cursor:pointer;
+  font-family:var(--mono);font-size:.64rem;letter-spacing:.04em;color:var(--text-muted);text-align:left;line-height:1.35}
+.wz-step button b{display:block;font-size:.62rem;font-weight:400;letter-spacing:.12em;color:var(--text-muted);margin-bottom:.15rem}
+.wz-step button:disabled{cursor:not-allowed;opacity:.45}
+.wz-step.done button{color:var(--text-2)}
+.wz-step.done button b::after{content:' ✓';color:var(--pos)}
+.wz-step.on button{color:var(--text);border-bottom-color:var(--pos)}
+.wz-step.on button b{color:var(--pos)}
+.wz-panel{display:grid;grid-template-columns:1fr 1.45fr;gap:2.5rem;align-items:start}
+.wz-settings{border:1px solid var(--border);background:var(--surface);margin:.4rem 0 1.1rem}
+.wz-settings .row{display:grid;grid-template-columns:8.5rem 1fr;gap:.6rem;padding:.45rem .75rem;border-bottom:1px solid var(--row-line);font-size:.78rem}
+.wz-settings .row:last-child{border-bottom:0}
+.wz-settings .row span:first-child{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);padding-top:.1rem}
+.wz-settings .row span:last-child{color:var(--text);font-family:var(--mono);font-size:.74rem}
+.wz-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.btn-run{font-family:var(--mono);font-size:.8rem;font-weight:700;padding:.6rem 1.3rem;background:var(--pos);color:var(--on-accent);border:0;cursor:pointer}
+.btn-run:disabled{opacity:.5;cursor:progress}
+.btn-ghost{font-family:var(--mono);font-size:.76rem;padding:.58rem 1rem;background:none;color:var(--text-2);border:1px solid var(--border);cursor:pointer}
+.btn-ghost:hover{border-color:var(--text-2);color:var(--text)}
+.wz-extra{margin-top:1.2rem}
+.wz-run{margin-bottom:1rem}
+.wz-progress{height:3px;background:var(--surface-2);overflow:hidden;margin-bottom:.6rem}
+.wz-progress i{display:block;height:100%;width:0;background:var(--pos);transition:width .12s linear}
+.wz-stream{height:170px;overflow:hidden;font-family:var(--mono);font-size:.64rem;line-height:1.5;color:var(--text-2);background:var(--bg);border:1px solid var(--border);padding:.5rem .7rem;white-space:pre}
+.wz-empty{padding:3rem 1rem;text-align:center;color:var(--text-muted);font-family:var(--mono);font-size:.75rem}
+.wz-note{margin-top:2rem;font-size:.78rem;color:var(--text-muted);max-width:720px}
+.mol-cards{display:grid;grid-template-columns:1fr;gap:.6rem}
+.mol-card{display:grid;grid-template-columns:110px 1fr;gap:.9rem;align-items:center;text-align:left;cursor:pointer;
+  background:var(--surface);border:1px solid var(--border);padding:.55rem .7rem;color:var(--text-2)}
+.mol-card:hover{border-color:var(--text-2)}
+.mol-card.on{border-color:var(--pos);background:var(--pos-dim)}
+.mol-card svg{width:110px;height:56px;display:block}
+.mol-card strong{display:block;font-family:var(--mono);font-size:.86rem;color:var(--text)}
+.mol-card small{display:block;font-family:var(--mono);font-size:.64rem;color:var(--text-muted);margin-top:.15rem}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.5rem;margin-bottom:1rem}
+.stat{background:var(--surface);border:1px solid var(--border);padding:.55rem .75rem}
+.stat .k{font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted)}
+.stat .v{font-family:var(--mono);font-size:.98rem;color:var(--text);margin-top:.1rem;font-variant-numeric:tabular-nums}
+.stat .d{font-family:var(--mono);font-size:.62rem;color:var(--text-2)}
+.geo-wrap{border:1px solid var(--border);background:var(--surface);margin-bottom:1rem}
+.geo-wrap svg{display:block;width:100%;height:auto}
+.inl{color:var(--pos)}
+.out-h{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin:1.1rem 0 .45rem}
+.part-bar{display:flex;height:34px;border:1px solid var(--border);overflow:hidden;gap:2px;background:var(--surface)}
+.part-bar div{display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:.66rem;color:var(--on-accent);min-width:2.2rem;white-space:nowrap;overflow:hidden}
+.part-legend{display:flex;gap:1rem;flex-wrap:wrap;margin-top:.45rem;font-family:var(--mono);font-size:.64rem;color:var(--text-2)}
+.part-legend i{display:inline-block;width:10px;height:10px;margin-right:.35rem;vertical-align:-1px}
+.carousel{position:relative;background:#0b1218;border:1px solid var(--border);aspect-ratio:16/9;display:flex;align-items:center;justify-content:center}
+.carousel img{max-width:100%;max-height:100%;display:block}
+.carousel iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.car-nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border:1px solid rgba(255,255,255,.2);background:rgba(8,12,16,.6);color:#dde6f0;cursor:pointer;font-size:1rem}
+.car-nav:hover{border-color:#0fb8d4;color:#0fb8d4}
+.car-prev{left:.6rem}.car-next{right:.6rem}
+.car-cap{position:absolute;left:.75rem;bottom:.6rem;font-family:var(--mono);font-size:.7rem;color:#dde6f0;background:rgba(8,12,16,.65);padding:.3rem .55rem}
+.car-thumbs{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.6rem}
+.car-thumbs button{width:34px;height:28px;font-family:var(--mono);font-size:.66rem;cursor:pointer;background:var(--surface);color:var(--text-2);border:1px solid var(--border);border-bottom-width:3px}
+.car-thumbs button.on{color:var(--text);background:var(--pos-dim)}
+.chart{position:relative;margin-bottom:.4rem}
+.chart svg{display:block;width:100%;height:auto;overflow:visible}
+.chart .lg{display:flex;gap:1rem;flex-wrap:wrap;font-family:var(--mono);font-size:.64rem;color:var(--text-2);margin-bottom:.35rem}
+.chart .lg i{display:inline-block;width:14px;height:2px;vertical-align:middle;margin-right:.4rem}
+.chart .lg i.dash{background:none;border-top:2px dashed var(--text-muted);height:0}
+.chart .lg i.dot{width:8px;height:8px;border-radius:50%;background:none;border:2px solid currentColor}
+.logbox{margin-top:.9rem;border:1px solid var(--border)}
+.logbox summary{cursor:pointer;padding:.45rem .7rem;font-family:var(--mono);font-size:.66rem;color:var(--text-2);background:var(--surface)}
+.logbox summary span{color:var(--text-muted)}
+.logbox pre{max-height:300px;overflow:auto;padding:.7rem;font-family:var(--mono);font-size:.64rem;line-height:1.5;color:var(--text-2);white-space:pre}
+.tip{position:fixed;z-index:200;pointer-events:none;display:none;background:var(--tip-bg);border:1px solid var(--border);padding:.45rem .6rem;
+  font-family:var(--mono);font-size:.68rem;color:var(--text-2);box-shadow:0 6px 18px rgba(0,0,0,.25)}
+.tip b{color:var(--text);font-weight:700}
+.tip .row{display:flex;align-items:center;gap:.45rem;white-space:nowrap}
+.tip .row i{display:inline-block;width:12px;height:2px}
+@media(max-width:960px){
+  .wz-steps{grid-template-columns:repeat(5,1fr)}
+  .wz-panel{grid-template-columns:1fr}
+}
+@media(max-width:560px){.wz-steps{grid-template-columns:repeat(3,1fr)}}
+
 /* ── FOOTER ── */
 footer{
   border-top:1px solid var(--border);
@@ -641,36 +775,38 @@ footer{
 
 
 /* ── LIGHT HERO + CARTOONS ── */
-.hero.light{
-  --text:#1b2a3a; --text-2:#4f6072; --text-muted:#8a99a7;
-  --pos:#0e8fa3; --neg:#c95a50; --border:#cfdae4; --surface:#ffffff;
-  background:
-    radial-gradient(ellipse at 85% 10%, rgba(14,143,163,.07) 0, transparent 45%),
-    linear-gradient(180deg,#f7f9fb 0%,#eef2f6 100%);
-  color:var(--text);
-}
-.hero.light .orb{display:none}
-.hero.light .btn-primary{color:#fff}
-.hero.light .install-snippet{box-shadow:0 2px 0 #cfdae4}
+.hero.light{background:var(--hero-bg);color:var(--text)}
+:root[data-theme="light"] .orb{display:none}
+.install-snippet{box-shadow:0 2px 0 var(--border)}
+/* illustrations take their inks from the theme */
+.hero-art [stroke="#1b2a3a"],.toon [stroke="#1b2a3a"]{stroke:var(--ink)}
+.hero-art [fill="#1b2a3a"],.toon [fill="#1b2a3a"]{fill:var(--ink)}
+.hero-art [fill="#fff"],.toon [fill="#fff"]{fill:var(--art-fill)}
+.hero-art [fill="#eef2f6"],.toon [fill="#eef2f6"]{fill:var(--surface-2)}
+.hero-art [fill="#5b6b7b"],.toon [fill="#5b6b7b"]{fill:var(--ink-2)}
+.hero-art [stroke="#5b6b7b"],.toon [stroke="#5b6b7b"]{stroke:var(--ink-2)}
+.hero-art [stroke="#a9b7c4"],.toon [stroke="#a9b7c4"]{stroke:var(--border)}
+.hero-art pattern path{stroke:var(--border)}
+.hero-art marker path,.toon marker path{stroke:var(--ink)}
 .hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:2.5rem;align-items:center}
 .hero-art{width:100%;height:auto;display:block}
 .hero-art .bob{animation:bob 4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
 .hero-art .bob2{animation-delay:-1.3s}.hero-art .bob3{animation-delay:-2.6s}
 @keyframes bob{to{transform:translateY(-3px)}}
 .cartoon-strip{
-  background:#eef2f6;color:#1b2a3a;
-  border-top:1px solid #dde5ec;
+  background:var(--strip-bg);color:var(--text);
+  border-top:1px solid var(--border);border-bottom:1px solid var(--border);
   padding:3rem 2rem 3.5rem;
 }
 .cartoon-inner{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
 .toon{
-  background:#fff;border:1px solid #dde5ec;border-radius:10px;
-  box-shadow:0 1px 2px rgba(27,42,58,.05),0 10px 28px rgba(27,42,58,.06);padding:1.2rem 1.3rem 1.4rem;
+  background:var(--surface);border:1px solid var(--border);border-radius:10px;
+  box-shadow:var(--card-shadow);padding:1.2rem 1.3rem 1.4rem;
 }
 .toon svg{width:100%;height:auto;display:block;margin-bottom:.8rem}
-.toon-n{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:#0e8fa3;text-transform:uppercase}
+.toon-n{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:var(--pos);text-transform:uppercase}
 .toon h3{font-family:var(--mono);font-size:1.02rem;margin:.2rem 0 .35rem}
-.toon p{font-size:.88rem;color:#4f6072;line-height:1.55}
+.toon p{font-size:.88rem;color:var(--text-2);line-height:1.55}
 @media(max-width:900px){
   .hero-grid{grid-template-columns:1fr}
   .hero-art{max-width:460px}
@@ -691,6 +827,10 @@ a:focus-visible{outline:2px solid var(--pos);outline-offset:3px}
     <a href="#pipeline" class="nav-opt">Pipeline</a>
     <a href="#demo">Demo</a>
     <a href="#install" class="nav-opt">Install</a>
+    <button class="theme-btn" id="themeBtn" type="button" aria-label="Switch to light theme" title="Light / dark">
+      <svg class="moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1111.2 3a7 7 0 009.8 9.8z"/></svg>
+      <svg class="sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+    </button>
     <a href="https://github.com/arnab82/TPSChemVIS" class="gh-btn">
       <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
       GitHub
@@ -903,298 +1043,62 @@ a:focus-visible{outline:2px solid var(--pos);outline-offset:3px}
 <!-- DEMO -->
 <div class="demo-wrap" id="demo">
 <div class="demo-inner">
-  <p class="section-label">Example walkthrough</p>
-  <h2 class="section-heading">H₆ chain in STO-3G</h2>
-  <p class="section-sub">Six hydrogen atoms in a linear chain, equally spaced at 1.8 Å. Three bonding/antibonding pairs → three two-orbital clusters, each with fspace (1,1).</p>
+  <p class="section-label">Try it</p>
+  <h2 class="section-heading">Run a TPSCI workflow</h2>
+  <p class="section-sub">Pick a molecule and take it through every stage of a TPSCI calculation, from SCF to the extrapolated energy. Each step shows the settings TPSChemVIS used and the output it produced for that molecule.</p>
 
-  <div class="demo-meta">
-    <span class="demo-tag active">H₆ linear</span>
-    <span class="demo-tag">STO-3G</span>
-    <span class="demo-tag">RHF</span>
-    <span class="demo-tag">6 MOs</span>
-    <span class="demo-tag">Manual clustering</span>
-  </div>
+  <ol class="wz-steps" id="wzSteps" aria-label="Workflow steps"></ol>
 
-  <div class="demo-tabs" role="tablist">
-    <button class="demo-tab on" onclick="showStep(0)" role="tab">01 Load</button>
-    <button class="demo-tab"   onclick="showStep(1)" role="tab">02 Visualize</button>
-    <button class="demo-tab"   onclick="showStep(2)" role="tab">03 Cluster</button>
-    <button class="demo-tab"   onclick="showStep(3)" role="tab">04 Integrals</button>
-    <button class="demo-tab"   onclick="showStep(4)" role="tab">05 CMF</button>
-    <button class="demo-tab"   onclick="showStep(5)" role="tab">06 TPSCI</button>
-  </div>
-
-  <!-- Step 1: Load -->
-  <div class="demo-panel on" id="ds0">
-    <div>
-      <p class="demo-desc-label">Step 01</p>
-      <h3 class="demo-desc-title">Load the PySCF checkpoint</h3>
-      <p class="demo-desc-body">
-        Point TPSChemVIS at a <code style="font-family:var(--mono);color:var(--pos);font-size:.85em">h6.chk</code> file produced by a PySCF RHF run.
-        The app reads geometry, basis, MO coefficients, and occupation numbers.
-        No configuration needed — provenance is shown immediately.
-      </p>
-      <p class="demo-desc-body">
-        If you're starting fresh you can run the SCF directly from the app's Load screen using the built-in PySCF runner, or supply an existing checkpoint.
-      </p>
-    </div>
-    <div class="mock">
-      <div class="mock-bar"><span class="mock-dot"></span> 1 · Load · h6_project</div>
-      <div class="mock-body">
-        <div class="info-grid">
-          <div class="info-kv"><span class="k">File</span><span class="vp">h6.chk</span></div>
-          <div class="info-kv"><span class="k">Size</span><span class="v">3.2 kB</span></div>
-          <div class="info-kv"><span class="k">Molecule</span><span class="v">H₆ linear</span></div>
-          <div class="info-kv"><span class="k">Basis</span><span class="v">STO-3G</span></div>
-          <div class="info-kv"><span class="k">Method</span><span class="v">RHF</span></div>
-          <div class="info-kv"><span class="k">Symmetry</span><span class="v">D∞h</span></div>
-          <div class="info-kv"><span class="k">nAO / nMO</span><span class="vp">6 / 6</span></div>
-          <div class="info-kv"><span class="k">Electrons</span><span class="v">6α + 6β</span></div>
-          <div class="info-kv"><span class="k">E(RHF)</span><span class="v">−3.2155 Eₕ</span></div>
-          <div class="info-kv"><span class="k">Bond length</span><span class="v">1.800 Å</span></div>
-        </div>
-        <div style="margin-top:.75rem;display:flex;justify-content:flex-end">
-          <span style="font-family:var(--mono);font-size:.7rem;color:var(--pos);border:1px solid var(--pos);padding:.3rem .8rem;letter-spacing:.06em">Continue →</span>
-        </div>
+  <div class="wz-panel" id="wzPanel" aria-live="polite">
+    <div class="wz-left">
+      <p class="demo-desc-label" id="wzKicker"></p>
+      <h3 class="demo-desc-title" id="wzTitle"></h3>
+      <p class="demo-desc-body" id="wzText"></p>
+      <div class="wz-settings" id="wzSettings"></div>
+      <div class="wz-actions">
+        <button class="btn-run" id="wzRun" type="button">Run</button>
+        <button class="btn-ghost" id="wzNext" type="button" hidden>Next step →</button>
+        <button class="btn-ghost" id="wzAll" type="button">Run all steps</button>
       </div>
+      <div class="wz-extra" id="wzExtra"></div>
     </div>
-  </div>
-
-  <!-- Step 2: Visualize -->
-  <div class="demo-panel" id="ds1">
-    <div>
-      <p class="demo-desc-label">Step 02</p>
-      <h3 class="demo-desc-title">Inspect the canonical MOs</h3>
-      <p class="demo-desc-body">
-        VibeMol renders each MO isosurface in the browser — cyan for the positive lobe,
-        coral for the negative lobe. For H₆ STO-3G you get six σ-type MOs ordered by
-        number of nodal planes (zero to five).
-      </p>
-      <p class="demo-desc-body">
-        The three occupied MOs (occ = 2.0) have predominantly bonding character;
-        the three virtuals (occ = 0.0) are their antibonding partners. Each bonding/antibonding
-        pair will form one cluster in the next step.
-      </p>
-    </div>
-    <div class="mock">
-      <div class="mock-bar"><span class="mock-dot"></span> 2 · Visualize MOs · VibeMol</div>
-      <div class="mock-body">
-        <div class="mo-grid">
-          <div class="mo-card">
-            <div class="mo-phase"><div class="ph p"></div><div class="ph p"></div><div class="ph p"></div><div class="ph p"></div><div class="ph p"></div><div class="ph p"></div></div>
-            <div class="mo-meta"><span class="mo-cluster-dot" style="background:var(--pos)"></span>MO 1  <span class="en">ε = −0.584</span>  occ <b style="color:var(--pos)">2.0</b></div>
+    <div class="wz-right">
+      <div class="mock">
+        <div class="mock-bar"><span class="mock-dot" id="wzDot"></span> <span id="wzBar"></span></div>
+        <div class="mock-body">
+          <div class="wz-run" id="wzRunBox" hidden>
+            <div class="wz-progress"><i id="wzProg"></i></div>
+            <pre class="wz-stream" id="wzStream"></pre>
           </div>
-          <div class="mo-card">
-            <div class="mo-phase"><div class="ph p"></div><div class="ph p"></div><div class="ph p"></div><div class="ph n"></div><div class="ph n"></div><div class="ph n"></div></div>
-            <div class="mo-meta"><span class="mo-cluster-dot" style="background:#ffb500"></span>MO 2  <span class="en">ε = −0.476</span>  occ <b style="color:var(--pos)">2.0</b></div>
-          </div>
-          <div class="mo-card">
-            <div class="mo-phase"><div class="ph p"></div><div class="ph n"></div><div class="ph n"></div><div class="ph p"></div><div class="ph p"></div><div class="ph n"></div></div>
-            <div class="mo-meta"><span class="mo-cluster-dot" style="background:#34d399"></span>MO 3  <span class="en">ε = −0.391</span>  occ <b style="color:var(--pos)">2.0</b></div>
-          </div>
-          <div class="mo-card">
-            <div class="mo-phase"><div class="ph p"></div><div class="ph n"></div><div class="ph p"></div><div class="ph n"></div><div class="ph p"></div><div class="ph n"></div></div>
-            <div class="mo-meta"><span class="mo-cluster-dot" style="background:var(--pos)"></span>MO 4  <span class="en">ε = +0.391</span>  occ <b style="color:var(--text-muted)">0.0</b></div>
-          </div>
-          <div class="mo-card">
-            <div class="mo-phase"><div class="ph n"></div><div class="ph n"></div><div class="ph p"></div><div class="ph n"></div><div class="ph n"></div><div class="ph p"></div></div>
-            <div class="mo-meta"><span class="mo-cluster-dot" style="background:#ffb500"></span>MO 5  <span class="en">ε = +0.476</span>  occ <b style="color:var(--text-muted)">0.0</b></div>
-          </div>
-          <div class="mo-card">
-            <div class="mo-phase"><div class="ph n"></div><div class="ph n"></div><div class="ph n"></div><div class="ph n"></div><div class="ph n"></div><div class="ph n"></div></div>
-            <div class="mo-meta"><span class="mo-cluster-dot" style="background:#34d399"></span>MO 6  <span class="en">ε = +0.584</span>  occ <b style="color:var(--text-muted)">0.0</b></div>
-          </div>
-        </div>
-        <p style="font-family:var(--mono);font-size:.62rem;color:var(--text-muted);margin-top:.75rem">
-          Phase bar: <span style="color:var(--pos)">■ positive</span> &nbsp; <span style="color:var(--neg)">■ negative</span> &nbsp;·&nbsp; each segment = one H atom
-        </p>
-      </div>
-    </div>
-  </div>
-
-  <!-- Step 3: Cluster -->
-  <div class="demo-panel" id="ds2">
-    <div>
-      <p class="demo-desc-label">Step 03</p>
-      <h3 class="demo-desc-title">Assign MOs to clusters</h3>
-      <p class="demo-desc-body">
-        Switch to <b>Manual mode</b>. Click MO 1 → Cluster 1, MO 4 → Cluster 1 (the bonding/antibonding pair sharing the same nodal structure). Repeat for MOs (2,5) → Cluster 2 and (3,6) → Cluster 3.
-      </p>
-      <p class="demo-desc-body">
-        Each cluster gets exactly 2 orbitals — one occupied, one virtual — so the fspace will be automatically derived as (1,1) per cluster from the mo_occ values.
-      </p>
-      <div class="demo-saves">
-        <p class="demo-saves-label">Validated</p>
-        <div class="demo-save-file">3 clusters · 6 active orbitals · fspace [(1,1),(1,1),(1,1)]</div>
-      </div>
-    </div>
-    <div class="mock">
-      <div class="mock-bar"><span class="mock-dot"></span> 3 · Clusters · Manual mode</div>
-      <div class="mock-body" style="padding:.5rem">
-        <table class="mt">
-          <thead><tr><th>#</th><th>occ</th><th>ε (Eₕ)</th><th>character</th><th>cluster</th></tr></thead>
-          <tbody>
-            <tr><td>1</td><td style="color:var(--pos)">2.0</td><td>−0.584</td><td style="color:var(--text-muted)">σ₁ bond</td><td><span class="cpill c1">Cluster 1</span></td></tr>
-            <tr><td>2</td><td style="color:var(--pos)">2.0</td><td>−0.476</td><td style="color:var(--text-muted)">σ₂ bond</td><td><span class="cpill c2">Cluster 2</span></td></tr>
-            <tr><td>3</td><td style="color:var(--pos)">2.0</td><td>−0.391</td><td style="color:var(--text-muted)">σ₃ bond</td><td><span class="cpill c3">Cluster 3</span></td></tr>
-            <tr><td>4</td><td style="color:var(--text-muted)">0.0</td><td>+0.391</td><td style="color:var(--text-muted)">σ₃* anti</td><td><span class="cpill c1">Cluster 1</span></td></tr>
-            <tr><td>5</td><td style="color:var(--text-muted)">0.0</td><td>+0.476</td><td style="color:var(--text-muted)">σ₂* anti</td><td><span class="cpill c2">Cluster 2</span></td></tr>
-            <tr><td>6</td><td style="color:var(--text-muted)">0.0</td><td>+0.584</td><td style="color:var(--text-muted)">σ₁* anti</td><td><span class="cpill c3">Cluster 3</span></td></tr>
-          </tbody>
-        </table>
-        <div style="margin-top:.75rem;display:flex;align-items:center;gap:.5rem">
-          <span style="font-family:var(--mono);font-size:.65rem;color:var(--pos)">✓</span>
-          <span style="font-family:var(--mono);font-size:.65rem;color:var(--text-2)">Clusters look valid — ready to build.</span>
+          <div id="wzOut"></div>
         </div>
       </div>
     </div>
   </div>
-
-  <!-- Step 4: Integrals -->
-  <div class="demo-panel" id="ds3">
-    <div>
-      <p class="demo-desc-label">Step 04</p>
-      <h3 class="demo-desc-title">Build the active space</h3>
-      <p class="demo-desc-body">
-        TPSChemVIS groups the active columns by cluster (1,4 → cols 0,1 ; 2,5 → cols 2,3 ; 3,6 → cols 4,5) before computing integrals, so orbital indices are sequential within each cluster in the saved files.
-      </p>
-      <p class="demo-desc-body">
-        Per-cluster <code style="font-family:var(--mono);font-size:.85em;color:var(--pos)">.molden</code> files are written first so you can inspect the active MOs in VibeMol before the integrals are saved. Edit nα / nβ here if the auto-derived fspace needs correction.
-      </p>
-      <div class="demo-saves">
-        <p class="demo-saves-label">Saved to active_space/</p>
-        <div class="demo-save-file">h0.npy · h1.npy · h2.npy</div>
-        <div class="demo-save-file">Cact.molden · cluster_1_bond.molden · cluster_2_bond.molden · cluster_3_bond.molden</div>
-      </div>
-    </div>
-    <div class="mock">
-      <div class="mock-bar"><span class="mock-dot"></span> 5 · Integrals · verify fspace</div>
-      <div class="mock-body" style="padding:.5rem">
-        <table class="mt">
-          <thead><tr><th>Cluster</th><th>n_orb</th><th>nα</th><th>nβ</th><th>Orbitals</th></tr></thead>
-          <tbody>
-            <tr>
-              <td><span class="cpill c1">1</span> σ₁ pair</td>
-              <td>2</td>
-              <td style="color:var(--pos)">1</td>
-              <td style="color:var(--pos)">1</td>
-              <td style="color:var(--text-muted)">1, 2</td>
-            </tr>
-            <tr>
-              <td><span class="cpill c2">2</span> σ₂ pair</td>
-              <td>2</td>
-              <td style="color:var(--pos)">1</td>
-              <td style="color:var(--pos)">1</td>
-              <td style="color:var(--text-muted)">3, 4</td>
-            </tr>
-            <tr>
-              <td><span class="cpill c3">3</span> σ₃ pair</td>
-              <td>2</td>
-              <td style="color:var(--pos)">1</td>
-              <td style="color:var(--pos)">1</td>
-              <td style="color:var(--text-muted)">5, 6</td>
-            </tr>
-          </tbody>
-        </table>
-        <div style="margin-top:.75rem;font-family:var(--mono);font-size:.65rem;color:var(--text-muted)">
-          fspace auto-derived from mo_occ · edit cells to override
-        </div>
-        <div style="margin-top:.6rem;display:flex;justify-content:flex-end">
-          <span style="font-family:var(--mono);font-size:.7rem;color:var(--pos);border:1px solid var(--pos);padding:.3rem .8rem;letter-spacing:.06em">Save &amp; Continue →</span>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Step 5: CMF -->
-  <div class="demo-panel" id="ds4">
-    <div>
-      <p class="demo-desc-label">Step 05</p>
-      <h3 class="demo-desc-title">Run CMF orbital optimization</h3>
-      <p class="demo-desc-body">
-        Select <b>Newton (cmf_oo_newton)</b> for quadratic convergence. The app writes <code style="font-family:var(--mono);font-size:.85em;color:var(--pos)">driver_cmf.jl</code>, runs it as a Julia subprocess, and streams output line-by-line into the log.
-      </p>
-      <p class="demo-desc-body">
-        For H₆ STO-3G the Newton optimizer converges in around 18 macro-iterations. The CMF energy of −3.2294 Eₕ is slightly below the RHF energy, reflecting the CASSCF-like intra-cluster correlation captured in the orbital rotation.
-      </p>
-      <div class="demo-saves">
-        <p class="demo-saves-label">Saved to cmf/</p>
-        <div class="demo-save-file">driver_cmf.jl · cmf_result.jld2</div>
-      </div>
-    </div>
-    <div class="mock">
-      <div class="mock-bar"><span class="mock-dot"></span> 6 · CMF · Newton · live output</div>
-      <div class="mock-body" style="padding:.75rem">
-        <div class="log-mock">
-          <span class="ll"><span class="ts">[setup]</span> <span class="ok">Pkg.instantiate done</span></span>
-          <span class="ll"><span class="ts">[setup]</span> <span class="ok">PyCall build OK</span></span>
-          <span class="ll"><span class="ts">[cmf]  </span> wrote driver_cmf.jl, launching Julia…</span>
-          <span class="ll"><span class="ts">[cmf]  </span> <span class="dim">iter  1  E = −3.215612  ‖g‖ = </span><span class="val">2.48e−02</span></span>
-          <span class="ll"><span class="ts">[cmf]  </span> <span class="dim">iter  5  E = −3.229014  ‖g‖ = </span><span class="warn">4.31e−03</span></span>
-          <span class="ll"><span class="ts">[cmf]  </span> <span class="dim">iter 12  E = −3.229387  ‖g‖ = </span><span class="ok">9.82e−05</span></span>
-          <span class="ll"><span class="ts">[cmf]  </span> <span class="dim">iter 18  E = −3.229391  ‖g‖ = </span><span class="ok">3.14e−09</span></span>
-          <span class="ll"><span class="ts">[cmf]  </span> <span class="ok">converged</span> <span class="dim">→</span> <span class="ok">cmf_result.jld2</span></span>
-        </div>
-        <div style="margin-top:.6rem;display:grid;grid-template-columns:1fr 1fr;gap:.4rem">
-          <div class="info-kv"><span class="k">E(CMF)</span><span class="vp">−3.229391 Eₕ</span></div>
-          <div class="info-kv"><span class="k">ΔE vs RHF</span><span class="v">−0.013 Eₕ</span></div>
-          <div class="info-kv"><span class="k">Iterations</span><span class="v">18</span></div>
-          <div class="info-kv"><span class="k">‖grad‖</span><span class="vp">3.14 × 10⁻⁹</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Step 6: TPSCI -->
-  <div class="demo-panel" id="ds5">
-    <div>
-      <p class="demo-desc-label">Step 06</p>
-      <h3 class="demo-desc-title">Run TPSCI</h3>
-      <p class="demo-desc-body">
-        Set the variational threshold <code style="font-family:var(--mono);font-size:.85em;color:var(--pos)">thresh_var = 1e-2</code> and click <b>Run locally</b>. The rendered Julia driver reads the CMF result bundle and runs the selected CI method.
-      </p>
-      <p class="demo-desc-body">
-        TPSCI selects 48 determinants for H₆ STO-3G at this threshold. The PT2 correction accounts for the remaining dynamic correlation, giving a final energy of −3.465 Eₕ — well below the FCI reference, confirming convergence.
-      </p>
-      <div class="demo-saves">
-        <p class="demo-saves-label">Saved to export/</p>
-        <div class="demo-save-file">driver_tpsci.jl · export.log</div>
-      </div>
-    </div>
-    <div class="mock">
-      <div class="mock-bar"><span class="mock-dot"></span> 7 · TPSCI / Export · local run</div>
-      <div class="mock-body" style="padding:.75rem">
-        <div class="log-mock">
-          <span class="ll"><span class="ts">[tpsci]</span> Loading cmf_result.jld2…</span>
-          <span class="ll"><span class="ts">[tpsci]</span> Building cluster basis (FCIAnsatz 2,1,1 × 3)…</span>
-          <span class="ll"><span class="ts">[tpsci]</span> <span class="dim">thresh_var = 1e−2   thresh_foi = 1e−3</span></span>
-          <span class="ll"><span class="ts">[tpsci]</span> <span class="dim">Selected </span><span class="ok">48</span><span class="dim"> determinants</span></span>
-          <span class="ll"><span class="ts">[tpsci]</span> <span class="ok">State 0  E = −3.452148 Eₕ</span></span>
-          <span class="ll"><span class="ts">[pt2]  </span> <span class="dim">PT2 correction: ΔE = </span><span class="val">−0.012401 Eₕ</span></span>
-          <span class="ll"><span class="ts">[pt2]  </span> <span class="ok">E(TPSCI+PT2) = −3.464549 Eₕ</span></span>
-        </div>
-        <div style="margin-top:.6rem;display:grid;grid-template-columns:1fr 1fr;gap:.4rem">
-          <div class="info-kv"><span class="k">E(TPSCI)</span><span class="vp">−3.452148 Eₕ</span></div>
-          <div class="info-kv"><span class="k">E(+PT2)</span><span class="vp">−3.464549 Eₕ</span></div>
-          <div class="info-kv"><span class="k">ndet</span><span class="v">48</span></div>
-          <div class="info-kv"><span class="k">nroots</span><span class="v">1</span></div>
-        </div>
-      </div>
-    </div>
-  </div>
-
+  <p class="wz-note">Calculations were run with TPSChemVIS, PySCF and TPSChem.jl; this page replays their saved outputs, so the Run buttons need no installation. Download any file from a step to inspect it.</p>
 </div><!-- .demo-inner -->
 </div><!-- .demo-wrap -->
+<div class="tip" id="tip" role="status" aria-live="polite"></div>
 
 <script>
 document.documentElement.classList.add('js');
-function showStep(i){
-  var tabs=document.querySelectorAll('.demo-tab');
-  var panels=document.querySelectorAll('.demo-panel');
-  tabs.forEach(function(t,j){t.classList.toggle('on',j===i)});
-  panels.forEach(function(p,j){p.classList.toggle('on',j===i)});
-}
+(function(){
+  var b=document.getElementById('themeBtn'),r=document.documentElement;
+  function label(){var l=r.getAttribute('data-theme')==='light';b.setAttribute('aria-label',l?'Switch to dark theme':'Switch to light theme');}
+  label();
+  b.addEventListener('click',function(){
+    var t=r.getAttribute('data-theme')==='light'?'dark':'light';
+    r.setAttribute('data-theme',t);try{localStorage.setItem('tpschemvis-theme',t)}catch(e){}
+    label();window.dispatchEvent(new CustomEvent('themechange',{detail:t}));
+  });
+  matchMedia('(prefers-color-scheme: light)').addEventListener('change',function(e){
+    var saved;try{saved=localStorage.getItem('tpschemvis-theme')}catch(x){}
+    if(saved)return;r.setAttribute('data-theme',e.matches?'light':'dark');label();
+    window.dispatchEvent(new CustomEvent('themechange'));
+  });
+})();
 </script>
+<script src="demo/demo.js" defer></script>
 
 <!-- INSTALL -->
 <div class="install-section" id="install">

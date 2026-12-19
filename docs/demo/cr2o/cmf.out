@@ -1,0 +1,111 @@
+[driver_cmf] loading integrals from /tmp/claude-0/s/114072053949/scratchpad/cr2o.qcproj/active_space/h0.npy
+[driver_cmf] running cmf_oo_newton (Newton solver)
+ Solve OO-CMF with newton
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCISolver'>
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ MOCluster   1 E = -6.85552360
+ MOCluster   2 E = -6.85534017
+ CMF-CI Curr: Elec -12.36707151 Total -2721.63358384
+ CMF-CI Energy: -2721.63358384 | Change: RDM: 2.4e+00 Energy -2.7e+03
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ MOCluster   1 E = -6.85552358
+ MOCluster   2 E = -6.85534017
+ CMF-CI Curr: Elec -12.36707152 Total -2721.63358385
+ CMF-CI Energy: -2721.63358385 | Change: RDM: 4.4e-04 Energy -1.2e-08
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 3
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ MOCluster   1 E = -6.85552358
+ MOCluster   2 E = -6.85534017
+ CMF-CI Curr: Elec -12.36707152 Total -2721.63358385
+ CMF-CI Energy: -2721.63358385 | Change: RDM: 1.9e-10 Energy 0.0e+00
+
+*CMF-CI: Elec -12.36707152 Total -2721.63358385
+ Energy per Iteration:
+ Elec: -12.36707151 Total: -2721.63358384
+ Elec: -12.36707152 Total: -2721.63358385
+ Elec: -12.36707152 Total: -2721.63358385
+ Step:    1 E: -2721.633583853524 G:     6.80e-05 step_size:     4.83e-02 
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ MOCluster   1 E = -6.85552448
+ MOCluster   2 E = -6.85533921
+ CMF-CI Curr: Elec -12.36707152 Total -2721.63358386
+ CMF-CI Energy: -2721.63358386 | Change: RDM: 5.7e-05 Energy -2.7e+03
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ MOCluster   1 E = -6.85552448
+ MOCluster   2 E = -6.85533921
+ CMF-CI Curr: Elec -12.36707152 Total -2721.63358386
+ CMF-CI Energy: -2721.63358386 | Change: RDM: 4.5e-09 Energy 4.5e-13
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 3
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ MOCluster   1 E = -6.85552448
+ MOCluster   2 E = -6.85533921
+ CMF-CI Curr: Elec -12.36707152 Total -2721.63358386
+ CMF-CI Energy: -2721.63358386 | Change: RDM: 4.4e-15 Energy 0.0e+00
+
+*CMF-CI: Elec -12.36707152 Total -2721.63358386
+ Energy per Iteration:
+ Elec: -12.36707152 Total: -2721.63358386
+ Elec: -12.36707152 Total: -2721.63358386
+ Elec: -12.36707152 Total: -2721.63358386
+ Step:    2 E: -2721.633583855157 G:     2.23e-07 step_size:     4.63e-02 
+
+ ------------------------------------------ 
+ CMF CI Iter: 1
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ MOCluster   1 E = -6.85552448
+ MOCluster   2 E = -6.85533921
+ CMF-CI Curr: Elec -12.36707152 Total -2721.63358386
+ CMF-CI Energy: -2721.63358386 | Change: RDM: 2.6e-07 Energy -2.7e+03
+
+
+ ------------------------------------------ 
+ CMF CI Iter: 2
+ ------------------------------------------ 
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ MOCluster   1 E = -6.85552448
+ MOCluster   2 E = -6.85533921
+ CMF-CI Curr: Elec -12.36707152 Total -2721.63358386
+ CMF-CI Energy: -2721.63358386 | Change: RDM: 1.0e-10 Energy 0.0e+00
+
+*CMF-CI: Elec -12.36707152 Total -2721.63358386
+ Energy per Iteration:
+ Elec: -12.36707152 Total: -2721.63358386
+ Elec: -12.36707152 Total: -2721.63358386
+ Step:    3 E: -2721.633583855157 G:     1.56e-09   
+[driver_cmf] E(CMF) = -2721.6335838552 Ha
+[driver_cmf] done

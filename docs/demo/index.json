@@ -1,0 +1,17 @@
+[
+ {
+  "slug": "h6",
+  "title": "H₆ chain",
+  "subtitle": "Six H atoms, 1.8 Å apart · three H₂ clusters"
+ },
+ {
+  "slug": "h12",
+  "title": "H₁₂ chain",
+  "subtitle": "Twelve H atoms, 1.8 Å apart · six H₂ clusters"
+ },
+ {
+  "slug": "cr2o",
+  "title": "Cr–O–Cr dimer",
+  "subtitle": "[(NH₃)₅Cr–O–Cr(NH₃)₅]⁴⁺ · two Cr 3d clusters"
+ }
+]
