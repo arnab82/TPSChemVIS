@@ -18,10 +18,10 @@
   // Categorical slots validated for each surface (dataviz reference palette).
   var THEMES = {
     dark: { series: ['#338ced', '#e76624'], cluster: ['#338ced', '#e76624', '#00a888', '#d28e05', '#e24d8b', '#0aac23', '#9887ef', '#eb6263'],
-            ref: '#6b7f92', refText: '#9fb2c4', grid: '#1a2d42', base: '#344d61', axis: '#7a9ab5', text: '#dde6f0',
+            ref: '#6b7f92', refText: '#c3d2df', grid: '#1a2d42', base: '#344d61', axis: '#b3c5d6', text: '#dde6f0',
             ring: '#080c10', atomEdge: '#0f1820', bond: '#3a526a', bond2: '#2a3d50', occ: '#338ced', virt: '#6b7f92' },
     light: { series: ['#257de0', '#f47230'], cluster: ['#257de0', '#f47230', '#00b894', '#f2a600', '#ee7fac', '#008a17', '#6a4ce2', '#ec4647'],
-            ref: '#8494a3', refText: '#5b6b7b', grid: '#e3e9ef', base: '#b9c6d2', axis: '#5b6b7b', text: '#1b2a3a',
+            ref: '#8494a3', refText: '#364656', grid: '#e3e9ef', base: '#b9c6d2', axis: '#2f3e4e', text: '#1b2a3a',
             ring: '#ffffff', atomEdge: '#5b6b7b', bond: '#9fb0bf', bond2: '#c3cfda', occ: '#257de0', virt: '#8494a3' },
   };
   function T() { return THEMES[document.documentElement.getAttribute('data-theme') === 'light' ? 'light' : 'dark']; }
@@ -135,7 +135,7 @@
       var g = svgEl('g', { tabindex: '0' });
       g.appendChild(svgEl('circle', { cx: X(p), cy: Y(p), r: r, fill: ELEM[p.s] || '#b0bac4', stroke: T().atomEdge, 'stroke-width': 1.5 }));
       if (r > 10 || p.s !== 'H') {
-        var t = svgEl('text', { x: X(p), y: Y(p) + 4, 'text-anchor': 'middle', 'font-size': 11, 'font-family': 'monospace', fill: '#0f1820' });
+        var t = svgEl('text', { x: X(p), y: Y(p) + 4, 'text-anchor': 'middle', 'font-size': 14, 'font-family': 'monospace', fill: '#0f1820' });
         t.textContent = p.s; g.appendChild(t);
       }
       var label = p.s + (p.i + 1) + (owner[p.i] != null ? ' · cluster ' + (owner[p.i] + 1) + ' (' + clusters[owner[p.i]].name + ')' : '');
@@ -156,7 +156,7 @@
     (opt.refs || []).forEach(function (r) { var sp = el('span'); sp.appendChild(el('i', { class: 'dash' })); sp.appendChild(document.createTextNode(r.name)); lg.appendChild(sp); });
     host.appendChild(lg);
 
-    var W = 620, H = 300, m = { l: 92, r: 18, t: 12, b: 38 };
+    var W = 620, H = 300, m = { l: 112, r: 18, t: 14, b: 48 };
     var xs = [], ys = [];
     opt.series.forEach(function (s) { s.pts.forEach(function (p) { xs.push(p[0]); ys.push(p[1]); }); });
     (opt.refs || []).forEach(function (r) { ys.push(r.y); });
@@ -171,23 +171,23 @@
     var step = niceStep((y1 - y0) / 5), dec = Math.max(0, -Math.floor(Math.log10(step)));
     for (var t = Math.ceil(y0 / step) * step; t <= y1; t += step) {
       svg.appendChild(svgEl('line', { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: T().grid, 'stroke-width': 1 }));
-      var tl = svgEl('text', { x: m.l - 8, y: Y(t) + 4, 'text-anchor': 'end', 'font-size': 11, 'font-family': 'monospace', fill: T().axis });
+      var tl = svgEl('text', { x: m.l - 8, y: Y(t) + 5, 'text-anchor': 'end', 'font-size': 14, 'font-family': 'monospace', fill: T().axis });
       tl.textContent = fE(t, Math.min(dec, 6)); svg.appendChild(tl);
     }
     var xticks = opt.xticks || ticksInt(x0, x1);
     xticks.forEach(function (x) {
-      var tx = svgEl('text', { x: X(x), y: H - m.b + 16, 'text-anchor': 'middle', 'font-size': 11, 'font-family': 'monospace', fill: T().axis });
+      var tx = svgEl('text', { x: X(x), y: H - m.b + 19, 'text-anchor': 'middle', 'font-size': 14, 'font-family': 'monospace', fill: T().axis });
       tx.textContent = String(x); svg.appendChild(tx);
     });
-    var xl = svgEl('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle', 'font-size': 11, 'font-family': 'monospace', fill: T().axis });
+    var xl = svgEl('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle', 'font-size': 14, 'font-family': 'monospace', fill: T().text });
     xl.textContent = opt.xlabel; svg.appendChild(xl);
-    var yl = svgEl('text', { x: 12, y: (m.t + H - m.b) / 2, 'text-anchor': 'middle', 'font-size': 11, 'font-family': 'monospace', fill: T().axis, transform: 'rotate(-90 12 ' + (m.t + H - m.b) / 2 + ')' });
+    var yl = svgEl('text', { x: 12, y: (m.t + H - m.b) / 2, 'text-anchor': 'middle', 'font-size': 14, 'font-family': 'monospace', fill: T().text, transform: 'rotate(-90 12 ' + (m.t + H - m.b) / 2 + ')' });
     yl.textContent = opt.ylabel; svg.appendChild(yl);
     svg.appendChild(svgEl('line', { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: T().base, 'stroke-width': 1 }));
 
     (opt.refs || []).forEach(function (r) {
       svg.appendChild(svgEl('line', { x1: m.l, x2: W - m.r, y1: Y(r.y), y2: Y(r.y), stroke: T().ref, 'stroke-width': 1.5, 'stroke-dasharray': '6 5' }));
-      var rt = svgEl('text', { x: W - m.r - 4, y: Y(r.y) - 6, 'text-anchor': 'end', 'font-size': 11, 'font-family': 'monospace', fill: T().refText });
+      var rt = svgEl('text', { x: W - m.r - 4, y: Y(r.y) - 6, 'text-anchor': 'end', 'font-size': 14, 'font-family': 'monospace', fill: T().refText });
       rt.textContent = r.name; svg.appendChild(rt);
     });
     opt.series.forEach(function (s) {
@@ -287,7 +287,7 @@
   // Orbital energy levels: occupied / virtual, HOMO and LUMO labelled.
   function levelDiagram(host, orbs, nalpha, nbeta) {
     clear(host);
-    var W = 620, H = 260, m = { l: 70, r: 140, t: 12, b: 16 };
+    var W = 620, H = 260, m = { l: 70, r: 170, t: 12, b: 16 };
     var es = orbs.map(function (o) { return o.e; });
     var lo = Math.min.apply(null, es), hi = Math.max.apply(null, es), pad = (hi - lo) * 0.06 || 0.1;
     lo -= pad; hi += pad;
@@ -296,10 +296,10 @@
     var step = niceStep((hi - lo) / 5);
     for (var t = Math.ceil(lo / step) * step; t <= hi; t += step) {
       svg.appendChild(svgEl('line', { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: T().grid }));
-      var tl = svgEl('text', { x: m.l - 8, y: Y(t) + 4, 'text-anchor': 'end', 'font-size': 11, 'font-family': 'monospace', fill: T().axis });
+      var tl = svgEl('text', { x: m.l - 8, y: Y(t) + 5, 'text-anchor': 'end', 'font-size': 14, 'font-family': 'monospace', fill: T().axis });
       tl.textContent = fE(t, Math.max(0, -Math.floor(Math.log10(step)))); svg.appendChild(tl);
     }
-    var yl = svgEl('text', { x: 12, y: H / 2, 'text-anchor': 'middle', 'font-size': 11, 'font-family': 'monospace', fill: T().axis, transform: 'rotate(-90 12 ' + H / 2 + ')' });
+    var yl = svgEl('text', { x: 12, y: H / 2, 'text-anchor': 'middle', 'font-size': 14, 'font-family': 'monospace', fill: T().text, transform: 'rotate(-90 12 ' + H / 2 + ')' });
     yl.textContent = 'ε (Eₕ)'; svg.appendChild(yl);
     var homo = -1;
     orbs.forEach(function (o, k) { if (o.occ > 0) homo = k; });
@@ -321,7 +321,7 @@
       g.setAttribute('aria-label', lab);
       svg.appendChild(g);
       if (k === homo || k === homo + 1) {
-        var tx = svgEl('text', { x: W - m.r + 8, y: y + 4, 'font-size': 11, 'font-family': 'monospace', fill: T().text });
+        var tx = svgEl('text', { x: W - m.r + 8, y: y + 4, 'font-size': 14, 'font-family': 'monospace', fill: T().text });
         tx.textContent = (k === homo ? 'HOMO ' : 'LUMO ') + fE(o.e, 3);
         svg.appendChild(tx);
       }
@@ -332,68 +332,86 @@
     host.appendChild(lg);
   }
 
-  // Extrapolation: E_var against dE_PT2, linear fit to dE_PT2 = 0.
+  // Extrapolation: E(TPSCI) and E(TPSCI+PT2) against dE = E(TPSCI+PT2) - E(TPSCI).
+  // Both straight-line fits reach dE = 0 at the same energy (the second is the first plus dE).
   function extrapChart(host, ex, eFci) {
     clear(host);
-    var lg = el('div', { class: 'lg' });
     var c0 = T().series[0], c1 = T().series[1];
-    [['TPSCI points (fit)', c0, ''], ['excluded from fit', c0, 'dot'], ['linear fit', c1, ''], eFci != null ? ['E(FCI)', null, 'dash'] : null]
+    var lg = el('div', { class: 'lg' });
+    [['E(TPSCI)', c0, ''], ['E(TPSCI+PT2)', c1, ''], ex.points.some(function (p) { return !p.fit; }) ? ['not in fit', T().axis, 'dot'] : null, eFci != null ? ['E(FCI)', null, 'dash'] : null]
       .filter(Boolean).forEach(function (x) {
         var sp = el('span'); var i = el('i', x[2] ? { class: x[2] } : null);
-        if (x[1] && x[2] !== 'dot') i.style.background = x[1]; if (x[2] === 'dot') i.style.color = x[1];
+        if (x[2] === 'dot') i.style.color = x[1]; else if (x[1]) i.style.background = x[1];
         sp.appendChild(i); sp.appendChild(document.createTextNode(x[0])); lg.appendChild(sp);
       });
     host.appendChild(lg);
-    var pts = ex.points;
-    var W = 620, H = 300, m = { l: 96, r: 20, t: 12, b: 40 };
-    var xs = pts.map(function (p) { return p.de_pt2 * 1000; }).concat([0]);
-    var ys = pts.map(function (p) { return p.e_var; }).concat([ex.e_extrap]).concat(eFci != null ? [eFci] : []);
+    var pts = ex.points.map(function (p) { return { x: p.de_pt2 * 1000, v: p.e_var, t: p.e_var + p.de_pt2, fit: p.fit, thresh: p.thresh }; });
+    var W = 620, H = 320, m = { l: 116, r: 20, t: 14, b: 50 };
+    // Scale to the fitted points: loose thresholds sit far out and would flatten the linear region.
+    var fp = pts.filter(function (p) { return p.fit; });
+    var xs = fp.map(function (p) { return p.x; }).concat([0]);
+    var ys = [ex.e_extrap];
+    fp.forEach(function (p) { ys.push(p.v, p.t); });
+    if (eFci != null) ys.push(eFci);
     var x0 = Math.min.apply(null, xs), x1 = Math.max.apply(null, xs), xp = (x1 - x0) * 0.08 || 1; x0 -= xp; x1 += xp;
     var y0 = Math.min.apply(null, ys), y1 = Math.max.apply(null, ys), yp = (y1 - y0) * 0.1 || 1e-4; y0 -= yp; y1 += yp;
+    var inR = function (p) { return p.x >= x0 && p.x <= x1 && Math.min(p.v, p.t) >= y0 && Math.max(p.v, p.t) <= y1; };
+    var off = pts.filter(function (p) { return !inR(p); });
+    pts = pts.filter(inR);
     var X = function (x) { return m.l + (x - x0) / (x1 - x0) * (W - m.l - m.r); };
     var Y = function (y) { return m.t + (y1 - y) / (y1 - y0) * (H - m.t - m.b); };
-    var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': 'Variational energy against PT2 correction with linear extrapolation' });
+    var svg = svgEl('svg', { viewBox: '0 0 ' + W + ' ' + H, role: 'img', 'aria-label': 'E(TPSCI) and E(TPSCI+PT2) against the PT2 correction, extrapolated to zero correction' });
     var ys5 = niceStep((y1 - y0) / 5), yd = Math.max(0, -Math.floor(Math.log10(ys5)));
     for (var t = Math.ceil(y0 / ys5) * ys5; t <= y1; t += ys5) {
       svg.appendChild(svgEl('line', { x1: m.l, x2: W - m.r, y1: Y(t), y2: Y(t), stroke: T().grid }));
-      var tl = svgEl('text', { x: m.l - 8, y: Y(t) + 4, 'text-anchor': 'end', 'font-size': 11, 'font-family': 'monospace', fill: T().axis });
+      var tl = svgEl('text', { x: m.l - 8, y: Y(t) + 5, 'text-anchor': 'end', 'font-size': 14, 'font-family': 'monospace', fill: T().axis });
       tl.textContent = fE(t, Math.min(yd, 7)); svg.appendChild(tl);
     }
     var xs5 = niceStep((x1 - x0) / 6), xd = Math.max(0, -Math.floor(Math.log10(xs5)));
     for (var u = Math.ceil(x0 / xs5) * xs5; u <= x1; u += xs5) {
-      var tx = svgEl('text', { x: X(u), y: H - m.b + 16, 'text-anchor': 'middle', 'font-size': 11, 'font-family': 'monospace', fill: T().axis });
+      var tx = svgEl('text', { x: X(u), y: H - m.b + 19, 'text-anchor': 'middle', 'font-size': 14, 'font-family': 'monospace', fill: T().axis });
       tx.textContent = fE(u, Math.min(xd, 4)); svg.appendChild(tx);
     }
     svg.appendChild(svgEl('line', { x1: X(0), x2: X(0), y1: m.t, y2: H - m.b, stroke: T().base, 'stroke-dasharray': '2 4' }));
     svg.appendChild(svgEl('line', { x1: m.l, x2: W - m.r, y1: H - m.b, y2: H - m.b, stroke: T().base }));
-    var xl = svgEl('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle', 'font-size': 11, 'font-family': 'monospace', fill: T().axis });
-    xl.textContent = 'ΔE(PT2) (mEₕ)'; svg.appendChild(xl);
-    var yl = svgEl('text', { x: 12, y: (m.t + H - m.b) / 2, 'text-anchor': 'middle', 'font-size': 11, 'font-family': 'monospace', fill: T().axis, transform: 'rotate(-90 12 ' + (m.t + H - m.b) / 2 + ')' });
-    yl.textContent = 'E(TPSCI) (Eₕ)'; svg.appendChild(yl);
+    var xl = svgEl('text', { x: (m.l + W - m.r) / 2, y: H - 4, 'text-anchor': 'middle', 'font-size': 14, 'font-family': 'monospace', fill: T().text });
+    xl.textContent = 'ΔE = E(TPSCI+PT2) − E(TPSCI)  (mEₕ)'; svg.appendChild(xl);
+    var yl = svgEl('text', { x: 12, y: (m.t + H - m.b) / 2, 'text-anchor': 'middle', 'font-size': 14, 'font-family': 'monospace', fill: T().text, transform: 'rotate(-90 12 ' + (m.t + H - m.b) / 2 + ')' });
+    yl.textContent = 'E (Eₕ)'; svg.appendChild(yl);
     if (eFci != null) {
       svg.appendChild(svgEl('line', { x1: m.l, x2: W - m.r, y1: Y(eFci), y2: Y(eFci), stroke: T().ref, 'stroke-width': 1.5, 'stroke-dasharray': '6 5' }));
-      var ft = svgEl('text', { x: m.l + 6, y: Y(eFci) - 6, 'font-size': 11, 'font-family': 'monospace', fill: T().refText });
+      var ft = svgEl('text', { x: m.l + 6, y: Y(eFci) - 6, 'font-size': 14, 'font-family': 'monospace', fill: T().refText });
       ft.textContent = 'E(FCI)'; svg.appendChild(ft);
     }
-    var fx = pts.filter(function (p) { return p.fit; }).map(function (p) { return p.de_pt2 * 1000; });
-    var xa = Math.min.apply(null, fx.concat([0])), xb = Math.max.apply(null, fx);
-    svg.appendChild(svgEl('line', { x1: X(xa), x2: X(xb), y1: Y(ex.e_extrap + ex.slope * xa / 1000), y2: Y(ex.e_extrap + ex.slope * xb / 1000), stroke: c1, 'stroke-width': 2 }));
+    var fx = fp.map(function (p) { return p.x; });
+    var xb = Math.min.apply(null, fx);          // most negative dE among fitted points
+    [[ex.slope, c0], [ex.slope + 1, c1]].forEach(function (f) {
+      // slope is per Eh of dE; x is in mEh
+      svg.appendChild(svgEl('line', { x1: X(xb), x2: X(0), y1: Y(ex.e_extrap + f[0] * xb / 1000), y2: Y(ex.e_extrap), stroke: f[1], 'stroke-width': 2 }));
+    });
     pts.forEach(function (p) {
-      var g = svgEl('g', { tabindex: '0' });
-      g.appendChild(svgEl('circle', { cx: X(p.de_pt2 * 1000), cy: Y(p.e_var), r: 12, fill: 'transparent' }));
-      g.appendChild(svgEl('circle', { cx: X(p.de_pt2 * 1000), cy: Y(p.e_var), r: 5, fill: p.fit ? c0 : T().ring, stroke: p.fit ? T().ring : c0, 'stroke-width': 2 }));
-      var rows = [{ color: c0, value: fE(p.e_var, 6) + ' Eₕ', label: 'E(TPSCI)' }, { value: fE(p.de_pt2 * 1000, 3) + ' mEₕ', label: 'ΔE(PT2)' }];
-      g.addEventListener('pointermove', function (e) { showTip(e, rows, 'thresh_cipsi ' + p.thresh + (p.fit ? '' : ' (not in fit)')); });
-      g.addEventListener('pointerleave', hideTip);
-      svg.appendChild(g);
+      [[p.v, c0, 'E(TPSCI)'], [p.t, c1, 'E(TPSCI+PT2)']].forEach(function (q) {
+        var g = svgEl('g', { tabindex: '0' });
+        g.appendChild(svgEl('circle', { cx: X(p.x), cy: Y(q[0]), r: 12, fill: 'transparent' }));
+        g.appendChild(svgEl('circle', { cx: X(p.x), cy: Y(q[0]), r: 5, fill: p.fit ? q[1] : T().ring, stroke: p.fit ? T().ring : q[1], 'stroke-width': 2 }));
+        var rows = [{ color: c0, value: fE(p.v, 6) + ' Eₕ', label: 'E(TPSCI)' }, { color: c1, value: fE(p.t, 6) + ' Eₕ', label: 'E(TPSCI+PT2)' },
+                    { value: fE(p.x, 3) + ' mEₕ', label: 'ΔE' }];
+        g.addEventListener('pointermove', function (e) { showTip(e, rows, 'thresh_cipsi ' + p.thresh + (p.fit ? '' : ' (not in fit)')); });
+        g.addEventListener('pointerleave', hideTip);
+        svg.appendChild(g);
+      });
     });
     var gx = svgEl('g', { tabindex: '0' });
-    gx.appendChild(svgEl('rect', { x: X(0) - 9, y: Y(ex.e_extrap) - 9, width: 18, height: 18, fill: 'transparent' }));
-    gx.appendChild(svgEl('path', { d: 'M' + X(0) + ' ' + (Y(ex.e_extrap) - 7) + 'l7 7l-7 7l-7-7z', fill: c1, stroke: T().ring, 'stroke-width': 2 }));
-    gx.addEventListener('pointermove', function (e) { showTip(e, [{ color: c1, value: fE(ex.e_extrap, 6) + ' Eₕ', label: 'extrapolated' }]); });
+    gx.appendChild(svgEl('rect', { x: X(0) - 10, y: Y(ex.e_extrap) - 10, width: 20, height: 20, fill: 'transparent' }));
+    gx.appendChild(svgEl('path', { d: 'M' + X(0) + ' ' + (Y(ex.e_extrap) - 7) + 'l7 7l-7 7l-7-7z', fill: T().text, stroke: T().ring, 'stroke-width': 2 }));
+    gx.addEventListener('pointermove', function (e) { showTip(e, [{ value: fE(ex.e_extrap, 6) + ' Eₕ', label: 'extrapolated (ΔE → 0)' }]); });
     gx.addEventListener('pointerleave', hideTip);
     svg.appendChild(gx);
+    var lab = svgEl('text', { x: X(0) - 10, y: Y(ex.e_extrap) + 20, 'text-anchor': 'end', 'font-size': 14, 'font-family': 'monospace', fill: T().text });
+    lab.textContent = 'E(ΔE→0) ' + fE(ex.e_extrap, 6); svg.appendChild(lab);
     host.appendChild(svg);
+    if (off.length) host.appendChild(el('p', { class: 'wz-note' }, 'Off-scale, not in fit: thresh_cipsi ' +
+      off.map(function (p) { return p.thresh + ' (ΔE ' + fE(p.x, 2) + ' mEₕ)'; }).join(', ') + '. See the table below.'));
   }
 
   /* ---------- VibeMol live viewer (optional, from the orbital step) ---------- */
@@ -780,7 +798,7 @@
 
   R.ext = {
     describe: function (s) {
-      $('wzText').textContent = 'Repeating TPSCI with tighter thresholds shrinks the PT2 correction. Plotting E(TPSCI) against ΔE(PT2) and fitting a line through the tightest points gives the energy at ΔE(PT2) = 0, an estimate of the exact (FCI) energy in this active space.';
+      $('wzText').textContent = 'Repeating TPSCI with tighter thresholds shrinks the PT2 correction ΔE = E(TPSCI+PT2) − E(TPSCI). Plotting E(TPSCI) and E(TPSCI+PT2) against ΔE and fitting straight lines through the tightest points, both lines meet at ΔE = 0: the extrapolated estimate of the exact (FCI) energy in this active space.';
       settings([['thresh_cipsi', s.scan.map(function (r) { return r.thresh; }).join(', ')], ['Fit', 'linear, tightest ' + s.extrapolation[0].points.filter(function (p) { return p.fit; }).length + ' points']]);
       clear($('wzExtra'));
     },
@@ -793,8 +811,8 @@
       var ch = el('div', { class: 'chart' }); out.appendChild(ch);
       extrapChart(ch, ex, s.e_fci);
       var tb = el('table', { class: 'mt' }); out.appendChild(tb);
-      table(tb, ['thresh_cipsi', 'States', 'E(TPSCI)', 'ΔE(PT2) (mEₕ)', 'E(+PT2)'], s.scan.map(function (r) {
-        return [r.thresh, r.dim != null ? String(r.dim) : '—', fE(r.e_var[0]), fE((r.e_tot[0] - r.e_var[0]) * 1000, 3), fE(r.e_tot[0])];
+      table(tb, ['thresh_cipsi', 'States', 'E(TPSCI)', 'E(TPSCI+PT2)', 'ΔE (mEₕ)'], s.scan.map(function (r) {
+        return [r.thresh, r.dim != null ? String(r.dim) : '—', fE(r.e_var[0]), fE(r.e_tot[0]), fE((r.e_tot[0] - r.e_var[0]) * 1000, 3)];
       }));
       if (s.extrapolation.length > 1) {
         heading(out, 'All roots');
@@ -818,15 +836,15 @@
     roots.forEach(function (r, i) {
       var y = H - bot - rel[i] / max * (H - top - bot);
       svg.appendChild(svgEl('line', { x1: 110, x2: 300, y1: y, y2: y, stroke: T().series[0], 'stroke-width': 2 }));
-      var t1 = svgEl('text', { x: 100, y: y + 4, 'text-anchor': 'end', 'font-size': 11, 'font-family': 'monospace', fill: T().text });
+      var t1 = svgEl('text', { x: 100, y: y + 4, 'text-anchor': 'end', 'font-size': 14, 'font-family': 'monospace', fill: T().text });
       t1.textContent = 'S = ' + Math.round(r.s); svg.appendChild(t1);
-      var t2 = svgEl('text', { x: 310, y: y + 4, 'font-size': 11, 'font-family': 'monospace', fill: T().axis });
+      var t2 = svgEl('text', { x: 310, y: y + 4, 'font-size': 14, 'font-family': 'monospace', fill: T().axis });
       t2.textContent = fE(rel[i], 1) + ' cm⁻¹'; svg.appendChild(t2);
     });
     var S0 = Math.round(roots[0].s), S1 = Math.round(roots[1].s);
     if (Math.abs(S1 - S0) === 1) {
       var J = -rel[1] / (S1 * (S1 + 1) - S0 * (S0 + 1));     // H = -2J SA·SB -> E(S) = -J S(S+1)
-      var cap = svgEl('text', { x: 4, y: H - 6, 'font-size': 11, 'font-family': 'monospace', fill: T().axis });
+      var cap = svgEl('text', { x: 4, y: H - 6, 'font-size': 14, 'font-family': 'monospace', fill: T().axis });
       cap.textContent = 'Heisenberg fit, H = −2J Sₐ·S_b:  J ≈ ' + fE(J, 1) + ' cm⁻¹  (antiferromagnetic)';
       svg.appendChild(cap);
     }
