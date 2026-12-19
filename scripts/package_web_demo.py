@@ -65,12 +65,12 @@ META = {
 
 # What the GUI was set to for each run (shown on the demo's settings cards).
 SETTINGS = {
-    "h6": dict(scf="RHF", cmf="Newton (cmf_oo_newton), gconv 1e-8", tpsci="thresh_cipsi 1e-3, thresh_foi 1e-4",
+    "h6": dict(scf="RHF", cmf="Newton (cmf_oo_newton), gconv 1e-8", tpsci="thresh_cipsi 1e-3, thresh_foi 1e-4, PT2 thresh_foi 1e-8",
                ansatz="FCI per cluster", spin_adapt=False),
-    "h12": dict(scf="RHF", cmf="Newton (cmf_oo_newton), gconv 1e-8", tpsci="thresh_cipsi 5e-4, thresh_foi 5e-5",
+    "h12": dict(scf="RHF", cmf="Newton (cmf_oo_newton), gconv 1e-8", tpsci="thresh_cipsi 1e-4, thresh_foi 5e-5, PT2 thresh_foi 1e-8",
                 ansatz="FCI per cluster", spin_adapt=False),
     "cr2o": dict(scf="ROHF, density fitting, second-order (Newton) solver", cmf="Newton (cmf_oo_newton), gconv 1e-8",
-                 tpsci="thresh_cipsi 1e-4, thresh_foi 1e-5, 4 roots, spin-adapted, broken-symmetry M_S = 0 reference",
+                 tpsci="thresh_cipsi 1e-4, thresh_foi 1e-5, PT2 thresh_foi 1e-8, 4 roots, spin-adapted, broken-symmetry M_S = 0 reference",
                  ansatz="FCI per cluster", spin_adapt=True),
 }
 
