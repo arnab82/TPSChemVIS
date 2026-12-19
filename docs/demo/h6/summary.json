@@ -259,11 +259,155 @@
    "occ": 0.0
   }
  ],
+ "scf": {
+  "cycles": [
+   {
+    "n": 1,
+    "e": -2.49548087780055
+   },
+   {
+    "n": 2,
+    "e": -2.50352322720898
+   },
+   {
+    "n": 3,
+    "e": -2.50641962502288
+   },
+   {
+    "n": 4,
+    "e": -2.50643932843943
+   },
+   {
+    "n": 5,
+    "e": -2.50644022526957
+   },
+   {
+    "n": 6,
+    "e": -2.50644027666315
+   },
+   {
+    "n": 7,
+    "e": -2.5064402766649
+   }
+  ],
+  "e_guess": null,
+  "converged": true
+ },
+ "scan": [
+  {
+   "thresh": "3e-2",
+   "e_var": [
+    -2.8651361442498993
+   ],
+   "e_tot": [
+    -2.8773145485514067
+   ],
+   "dim": 7
+  },
+  {
+   "thresh": "1e-2",
+   "e_var": [
+    -2.8846470015865813
+   ],
+   "e_tot": [
+    -2.885935889691851
+   ],
+   "dim": 41
+  },
+  {
+   "thresh": "5e-3",
+   "e_var": [
+    -2.8851715262052475
+   ],
+   "e_tot": [
+    -2.886133809680412
+   ],
+   "dim": 57
+  },
+  {
+   "thresh": "2e-3",
+   "e_var": [
+    -2.8867333092508303
+   ],
+   "e_tot": [
+    -2.8872442429097966
+   ],
+   "dim": 129
+  },
+  {
+   "thresh": "1e-3",
+   "e_var": [
+    -2.887554369389156
+   ],
+   "e_tot": [
+    -2.887568762327136
+   ],
+   "dim": 222
+  }
+ ],
+ "extrapolation": [
+  {
+   "root": 0,
+   "e_extrap": -2.8876975543934624,
+   "slope": -2.4073529730686163,
+   "rms": 0.00017959243097518922,
+   "points": [
+    {
+     "de_pt2": -0.012178404301507406,
+     "e_var": -2.8651361442498993,
+     "thresh": "3e-2",
+     "fit": false
+    },
+    {
+     "de_pt2": -0.0012888881052699475,
+     "e_var": -2.8846470015865813,
+     "thresh": "1e-2",
+     "fit": true
+    },
+    {
+     "de_pt2": -0.0009622834751645826,
+     "e_var": -2.8851715262052475,
+     "thresh": "5e-3",
+     "fit": true
+    },
+    {
+     "de_pt2": -0.0005109336589663727,
+     "e_var": -2.8867333092508303,
+     "thresh": "2e-3",
+     "fit": true
+    },
+    {
+     "de_pt2": -1.4392937980112208e-05,
+     "e_var": -2.887554369389156,
+     "thresh": "1e-3",
+     "fit": true
+    }
+   ]
+  }
+ ],
+ "frozen_docc": 0,
+ "settings": {
+  "scf": "RHF",
+  "cmf": "Newton (cmf_oo_newton), gconv 1e-8",
+  "tpsci": "thresh_cipsi 1e-3, thresh_foi 1e-4",
+  "ansatz": "FCI per cluster",
+  "spin_adapt": false
+ },
+ "orbital_pictures": [
+  "orbitals/act_1.png",
+  "orbitals/act_2.png",
+  "orbitals/act_3.png",
+  "orbitals/act_4.png",
+  "orbitals/act_5.png",
+  "orbitals/act_6.png"
+ ],
  "files": {
   "xyz": "geometry.xyz",
   "orbitals": "orbitals.molden",
   "active": "Cact.molden",
   "cmf_log": "cmf.out",
-  "tpsci_log": "export.out"
+  "tpsci_log": "export.out",
+  "scf_log": "scf.log",
+  "scan_log": "scan.out"
  }
 }

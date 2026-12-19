@@ -637,59 +637,85 @@ td:first-child{font-family:var(--mono);color:var(--text)}
 }
 
 
-/* ── LIVE DEMO ── */
-.ex-picker{display:flex;gap:.6rem;flex-wrap:wrap;margin-bottom:1.6rem}
-.ex-btn{
-  font-family:var(--mono);font-size:.78rem;padding:.55rem 1rem;cursor:pointer;
-  background:var(--surface);color:var(--text-2);border:1px solid var(--border);text-align:left;
-}
-.ex-btn small{display:block;font-size:.62rem;color:var(--text-muted);letter-spacing:.04em;margin-top:.15rem}
-.ex-btn:hover{border-color:var(--text-2)}
-.ex-btn.on{border-color:var(--pos);color:var(--text);background:var(--pos-dim)}
-.ex-head{display:grid;grid-template-columns:1.2fr 1fr;gap:2rem;align-items:start;margin-bottom:1.6rem}
-.ex-title{font-family:var(--mono);font-size:1.3rem;margin-bottom:.2rem}
-.ex-sub{font-family:var(--mono);font-size:.75rem;color:var(--text-muted);margin-bottom:.7rem}
-.ex-blurb{font-size:.9rem;color:var(--text-2);margin-bottom:1rem;max-width:560px}
-.ex-head .demo-meta{margin-bottom:0}
-#exTags .demo-tag{text-transform:none;letter-spacing:.06em}
-.stat-row{display:grid;grid-template-columns:1fr 1fr;gap:.5rem}
-.stat{background:var(--surface);border:1px solid var(--border);padding:.6rem .8rem}
-.stat .k{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted)}
-.stat .v{font-family:var(--mono);font-size:1.02rem;color:var(--text);margin-top:.15rem;font-variant-numeric:tabular-nums}
-.stat .d{font-family:var(--mono);font-size:.64rem;color:var(--text-2)}
-.geo-wrap{margin-top:.9rem;border:1px solid var(--border);background:var(--surface)}
+/* ── WORKFLOW DEMO ── */
+.wz-steps{list-style:none;display:grid;grid-template-columns:repeat(9,1fr);gap:0;margin:0 0 2rem;border-bottom:1px solid var(--border);counter-reset:wz}
+.wz-step button{width:100%;background:none;border:0;border-bottom:2px solid transparent;padding:.55rem .25rem .7rem;cursor:pointer;
+  font-family:var(--mono);font-size:.64rem;letter-spacing:.04em;color:var(--text-muted);text-align:left;line-height:1.35}
+.wz-step button b{display:block;font-size:.62rem;font-weight:400;letter-spacing:.12em;color:var(--text-muted);margin-bottom:.15rem}
+.wz-step button:disabled{cursor:not-allowed;opacity:.45}
+.wz-step.done button{color:var(--text-2)}
+.wz-step.done button b::after{content:' ✓';color:var(--pos)}
+.wz-step.on button{color:var(--text);border-bottom-color:var(--pos)}
+.wz-step.on button b{color:var(--pos)}
+.wz-panel{display:grid;grid-template-columns:1fr 1.45fr;gap:2.5rem;align-items:start}
+.wz-settings{border:1px solid var(--border);background:var(--surface);margin:.4rem 0 1.1rem}
+.wz-settings .row{display:grid;grid-template-columns:8.5rem 1fr;gap:.6rem;padding:.45rem .75rem;border-bottom:1px solid var(--row-line);font-size:.78rem}
+.wz-settings .row:last-child{border-bottom:0}
+.wz-settings .row span:first-child{font-family:var(--mono);font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--text-muted);padding-top:.1rem}
+.wz-settings .row span:last-child{color:var(--text);font-family:var(--mono);font-size:.74rem}
+.wz-actions{display:flex;gap:.6rem;flex-wrap:wrap;align-items:center}
+.btn-run{font-family:var(--mono);font-size:.8rem;font-weight:700;padding:.6rem 1.3rem;background:var(--pos);color:var(--on-accent);border:0;cursor:pointer}
+.btn-run:disabled{opacity:.5;cursor:progress}
+.btn-ghost{font-family:var(--mono);font-size:.76rem;padding:.58rem 1rem;background:none;color:var(--text-2);border:1px solid var(--border);cursor:pointer}
+.btn-ghost:hover{border-color:var(--text-2);color:var(--text)}
+.wz-extra{margin-top:1.2rem}
+.wz-run{margin-bottom:1rem}
+.wz-progress{height:3px;background:var(--surface-2);overflow:hidden;margin-bottom:.6rem}
+.wz-progress i{display:block;height:100%;width:0;background:var(--pos);transition:width .12s linear}
+.wz-stream{height:170px;overflow:hidden;font-family:var(--mono);font-size:.64rem;line-height:1.5;color:var(--text-2);background:var(--bg);border:1px solid var(--border);padding:.5rem .7rem;white-space:pre}
+.wz-empty{padding:3rem 1rem;text-align:center;color:var(--text-muted);font-family:var(--mono);font-size:.75rem}
+.wz-note{margin-top:2rem;font-size:.78rem;color:var(--text-muted);max-width:720px}
+.mol-cards{display:grid;grid-template-columns:1fr;gap:.6rem}
+.mol-card{display:grid;grid-template-columns:110px 1fr;gap:.9rem;align-items:center;text-align:left;cursor:pointer;
+  background:var(--surface);border:1px solid var(--border);padding:.55rem .7rem;color:var(--text-2)}
+.mol-card:hover{border-color:var(--text-2)}
+.mol-card.on{border-color:var(--pos);background:var(--pos-dim)}
+.mol-card svg{width:110px;height:56px;display:block}
+.mol-card strong{display:block;font-family:var(--mono);font-size:.86rem;color:var(--text)}
+.mol-card small{display:block;font-family:var(--mono);font-size:.64rem;color:var(--text-muted);margin-top:.15rem}
+.stat-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:.5rem;margin-bottom:1rem}
+.stat{background:var(--surface);border:1px solid var(--border);padding:.55rem .75rem}
+.stat .k{font-family:var(--mono);font-size:.58rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted)}
+.stat .v{font-family:var(--mono);font-size:.98rem;color:var(--text);margin-top:.1rem;font-variant-numeric:tabular-nums}
+.stat .d{font-family:var(--mono);font-size:.62rem;color:var(--text-2)}
+.geo-wrap{border:1px solid var(--border);background:var(--surface);margin-bottom:1rem}
 .geo-wrap svg{display:block;width:100%;height:auto}
 .inl{color:var(--pos)}
-.sel-label{display:block;font-family:var(--mono);font-size:.62rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin:.4rem 0 .3rem}
-.sel{width:100%;background:var(--surface);color:var(--text);border:1px solid var(--border);padding:.45rem .5rem;font-family:var(--mono);font-size:.78rem}
-.orb-list{margin-top:.7rem;max-height:300px;overflow:auto;border:1px solid var(--border)}
-.orb-row{display:grid;grid-template-columns:3.2rem 1fr 3rem;gap:.4rem;width:100%;padding:.35rem .6rem;background:none;border:none;border-bottom:1px solid var(--row-line);
-  color:var(--text-2);font-family:var(--mono);font-size:.72rem;text-align:left;cursor:pointer}
-.orb-row:hover,.orb-row:focus-visible{background:var(--surface);color:var(--text);outline:none}
-.orb-row.on{background:var(--pos-dim);color:var(--text)}
-.orb-row .occ{text-align:right;color:var(--text-muted)}
-.viewer{position:relative;height:560px;background:var(--surface-2)}
-.viewer iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
-.viewer-msg{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1rem;
-  text-align:center;padding:2rem;font-size:.85rem;color:var(--text-2)}
-.btn-mini{font-family:var(--mono);font-size:.75rem;padding:.5rem 1rem;background:var(--pos);color:var(--on-accent);border:0;cursor:pointer;font-weight:700}
-.chart{position:relative}
+.out-h{font-family:var(--mono);font-size:.6rem;letter-spacing:.12em;text-transform:uppercase;color:var(--text-muted);margin:1.1rem 0 .45rem}
+.part-bar{display:flex;height:34px;border:1px solid var(--border);overflow:hidden;gap:2px;background:var(--surface)}
+.part-bar div{display:flex;align-items:center;justify-content:center;font-family:var(--mono);font-size:.66rem;color:var(--on-accent);min-width:2.2rem;white-space:nowrap;overflow:hidden}
+.part-legend{display:flex;gap:1rem;flex-wrap:wrap;margin-top:.45rem;font-family:var(--mono);font-size:.64rem;color:var(--text-2)}
+.part-legend i{display:inline-block;width:10px;height:10px;margin-right:.35rem;vertical-align:-1px}
+.carousel{position:relative;background:#0b1218;border:1px solid var(--border);aspect-ratio:16/9;display:flex;align-items:center;justify-content:center}
+.carousel img{max-width:100%;max-height:100%;display:block}
+.carousel iframe{position:absolute;inset:0;width:100%;height:100%;border:0}
+.car-nav{position:absolute;top:50%;transform:translateY(-50%);width:38px;height:38px;border:1px solid rgba(255,255,255,.2);background:rgba(8,12,16,.6);color:#dde6f0;cursor:pointer;font-size:1rem}
+.car-nav:hover{border-color:#0fb8d4;color:#0fb8d4}
+.car-prev{left:.6rem}.car-next{right:.6rem}
+.car-cap{position:absolute;left:.75rem;bottom:.6rem;font-family:var(--mono);font-size:.7rem;color:#dde6f0;background:rgba(8,12,16,.65);padding:.3rem .55rem}
+.car-thumbs{display:flex;gap:.35rem;flex-wrap:wrap;margin-top:.6rem}
+.car-thumbs button{width:34px;height:28px;font-family:var(--mono);font-size:.66rem;cursor:pointer;background:var(--surface);color:var(--text-2);border:1px solid var(--border);border-bottom-width:3px}
+.car-thumbs button.on{color:var(--text);background:var(--pos-dim)}
+.chart{position:relative;margin-bottom:.4rem}
 .chart svg{display:block;width:100%;height:auto;overflow:visible}
-.chart .lg{display:flex;gap:1rem;flex-wrap:wrap;font-family:var(--mono);font-size:.66rem;color:var(--text-2);margin-bottom:.4rem}
+.chart .lg{display:flex;gap:1rem;flex-wrap:wrap;font-family:var(--mono);font-size:.64rem;color:var(--text-2);margin-bottom:.35rem}
 .chart .lg i{display:inline-block;width:14px;height:2px;vertical-align:middle;margin-right:.4rem}
-.chart .lg i.dash{background:none;border-top:2px dashed #6b7f92;height:0}
+.chart .lg i.dash{background:none;border-top:2px dashed var(--text-muted);height:0}
+.chart .lg i.dot{width:8px;height:8px;border-radius:50%;background:none;border:2px solid currentColor}
 .logbox{margin-top:.9rem;border:1px solid var(--border)}
-.logbox summary{cursor:pointer;padding:.45rem .7rem;font-family:var(--mono);font-size:.68rem;color:var(--text-2);background:var(--surface)}
+.logbox summary{cursor:pointer;padding:.45rem .7rem;font-family:var(--mono);font-size:.66rem;color:var(--text-2);background:var(--surface)}
 .logbox summary span{color:var(--text-muted)}
-.logbox pre{max-height:320px;overflow:auto;padding:.7rem;font-family:var(--mono);font-size:.66rem;line-height:1.5;color:var(--text-2);white-space:pre}
+.logbox pre{max-height:300px;overflow:auto;padding:.7rem;font-family:var(--mono);font-size:.64rem;line-height:1.5;color:var(--text-2);white-space:pre}
 .tip{position:fixed;z-index:200;pointer-events:none;display:none;background:var(--tip-bg);border:1px solid var(--border);padding:.45rem .6rem;
   font-family:var(--mono);font-size:.68rem;color:var(--text-2);box-shadow:0 6px 18px rgba(0,0,0,.25)}
 .tip b{color:var(--text);font-weight:700}
 .tip .row{display:flex;align-items:center;gap:.45rem;white-space:nowrap}
 .tip .row i{display:inline-block;width:12px;height:2px}
-.ladder{margin-top:1rem}
-.ladder svg{width:100%;height:auto;display:block}
-@media(max-width:860px){.ex-head{grid-template-columns:1fr}.viewer{height:360px}}
+@media(max-width:960px){
+  .wz-steps{grid-template-columns:repeat(5,1fr)}
+  .wz-panel{grid-template-columns:1fr}
+}
+@media(max-width:560px){.wz-steps{grid-template-columns:repeat(3,1fr)}}
 
 /* ── FOOTER ── */
 footer{
@@ -1017,109 +1043,39 @@ a:focus-visible{outline:2px solid var(--pos);outline-offset:3px}
 <!-- DEMO -->
 <div class="demo-wrap" id="demo">
 <div class="demo-inner">
-  <p class="section-label">Live demo · stored results</p>
-  <h2 class="section-heading">Real runs, replayed in your browser</h2>
-  <p class="section-sub">Each example was run through the TPSChemVIS pipeline (PySCF → SPADE → CMF → TPSCI) and its outputs saved with this site. Pick a system and step through what the app produced, with 3D orbitals, convergence and the raw Julia logs.</p>
+  <p class="section-label">Try it</p>
+  <h2 class="section-heading">Run a TPSCI workflow</h2>
+  <p class="section-sub">Pick a molecule and take it through every stage of a TPSCI calculation, from SCF to the extrapolated energy. Each step shows the settings TPSChemVIS used and the output it produced for that molecule.</p>
 
-  <div class="ex-picker" id="exPicker" role="tablist" aria-label="Example system"></div>
-  <div class="ex-head">
-    <div>
-      <h3 class="ex-title" id="exTitle">Loading examples…</h3>
-      <p class="ex-sub" id="exSub"></p>
-      <p class="ex-blurb" id="exBlurb"></p>
-      <div class="demo-meta" id="exTags"></div>
+  <ol class="wz-steps" id="wzSteps" aria-label="Workflow steps"></ol>
+
+  <div class="wz-panel" id="wzPanel" aria-live="polite">
+    <div class="wz-left">
+      <p class="demo-desc-label" id="wzKicker"></p>
+      <h3 class="demo-desc-title" id="wzTitle"></h3>
+      <p class="demo-desc-body" id="wzText"></p>
+      <div class="wz-settings" id="wzSettings"></div>
+      <div class="wz-actions">
+        <button class="btn-run" id="wzRun" type="button">Run</button>
+        <button class="btn-ghost" id="wzNext" type="button" hidden>Next step →</button>
+        <button class="btn-ghost" id="wzAll" type="button">Run all steps</button>
+      </div>
+      <div class="wz-extra" id="wzExtra"></div>
     </div>
-    <div class="stat-row" id="exStats"></div>
-  </div>
-
-  <div class="demo-tabs" role="tablist" aria-label="Pipeline step">
-    <button class="demo-tab on" data-step="0" role="tab">01 Molecule</button>
-    <button class="demo-tab" data-step="1" role="tab">02 Orbitals</button>
-    <button class="demo-tab" data-step="2" role="tab">03 Clusters</button>
-    <button class="demo-tab" data-step="3" role="tab">04 CMF</button>
-    <button class="demo-tab" data-step="4" role="tab">05 TPSCI</button>
-  </div>
-
-  <div class="demo-panel on" id="ds0">
-    <div>
-      <p class="demo-desc-label">Step 01 · Load</p>
-      <h3 class="demo-desc-title">SCF checkpoint</h3>
-      <p class="demo-desc-body" id="molText"></p>
-      <div class="demo-saves"><p class="demo-saves-label">Files from this run</p><div id="molFiles"></div></div>
-    </div>
-    <div class="mock">
-      <div class="mock-bar"><span class="mock-dot"></span> <span id="molBar">Load</span></div>
-      <div class="mock-body">
-        <div class="info-grid" id="molInfo"></div>
-        <div class="geo-wrap" id="molGeo"></div>
+    <div class="wz-right">
+      <div class="mock">
+        <div class="mock-bar"><span class="mock-dot" id="wzDot"></span> <span id="wzBar"></span></div>
+        <div class="mock-body">
+          <div class="wz-run" id="wzRunBox" hidden>
+            <div class="wz-progress"><i id="wzProg"></i></div>
+            <pre class="wz-stream" id="wzStream"></pre>
+          </div>
+          <div id="wzOut"></div>
+        </div>
       </div>
     </div>
   </div>
-
-  <div class="demo-panel" id="ds1">
-    <div>
-      <p class="demo-desc-label">Step 02 · Visualize</p>
-      <h3 class="demo-desc-title">Orbitals in 3D</h3>
-      <p class="demo-desc-body">The same molden files the app writes, rendered by <a class="inl" href="https://vibemol.org/" target="_blank" rel="noopener">VibeMol</a>. Choose a set, then click an orbital to draw its isosurface. Drag to rotate.</p>
-      <label class="sel-label" for="orbSet">Orbital set</label>
-      <select class="sel" id="orbSet"></select>
-      <div class="orb-list" id="orbList"></div>
-    </div>
-    <div class="mock">
-      <div class="mock-bar"><span class="mock-dot"></span> <span id="orbBar">VibeMol</span></div>
-      <div class="viewer" id="viewer">
-        <div class="viewer-msg" id="viewerMsg">Click <b>Load 3D viewer</b> to open the orbitals in VibeMol (loads from vibemol.org).<br><button class="btn-mini" id="viewerGo">Load 3D viewer</button></div>
-      </div>
-    </div>
-  </div>
-
-  <div class="demo-panel" id="ds2">
-    <div>
-      <p class="demo-desc-label">Step 03 · Clusters</p>
-      <h3 class="demo-desc-title">SPADE partitioning</h3>
-      <p class="demo-desc-body" id="clText"></p>
-    </div>
-    <div class="mock">
-      <div class="mock-bar"><span class="mock-dot"></span> Clusters · SPADE</div>
-      <div class="mock-body">
-        <div class="geo-wrap" id="clGeo"></div>
-        <table class="mt" id="clTable"></table>
-      </div>
-    </div>
-  </div>
-
-  <div class="demo-panel" id="ds3">
-    <div>
-      <p class="demo-desc-label">Step 04 · CMF</p>
-      <h3 class="demo-desc-title">Orbital-optimized cluster mean field</h3>
-      <p class="demo-desc-body" id="cmfText"></p>
-      <table class="mt" id="cmfTable"></table>
-    </div>
-    <div class="mock">
-      <div class="mock-bar"><span class="mock-dot"></span> CMF · Newton · energy per step</div>
-      <div class="mock-body">
-        <div class="chart" id="cmfChart"></div>
-        <details class="logbox"><summary>cmf.out <span id="cmfLogSize"></span></summary><pre id="cmfLog"></pre></details>
-      </div>
-    </div>
-  </div>
-
-  <div class="demo-panel" id="ds4">
-    <div>
-      <p class="demo-desc-label">Step 05 · TPSCI</p>
-      <h3 class="demo-desc-title">Tensor product state CI + PT2</h3>
-      <p class="demo-desc-body" id="tpText"></p>
-      <table class="mt" id="tpTable"></table>
-      <div id="tpLadder"></div>
-    </div>
-    <div class="mock">
-      <div class="mock-bar"><span class="mock-dot"></span> TPSCI · energy per iteration</div>
-      <div class="mock-body">
-        <div class="chart" id="tpChart"></div>
-        <details class="logbox"><summary>export.out <span id="tpLogSize"></span></summary><pre id="tpLog"></pre></details>
-      </div>
-    </div>
-  </div>
+  <p class="wz-note">Calculations were run with TPSChemVIS, PySCF and TPSChem.jl; this page replays their saved outputs, so the Run buttons need no installation. Download any file from a step to inspect it.</p>
 </div><!-- .demo-inner -->
 </div><!-- .demo-wrap -->
 <div class="tip" id="tip" role="status" aria-live="polite"></div>

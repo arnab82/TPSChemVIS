@@ -1,0 +1,1202 @@
+[tpsci] Julia threads = 1
+[tpsci] loading CMF result from /tmp/claude-0/s/114072053949/scratchpad/cr2o.qcproj/cmf/cmf_result.jld2
+[tpsci] building cluster eigenbasis (spin_adapt=True)
+[tpsci] TPSCI reference Fock config = FockConfig{2}(((3, 0), (0, 3)))
+IDX001:DIM1024:001|002|003|004|005|
+ Number of embedded electrons a,b: 1.500000 1.500000
+ Preparing to compute : 
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 0  Dimension: 5        
+ Compute higher and lower Ms components
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 1  Dimension: 5        
+ Preparing to compute : 
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 1  Dimension: 25       
+ Compute higher and lower Ms components
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 2  Dimension: 10       
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 0  Dimension: 10       
+ Preparing to compute : 
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 1  Dimension: 50       
+ Compute higher and lower Ms components
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 2  Dimension: 50       
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 3  Dimension: 10       
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ Preparing to compute : 
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 2  Dimension: 100      
+ Compute higher and lower Ms components
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 3  Dimension: 50       
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 4  Dimension: 5        
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 1  Dimension: 50       
+ FCIAnsatz:: #Orbs = 5   #α = 4  #β = 0  Dimension: 5        
+ Preparing to compute : 
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 2  Dimension: 100      
+ Compute higher and lower Ms components
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 3  Dimension: 100      
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 4  Dimension: 25       
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 5  Dimension: 1        
+ FCIAnsatz:: #Orbs = 5   #α = 4  #β = 1  Dimension: 25       
+ FCIAnsatz:: #Orbs = 5   #α = 5  #β = 0  Dimension: 1        
+
+
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 2  Dimension: 50       
+   State    1 Energy:  -5.51173231 S2:   3.75000000
+   State    2 Energy:  -5.42389990 S2:   0.75000000
+   State    3 Energy:  -5.42383433 S2:   0.75000000
+   State    4 Energy:  -5.42344368 S2:   0.75000000
+   State    5 Energy:  -5.42209697 S2:   0.75000000
+   State    6 Energy:  -5.41857306 S2:   0.75000000
+   State    7 Energy:  -5.41852302 S2:   3.75000000
+   State    8 Energy:  -5.41792262 S2:   3.75000000
+   State    9 Energy:  -5.41768661 S2:   3.75000000
+   State   10 Energy:  -5.37807460 S2:   3.75000000
+   State   11 Energy:  -5.37795025 S2:   3.75000000
+   State   12 Energy:  -5.37741246 S2:   0.75000000
+   State   13 Energy:  -5.37546896 S2:   0.75000000
+   State   14 Energy:  -5.37534083 S2:   0.75000000
+   State   15 Energy:  -5.35108065 S2:   3.75000000
+   State   16 Energy:  -5.34320333 S2:   0.75000000
+   State   17 Energy:  -5.34312366 S2:   0.75000000
+   State   18 Energy:  -5.34292600 S2:   0.75000000
+   State   19 Energy:  -5.33447231 S2:   0.75000000
+   State   20 Energy:  -5.32649933 S2:   0.75000000
+   State   21 Energy:  -5.32128206 S2:   0.75000000
+   State   22 Energy:  -5.31893146 S2:   0.75000000
+   State   23 Energy:  -5.31874916 S2:   0.75000000
+   State   24 Energy:  -5.31593845 S2:   0.75000000
+   State   25 Energy:  -5.30717573 S2:   0.75000000
+   State   26 Energy:  -5.30712908 S2:   0.75000000
+   State   27 Energy:  -5.29342148 S2:   3.75000000
+   State   28 Energy:  -5.28699662 S2:   3.75000000
+   State   29 Energy:  -5.28689001 S2:   3.75000000
+   State   30 Energy:  -5.27669054 S2:   0.75000000
+   State   31 Energy:  -5.26927682 S2:   0.75000000
+   State   32 Energy:  -5.26914214 S2:   0.75000000
+   State   33 Energy:  -5.25080366 S2:   0.75000000
+   State   34 Energy:  -5.24626238 S2:   0.75000000
+   State   35 Energy:  -5.23621634 S2:   0.75000000
+   State   36 Energy:  -5.23420498 S2:   0.75000000
+   State   37 Energy:  -5.23404768 S2:   0.75000000
+   State   38 Energy:  -5.22417514 S2:   0.75000000
+   State   39 Energy:  -5.22397526 S2:   0.75000000
+   State   40 Energy:  -5.21574164 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 1  Dimension: 50       
+   State    1 Energy:  -5.79579250 S2:   6.00000000
+   State    2 Energy:  -5.77278361 S2:   6.00000000
+   State    3 Energy:  -5.74966472 S2:   2.00000000
+   State    4 Energy:  -5.73800676 S2:   2.00000000
+   State    5 Energy:  -5.73764557 S2:   2.00000000
+   State    6 Energy:  -5.71965871 S2:   6.00000000
+   State    7 Energy:  -5.71939501 S2:   6.00000000
+   State    8 Energy:  -5.70402866 S2:   6.00000000
+   State    9 Energy:  -5.70156272 S2:   2.00000000
+   State   10 Energy:  -5.68916929 S2:   2.00000000
+   State   11 Energy:  -5.68901355 S2:   2.00000000
+   State   12 Energy:  -5.68851909 S2:   2.00000000
+   State   13 Energy:  -5.68645448 S2:   2.00000000
+   State   14 Energy:  -5.67814776 S2:   2.00000000
+   State   15 Energy:  -5.67787900 S2:   2.00000000
+   State   16 Energy:  -5.67740157 S2:   2.00000000
+   State   17 Energy:  -5.67449320 S2:   2.00000000
+   State   18 Energy:  -5.67042203 S2:   2.00000000
+   State   19 Energy:  -5.65208862 S2:   2.00000000
+   State   20 Energy:  -5.65151897 S2:   2.00000000
+   State   21 Energy:  -5.63800944 S2:   2.00000000
+   State   22 Energy:  -5.63768981 S2:   2.00000000
+   State   23 Energy:  -5.63127253 S2:   2.00000000
+   State   24 Energy:  -5.62831205 S2:   2.00000000
+   State   25 Energy:  -5.62804365 S2:   2.00000000
+   State   26 Energy:  -5.62562776 S2:   2.00000000
+   State   27 Energy:  -5.62496141 S2:   2.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 2  Dimension: 10       
+   State    1 Energy:  -4.41377399 S2:   2.00000000
+   State    2 Energy:  -4.41351871 S2:   2.00000000
+   State    3 Energy:  -4.39253079 S2:   2.00000000
+   State    4 Energy:  -4.29722367 S2:   2.00000000
+   State    5 Energy:  -4.29706537 S2:   2.00000000
+   State    6 Energy:  -4.28341407 S2:   2.00000000
+   State    7 Energy:  -4.26585049 S2:   2.00000000
+   State    8 Energy:  -4.20800258 S2:   2.00000000
+   State    9 Energy:  -4.20779303 S2:   2.00000000
+   State   10 Energy:  -4.16287306 S2:   2.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 3  Dimension: 50       
+   State    1 Energy:  -5.79579250 S2:   6.00000000
+   State    2 Energy:  -5.77278361 S2:   6.00000000
+   State    3 Energy:  -5.74966472 S2:   2.00000000
+   State    4 Energy:  -5.73800676 S2:   2.00000000
+   State    5 Energy:  -5.73764557 S2:   2.00000000
+   State    6 Energy:  -5.71965871 S2:   6.00000000
+   State    7 Energy:  -5.71939501 S2:   6.00000000
+   State    8 Energy:  -5.70402866 S2:   6.00000000
+   State    9 Energy:  -5.70156272 S2:   2.00000000
+   State   10 Energy:  -5.68916929 S2:   2.00000000
+   State   11 Energy:  -5.68901355 S2:   2.00000000
+   State   12 Energy:  -5.68851909 S2:   2.00000000
+   State   13 Energy:  -5.68645448 S2:   2.00000000
+   State   14 Energy:  -5.67814776 S2:   2.00000000
+   State   15 Energy:  -5.67787900 S2:   2.00000000
+   State   16 Energy:  -5.67740157 S2:   2.00000000
+   State   17 Energy:  -5.67449320 S2:   2.00000000
+   State   18 Energy:  -5.67042203 S2:   2.00000000
+   State   19 Energy:  -5.65208862 S2:   2.00000000
+   State   20 Energy:  -5.65151897 S2:   2.00000000
+   State   21 Energy:  -5.63800944 S2:   2.00000000
+   State   22 Energy:  -5.63768981 S2:   2.00000000
+   State   23 Energy:  -5.63127253 S2:   2.00000000
+   State   24 Energy:  -5.62831205 S2:   2.00000000
+   State   25 Energy:  -5.62804365 S2:   2.00000000
+   State   26 Energy:  -5.62562776 S2:   2.00000000
+   State   27 Energy:  -5.62496141 S2:   2.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 3  Dimension: 10       
+   State    1 Energy:  -5.51173231 S2:   3.75000000
+   State    2 Energy:  -5.41852302 S2:   3.75000000
+   State    3 Energy:  -5.41792262 S2:   3.75000000
+   State    4 Energy:  -5.41768661 S2:   3.75000000
+   State    5 Energy:  -5.37807460 S2:   3.75000000
+   State    6 Energy:  -5.37795025 S2:   3.75000000
+   State    7 Energy:  -5.35108065 S2:   3.75000000
+   State    8 Energy:  -5.29342148 S2:   3.75000000
+   State    9 Energy:  -5.28699662 S2:   3.75000000
+   State   10 Energy:  -5.28689001 S2:   3.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 4  Dimension: 25       
+   State    1 Energy:  -5.39911621 S2:   8.75000000
+   State    2 Energy:  -5.29196554 S2:   3.75000000
+   State    3 Energy:  -5.29109132 S2:   3.75000000
+   State    4 Energy:  -5.29016455 S2:   3.75000000
+   State    5 Energy:  -5.27789278 S2:   3.75000000
+   State    6 Energy:  -5.27081451 S2:   3.75000000
+   State    7 Energy:  -5.27018068 S2:   3.75000000
+   State    8 Energy:  -5.26989319 S2:   3.75000000
+   State    9 Energy:  -5.26770158 S2:   3.75000000
+   State   10 Energy:  -5.26744717 S2:   3.75000000
+   State   11 Energy:  -5.24340595 S2:   3.75000000
+   State   12 Energy:  -5.24065807 S2:   3.75000000
+   State   13 Energy:  -5.24028116 S2:   3.75000000
+   State   14 Energy:  -5.23706746 S2:   3.75000000
+   State   15 Energy:  -5.23627963 S2:   3.75000000
+   State   16 Energy:  -5.22256072 S2:   3.75000000
+   State   17 Energy:  -5.22179719 S2:   3.75000000
+   State   18 Energy:  -5.22141538 S2:   3.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 4  Dimension: 5        
+   State    1 Energy:  -5.79579250 S2:   6.00000000
+   State    2 Energy:  -5.77278361 S2:   6.00000000
+   State    3 Energy:  -5.71965871 S2:   6.00000000
+   State    4 Energy:  -5.71939501 S2:   6.00000000
+   State    5 Energy:  -5.70402866 S2:   6.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 4  #β = 0  Dimension: 5        
+   State    1 Energy:  -5.79579250 S2:   6.00000000
+   State    2 Energy:  -5.77278361 S2:   6.00000000
+   State    3 Energy:  -5.71965871 S2:   6.00000000
+   State    4 Energy:  -5.71939501 S2:   6.00000000
+   State    5 Energy:  -5.70402866 S2:   6.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 2  Dimension: 100      
+   State    1 Energy:  -5.39911621 S2:   8.75000000
+   State    2 Energy:  -5.29196554 S2:   3.75000000
+   State    3 Energy:  -5.29109132 S2:   3.75000000
+   State    4 Energy:  -5.29016455 S2:   3.75000000
+   State    5 Energy:  -5.27789278 S2:   3.75000000
+   State    6 Energy:  -5.27081451 S2:   3.75000000
+   State    7 Energy:  -5.27018068 S2:   3.75000000
+   State    8 Energy:  -5.26989319 S2:   3.75000000
+   State    9 Energy:  -5.26770158 S2:   3.75000000
+   State   10 Energy:  -5.26744717 S2:   3.75000000
+   State   11 Energy:  -5.25117722 S2:   0.75000000
+   State   12 Energy:  -5.25059754 S2:   0.75000000
+   State   13 Energy:  -5.24497670 S2:   0.75000000
+   State   14 Energy:  -5.24340595 S2:   3.75000000
+   State   15 Energy:  -5.24065807 S2:   3.75000000
+   State   16 Energy:  -5.24028116 S2:   3.75000000
+   State   17 Energy:  -5.23706746 S2:   3.75000000
+   State   18 Energy:  -5.23627963 S2:   3.75000000
+   State   19 Energy:  -5.23290370 S2:   0.75000000
+   State   20 Energy:  -5.23062094 S2:   0.75000000
+   State   21 Energy:  -5.22977597 S2:   0.75000000
+   State   22 Energy:  -5.22958845 S2:   0.75000000
+   State   23 Energy:  -5.22390369 S2:   0.75000000
+   State   24 Energy:  -5.22256072 S2:   3.75000000
+   State   25 Energy:  -5.22252111 S2:   0.75000000
+   State   26 Energy:  -5.22179719 S2:   3.75000000
+   State   27 Energy:  -5.22171549 S2:   0.75000000
+   State   28 Energy:  -5.22141538 S2:   3.75000000
+   State   29 Energy:  -5.21845554 S2:   0.75000000
+   State   30 Energy:  -5.21532038 S2:   0.75000000
+   State   31 Energy:  -5.21353480 S2:   0.75000000
+   State   32 Energy:  -5.20047163 S2:   0.75000000
+   State   33 Energy:  -5.20019145 S2:   0.75000000
+   State   34 Energy:  -5.19871270 S2:   0.75000000
+   State   35 Energy:  -5.19720567 S2:   0.75000000
+   State   36 Energy:  -5.19584159 S2:   0.75000000
+   State   37 Energy:  -5.19470396 S2:   0.75000000
+   State   38 Energy:  -5.18849658 S2:   0.75000000
+   State   39 Energy:  -5.18819677 S2:   0.75000000
+   State   40 Energy:  -5.18405852 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 0  Dimension: 10       
+   State    1 Energy:  -4.41377399 S2:   2.00000000
+   State    2 Energy:  -4.41351871 S2:   2.00000000
+   State    3 Energy:  -4.39253079 S2:   2.00000000
+   State    4 Energy:  -4.29722367 S2:   2.00000000
+   State    5 Energy:  -4.29706537 S2:   2.00000000
+   State    6 Energy:  -4.28341407 S2:   2.00000000
+   State    7 Energy:  -4.26585049 S2:   2.00000000
+   State    8 Energy:  -4.20800258 S2:   2.00000000
+   State    9 Energy:  -4.20779303 S2:   2.00000000
+   State   10 Energy:  -4.16287306 S2:   2.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 4  #β = 1  Dimension: 25       
+   State    1 Energy:  -5.39911621 S2:   8.75000000
+   State    2 Energy:  -5.29196554 S2:   3.75000000
+   State    3 Energy:  -5.29109132 S2:   3.75000000
+   State    4 Energy:  -5.29016455 S2:   3.75000000
+   State    5 Energy:  -5.27789278 S2:   3.75000000
+   State    6 Energy:  -5.27081451 S2:   3.75000000
+   State    7 Energy:  -5.27018068 S2:   3.75000000
+   State    8 Energy:  -5.26989319 S2:   3.75000000
+   State    9 Energy:  -5.26770158 S2:   3.75000000
+   State   10 Energy:  -5.26744717 S2:   3.75000000
+   State   11 Energy:  -5.24340595 S2:   3.75000000
+   State   12 Energy:  -5.24065807 S2:   3.75000000
+   State   13 Energy:  -5.24028116 S2:   3.75000000
+   State   14 Energy:  -5.23706746 S2:   3.75000000
+   State   15 Energy:  -5.23627963 S2:   3.75000000
+   State   16 Energy:  -5.22256072 S2:   3.75000000
+   State   17 Energy:  -5.22179719 S2:   3.75000000
+   State   18 Energy:  -5.22141538 S2:   3.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 1  Dimension: 50       
+   State    1 Energy:  -5.51173231 S2:   3.75000000
+   State    2 Energy:  -5.42389990 S2:   0.75000000
+   State    3 Energy:  -5.42383433 S2:   0.75000000
+   State    4 Energy:  -5.42344368 S2:   0.75000000
+   State    5 Energy:  -5.42209697 S2:   0.75000000
+   State    6 Energy:  -5.41857306 S2:   0.75000000
+   State    7 Energy:  -5.41852302 S2:   3.75000000
+   State    8 Energy:  -5.41792262 S2:   3.75000000
+   State    9 Energy:  -5.41768661 S2:   3.75000000
+   State   10 Energy:  -5.37807460 S2:   3.75000000
+   State   11 Energy:  -5.37795025 S2:   3.75000000
+   State   12 Energy:  -5.37741246 S2:   0.75000000
+   State   13 Energy:  -5.37546896 S2:   0.75000000
+   State   14 Energy:  -5.37534083 S2:   0.75000000
+   State   15 Energy:  -5.35108065 S2:   3.75000000
+   State   16 Energy:  -5.34320333 S2:   0.75000000
+   State   17 Energy:  -5.34312366 S2:   0.75000000
+   State   18 Energy:  -5.34292600 S2:   0.75000000
+   State   19 Energy:  -5.33447231 S2:   0.75000000
+   State   20 Energy:  -5.32649933 S2:   0.75000000
+   State   21 Energy:  -5.32128206 S2:   0.75000000
+   State   22 Energy:  -5.31893146 S2:   0.75000000
+   State   23 Energy:  -5.31874916 S2:   0.75000000
+   State   24 Energy:  -5.31593845 S2:   0.75000000
+   State   25 Energy:  -5.30717573 S2:   0.75000000
+   State   26 Energy:  -5.30712908 S2:   0.75000000
+   State   27 Energy:  -5.29342148 S2:   3.75000000
+   State   28 Energy:  -5.28699662 S2:   3.75000000
+   State   29 Energy:  -5.28689001 S2:   3.75000000
+   State   30 Energy:  -5.27669054 S2:   0.75000000
+   State   31 Energy:  -5.26927682 S2:   0.75000000
+   State   32 Energy:  -5.26914214 S2:   0.75000000
+   State   33 Energy:  -5.25080366 S2:   0.75000000
+   State   34 Energy:  -5.24626238 S2:   0.75000000
+   State   35 Energy:  -5.23621634 S2:   0.75000000
+   State   36 Energy:  -5.23420498 S2:   0.75000000
+   State   37 Energy:  -5.23404768 S2:   0.75000000
+   State   38 Energy:  -5.22417514 S2:   0.75000000
+   State   39 Energy:  -5.22397526 S2:   0.75000000
+   State   40 Energy:  -5.21574164 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 5  Dimension: 1        
+   State    1 Energy:  -5.39911621 S2:   8.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 5  #β = 0  Dimension: 1        
+   State    1 Energy:  -5.39911621 S2:   8.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 2  Dimension: 100      
+   State    1 Energy:  -5.79579250 S2:   6.00000000
+   State    2 Energy:  -5.77278361 S2:   6.00000000
+   State    3 Energy:  -5.74966472 S2:   2.00000000
+   State    4 Energy:  -5.73800676 S2:   2.00000000
+   State    5 Energy:  -5.73764557 S2:   2.00000000
+   State    6 Energy:  -5.71965871 S2:   6.00000000
+   State    7 Energy:  -5.71939501 S2:   6.00000000
+   State    8 Energy:  -5.70402866 S2:   6.00000000
+   State    9 Energy:  -5.70156272 S2:   2.00000000
+   State   10 Energy:  -5.69940513 S2:   0.00000000
+   State   11 Energy:  -5.69392616 S2:   0.00000000
+   State   12 Energy:  -5.68916929 S2:   2.00000000
+   State   13 Energy:  -5.68901355 S2:   2.00000000
+   State   14 Energy:  -5.68851909 S2:   2.00000000
+   State   15 Energy:  -5.68847723 S2:   0.00000000
+   State   16 Energy:  -5.68815888 S2:  -0.00000000
+   State   17 Energy:  -5.68645448 S2:   2.00000000
+   State   18 Energy:  -5.68071410 S2:  -0.00000000
+   State   19 Energy:  -5.67814776 S2:   2.00000000
+   State   20 Energy:  -5.67787900 S2:   2.00000000
+   State   21 Energy:  -5.67740157 S2:   2.00000000
+   State   22 Energy:  -5.67449320 S2:   2.00000000
+   State   23 Energy:  -5.67042203 S2:   2.00000000
+   State   24 Energy:  -5.65863813 S2:  -0.00000000
+   State   25 Energy:  -5.65208862 S2:   2.00000000
+   State   26 Energy:  -5.65151897 S2:   2.00000000
+   State   27 Energy:  -5.65038073 S2:   0.00000000
+   State   28 Energy:  -5.64568649 S2:   0.00000000
+   State   29 Energy:  -5.64135275 S2:   0.00000000
+   State   30 Energy:  -5.64109408 S2:   0.00000000
+   State   31 Energy:  -5.63800944 S2:   2.00000000
+   State   32 Energy:  -5.63768981 S2:   2.00000000
+   State   33 Energy:  -5.63408816 S2:  -0.00000000
+   State   34 Energy:  -5.63384946 S2:   0.00000000
+   State   35 Energy:  -5.63127253 S2:   2.00000000
+   State   36 Energy:  -5.63089442 S2:  -0.00000000
+   State   37 Energy:  -5.62831205 S2:   2.00000000
+   State   38 Energy:  -5.62804365 S2:   2.00000000
+   State   39 Energy:  -5.62562776 S2:   2.00000000
+   State   40 Energy:  -5.62496141 S2:   2.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 3  Dimension: 100      
+   State    1 Energy:  -5.39911621 S2:   8.75000000
+   State    2 Energy:  -5.29196554 S2:   3.75000000
+   State    3 Energy:  -5.29109132 S2:   3.75000000
+   State    4 Energy:  -5.29016455 S2:   3.75000000
+   State    5 Energy:  -5.27789278 S2:   3.75000000
+   State    6 Energy:  -5.27081451 S2:   3.75000000
+   State    7 Energy:  -5.27018068 S2:   3.75000000
+   State    8 Energy:  -5.26989319 S2:   3.75000000
+   State    9 Energy:  -5.26770158 S2:   3.75000000
+   State   10 Energy:  -5.26744717 S2:   3.75000000
+   State   11 Energy:  -5.25117722 S2:   0.75000000
+   State   12 Energy:  -5.25059754 S2:   0.75000000
+   State   13 Energy:  -5.24497670 S2:   0.75000000
+   State   14 Energy:  -5.24340595 S2:   3.75000000
+   State   15 Energy:  -5.24065807 S2:   3.75000000
+   State   16 Energy:  -5.24028116 S2:   3.75000000
+   State   17 Energy:  -5.23706746 S2:   3.75000000
+   State   18 Energy:  -5.23627963 S2:   3.75000000
+   State   19 Energy:  -5.23290370 S2:   0.75000000
+   State   20 Energy:  -5.23062094 S2:   0.75000000
+   State   21 Energy:  -5.22977597 S2:   0.75000000
+   State   22 Energy:  -5.22958845 S2:   0.75000000
+   State   23 Energy:  -5.22390369 S2:   0.75000000
+   State   24 Energy:  -5.22256072 S2:   3.75000000
+   State   25 Energy:  -5.22252111 S2:   0.75000000
+   State   26 Energy:  -5.22179719 S2:   3.75000000
+   State   27 Energy:  -5.22171549 S2:   0.75000000
+   State   28 Energy:  -5.22141538 S2:   3.75000000
+   State   29 Energy:  -5.21845554 S2:   0.75000000
+   State   30 Energy:  -5.21532038 S2:   0.75000000
+   State   31 Energy:  -5.21353480 S2:   0.75000000
+   State   32 Energy:  -5.20047163 S2:   0.75000000
+   State   33 Energy:  -5.20019145 S2:   0.75000000
+   State   34 Energy:  -5.19871270 S2:   0.75000000
+   State   35 Energy:  -5.19720567 S2:   0.75000000
+   State   36 Energy:  -5.19584159 S2:   0.75000000
+   State   37 Energy:  -5.19470396 S2:   0.75000000
+   State   38 Energy:  -5.18849658 S2:   0.75000000
+   State   39 Energy:  -5.18819677 S2:   0.75000000
+   State   40 Energy:  -5.18405852 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 0  Dimension: 5        
+   State    1 Energy:  -2.58289624 S2:   0.75000000
+   State    2 Energy:  -2.55562001 S2:   0.75000000
+   State    3 Energy:  -2.55519234 S2:   0.75000000
+   State    4 Energy:  -2.43783148 S2:   0.75000000
+   State    5 Energy:  -2.38276978 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 1  Dimension: 25       
+   State    1 Energy:  -4.41377399 S2:   2.00000000
+   State    2 Energy:  -4.41351871 S2:   2.00000000
+   State    3 Energy:  -4.39253079 S2:   2.00000000
+   State    4 Energy:  -4.35696650 S2:  -0.00000000
+   State    5 Energy:  -4.34678939 S2:  -0.00000000
+   State    6 Energy:  -4.34659880 S2:   0.00000000
+   State    7 Energy:  -4.32384361 S2:   0.00000000
+   State    8 Energy:  -4.32259106 S2:   0.00000000
+   State    9 Energy:  -4.29722367 S2:   2.00000000
+   State   10 Energy:  -4.29706537 S2:   2.00000000
+   State   11 Energy:  -4.28341407 S2:   2.00000000
+   State   12 Energy:  -4.26585049 S2:   2.00000000
+   State   13 Energy:  -4.25381860 S2:   0.00000000
+   State   14 Energy:  -4.23835383 S2:  -0.00000000
+   State   15 Energy:  -4.22874961 S2:  -0.00000000
+   State   16 Energy:  -4.22859088 S2:   0.00000000
+   State   17 Energy:  -4.21319265 S2:   0.00000000
+   State   18 Energy:  -4.20800258 S2:   2.00000000
+   State   19 Energy:  -4.20779303 S2:   2.00000000
+   State   20 Energy:  -4.17505281 S2:   0.00000000
+   State   21 Energy:  -4.17485348 S2:   0.00000000
+   State   22 Energy:  -4.16287306 S2:   2.00000000
+   State   23 Energy:  -4.10781716 S2:  -0.00000000
+   State   24 Energy:  -4.09433033 S2:   0.00000000
+   State   25 Energy:  -3.98995246 S2:   0.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 1  Dimension: 5        
+   State    1 Energy:  -2.58289624 S2:   0.75000000
+   State    2 Energy:  -2.55562001 S2:   0.75000000
+   State    3 Energy:  -2.55519234 S2:   0.75000000
+   State    4 Energy:  -2.43783148 S2:   0.75000000
+   State    5 Energy:  -2.38276978 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+   State    1 Energy:  -5.51173231 S2:   3.75000000
+   State    2 Energy:  -5.41852302 S2:   3.75000000
+   State    3 Energy:  -5.41792262 S2:   3.75000000
+   State    4 Energy:  -5.41768661 S2:   3.75000000
+   State    5 Energy:  -5.37807460 S2:   3.75000000
+   State    6 Energy:  -5.37795025 S2:   3.75000000
+   State    7 Energy:  -5.35108065 S2:   3.75000000
+   State    8 Energy:  -5.29342148 S2:   3.75000000
+   State    9 Energy:  -5.28699662 S2:   3.75000000
+   State   10 Energy:  -5.28689001 S2:   3.75000000
+IDX002:DIM1024:006|007|008|009|010|
+ Number of embedded electrons a,b: 1.500000 1.500000
+ Preparing to compute : 
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 0  Dimension: 5        
+ Compute higher and lower Ms components
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 1  Dimension: 5        
+ Preparing to compute : 
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 1  Dimension: 25       
+ Compute higher and lower Ms components
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 2  Dimension: 10       
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 0  Dimension: 10       
+ Preparing to compute : 
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 1  Dimension: 50       
+ Compute higher and lower Ms components
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 2  Dimension: 50       
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 3  Dimension: 10       
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+ Preparing to compute : 
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 2  Dimension: 100      
+ Compute higher and lower Ms components
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 3  Dimension: 50       
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 4  Dimension: 5        
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 1  Dimension: 50       
+ FCIAnsatz:: #Orbs = 5   #α = 4  #β = 0  Dimension: 5        
+ Preparing to compute : 
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 2  Dimension: 100      
+ Compute higher and lower Ms components
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 3  Dimension: 100      
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 4  Dimension: 25       
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 5  Dimension: 1        
+ FCIAnsatz:: #Orbs = 5   #α = 4  #β = 1  Dimension: 25       
+ FCIAnsatz:: #Orbs = 5   #α = 5  #β = 0  Dimension: 1        
+
+
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 2  Dimension: 50       
+   State    1 Energy:  -5.51154704 S2:   3.75000000
+   State    2 Energy:  -5.42383167 S2:   0.75000000
+   State    3 Energy:  -5.42378049 S2:   0.75000000
+   State    4 Energy:  -5.42332621 S2:   0.75000000
+   State    5 Energy:  -5.42174023 S2:   0.75000000
+   State    6 Energy:  -5.41837469 S2:   0.75000000
+   State    7 Energy:  -5.41822592 S2:   3.75000000
+   State    8 Energy:  -5.41507144 S2:   3.75000000
+   State    9 Energy:  -5.41500214 S2:   3.75000000
+   State   10 Energy:  -5.37661739 S2:   0.75000000
+   State   11 Energy:  -5.37476482 S2:   0.75000000
+   State   12 Energy:  -5.37465321 S2:   0.75000000
+   State   13 Energy:  -5.37227167 S2:   3.75000000
+   State   14 Energy:  -5.37218891 S2:   3.75000000
+   State   15 Energy:  -5.34246353 S2:   3.75000000
+   State   16 Energy:  -5.34210730 S2:   0.75000000
+   State   17 Energy:  -5.34203584 S2:   0.75000000
+   State   18 Energy:  -5.33924685 S2:   0.75000000
+   State   19 Energy:  -5.33384771 S2:   0.75000000
+   State   20 Energy:  -5.32585584 S2:   0.75000000
+   State   21 Energy:  -5.31680341 S2:   0.75000000
+   State   22 Energy:  -5.31488374 S2:   0.75000000
+   State   23 Energy:  -5.31185792 S2:   0.75000000
+   State   24 Energy:  -5.31178088 S2:   0.75000000
+   State   25 Energy:  -5.30393890 S2:   0.75000000
+   State   26 Energy:  -5.30386783 S2:   0.75000000
+   State   27 Energy:  -5.28508982 S2:   3.75000000
+   State   28 Energy:  -5.27906683 S2:   3.75000000
+   State   29 Energy:  -5.27895966 S2:   3.75000000
+   State   30 Energy:  -5.26830774 S2:   0.75000000
+   State   31 Energy:  -5.26483359 S2:   0.75000000
+   State   32 Energy:  -5.26478358 S2:   0.75000000
+   State   33 Energy:  -5.24641757 S2:   0.75000000
+   State   34 Energy:  -5.23865239 S2:   0.75000000
+   State   35 Energy:  -5.23102314 S2:   0.75000000
+   State   36 Energy:  -5.23098617 S2:   0.75000000
+   State   37 Energy:  -5.22689612 S2:   0.75000000
+   State   38 Energy:  -5.21569395 S2:   0.75000000
+   State   39 Energy:  -5.21559224 S2:   0.75000000
+   State   40 Energy:  -5.20580298 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 1  Dimension: 50       
+   State    1 Energy:  -5.79621327 S2:   6.00000000
+   State    2 Energy:  -5.76551561 S2:   6.00000000
+   State    3 Energy:  -5.75011537 S2:   2.00000000
+   State    4 Energy:  -5.73801413 S2:   2.00000000
+   State    5 Energy:  -5.73769101 S2:   2.00000000
+   State    6 Energy:  -5.71273768 S2:   6.00000000
+   State    7 Energy:  -5.71249899 S2:   6.00000000
+   State    8 Energy:  -5.70163843 S2:   2.00000000
+   State    9 Energy:  -5.69646588 S2:   6.00000000
+   State   10 Energy:  -5.68656404 S2:   2.00000000
+   State   11 Energy:  -5.68642302 S2:   2.00000000
+   State   12 Energy:  -5.68637027 S2:   2.00000000
+   State   13 Energy:  -5.68560462 S2:   2.00000000
+   State   14 Energy:  -5.67411693 S2:   2.00000000
+   State   15 Energy:  -5.67391716 S2:   2.00000000
+   State   16 Energy:  -5.67368290 S2:   2.00000000
+   State   17 Energy:  -5.67345757 S2:   2.00000000
+   State   18 Energy:  -5.66560940 S2:   2.00000000
+   State   19 Energy:  -5.64595018 S2:   2.00000000
+   State   20 Energy:  -5.64529505 S2:   2.00000000
+   State   21 Energy:  -5.63426500 S2:   2.00000000
+   State   22 Energy:  -5.63408731 S2:   2.00000000
+   State   23 Energy:  -5.62967715 S2:   2.00000000
+   State   24 Energy:  -5.62188720 S2:   2.00000000
+   State   25 Energy:  -5.62166325 S2:   2.00000000
+   State   26 Energy:  -5.62061221 S2:   2.00000000
+   State   27 Energy:  -5.61763397 S2:   2.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 2  Dimension: 10       
+   State    1 Energy:  -4.41346274 S2:   2.00000000
+   State    2 Energy:  -4.41320122 S2:   2.00000000
+   State    3 Energy:  -4.39180263 S2:   2.00000000
+   State    4 Energy:  -4.29636493 S2:   2.00000000
+   State    5 Energy:  -4.29620088 S2:   2.00000000
+   State    6 Energy:  -4.27411233 S2:   2.00000000
+   State    7 Energy:  -4.26632809 S2:   2.00000000
+   State    8 Energy:  -4.19900648 S2:   2.00000000
+   State    9 Energy:  -4.19887646 S2:   2.00000000
+   State   10 Energy:  -4.15372875 S2:   2.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 3  Dimension: 50       
+   State    1 Energy:  -5.79621327 S2:   6.00000000
+   State    2 Energy:  -5.76551561 S2:   6.00000000
+   State    3 Energy:  -5.75011537 S2:   2.00000000
+   State    4 Energy:  -5.73801413 S2:   2.00000000
+   State    5 Energy:  -5.73769101 S2:   2.00000000
+   State    6 Energy:  -5.71273768 S2:   6.00000000
+   State    7 Energy:  -5.71249899 S2:   6.00000000
+   State    8 Energy:  -5.70163843 S2:   2.00000000
+   State    9 Energy:  -5.69646588 S2:   6.00000000
+   State   10 Energy:  -5.68656404 S2:   2.00000000
+   State   11 Energy:  -5.68642302 S2:   2.00000000
+   State   12 Energy:  -5.68637027 S2:   2.00000000
+   State   13 Energy:  -5.68560462 S2:   2.00000000
+   State   14 Energy:  -5.67411693 S2:   2.00000000
+   State   15 Energy:  -5.67391716 S2:   2.00000000
+   State   16 Energy:  -5.67368290 S2:   2.00000000
+   State   17 Energy:  -5.67345757 S2:   2.00000000
+   State   18 Energy:  -5.66560940 S2:   2.00000000
+   State   19 Energy:  -5.64595018 S2:   2.00000000
+   State   20 Energy:  -5.64529505 S2:   2.00000000
+   State   21 Energy:  -5.63426500 S2:   2.00000000
+   State   22 Energy:  -5.63408731 S2:   2.00000000
+   State   23 Energy:  -5.62967715 S2:   2.00000000
+   State   24 Energy:  -5.62188720 S2:   2.00000000
+   State   25 Energy:  -5.62166325 S2:   2.00000000
+   State   26 Energy:  -5.62061221 S2:   2.00000000
+   State   27 Energy:  -5.61763397 S2:   2.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 3  Dimension: 10       
+   State    1 Energy:  -5.51154704 S2:   3.75000000
+   State    2 Energy:  -5.41822592 S2:   3.75000000
+   State    3 Energy:  -5.41507144 S2:   3.75000000
+   State    4 Energy:  -5.41500214 S2:   3.75000000
+   State    5 Energy:  -5.37227167 S2:   3.75000000
+   State    6 Energy:  -5.37218891 S2:   3.75000000
+   State    7 Energy:  -5.34246353 S2:   3.75000000
+   State    8 Energy:  -5.28508982 S2:   3.75000000
+   State    9 Energy:  -5.27906683 S2:   3.75000000
+   State   10 Energy:  -5.27895966 S2:   3.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 4  Dimension: 25       
+   State    1 Energy:  -5.39340123 S2:   8.75000000
+   State    2 Energy:  -5.29038711 S2:   3.75000000
+   State    3 Energy:  -5.28992407 S2:   3.75000000
+   State    4 Energy:  -5.28692736 S2:   3.75000000
+   State    5 Energy:  -5.27679366 S2:   3.75000000
+   State    6 Energy:  -5.26544482 S2:   3.75000000
+   State    7 Energy:  -5.26486041 S2:   3.75000000
+   State    8 Energy:  -5.26464049 S2:   3.75000000
+   State    9 Energy:  -5.26292165 S2:   3.75000000
+   State   10 Energy:  -5.26221295 S2:   3.75000000
+   State   11 Energy:  -5.23918346 S2:   3.75000000
+   State   12 Energy:  -5.23545380 S2:   3.75000000
+   State   13 Energy:  -5.23520194 S2:   3.75000000
+   State   14 Energy:  -5.23205562 S2:   3.75000000
+   State   15 Energy:  -5.23168982 S2:   3.75000000
+   State   16 Energy:  -5.21567213 S2:   3.75000000
+   State   17 Energy:  -5.21302662 S2:   3.75000000
+   State   18 Energy:  -5.21292218 S2:   3.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 4  Dimension: 5        
+   State    1 Energy:  -5.79621327 S2:   6.00000000
+   State    2 Energy:  -5.76551561 S2:   6.00000000
+   State    3 Energy:  -5.71273768 S2:   6.00000000
+   State    4 Energy:  -5.71249899 S2:   6.00000000
+   State    5 Energy:  -5.69646588 S2:   6.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 4  #β = 0  Dimension: 5        
+   State    1 Energy:  -5.79621327 S2:   6.00000000
+   State    2 Energy:  -5.76551561 S2:   6.00000000
+   State    3 Energy:  -5.71273768 S2:   6.00000000
+   State    4 Energy:  -5.71249899 S2:   6.00000000
+   State    5 Energy:  -5.69646588 S2:   6.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 2  Dimension: 100      
+   State    1 Energy:  -5.39340123 S2:   8.75000000
+   State    2 Energy:  -5.29038711 S2:   3.75000000
+   State    3 Energy:  -5.28992407 S2:   3.75000000
+   State    4 Energy:  -5.28692736 S2:   3.75000000
+   State    5 Energy:  -5.27679366 S2:   3.75000000
+   State    6 Energy:  -5.26544482 S2:   3.75000000
+   State    7 Energy:  -5.26486041 S2:   3.75000000
+   State    8 Energy:  -5.26464049 S2:   3.75000000
+   State    9 Energy:  -5.26292165 S2:   3.75000000
+   State   10 Energy:  -5.26221295 S2:   3.75000000
+   State   11 Energy:  -5.25161570 S2:   0.75000000
+   State   12 Energy:  -5.25107908 S2:   0.75000000
+   State   13 Energy:  -5.24543508 S2:   0.75000000
+   State   14 Energy:  -5.23918346 S2:   3.75000000
+   State   15 Energy:  -5.23545380 S2:   3.75000000
+   State   16 Energy:  -5.23520194 S2:   3.75000000
+   State   17 Energy:  -5.23205562 S2:   3.75000000
+   State   18 Energy:  -5.23168982 S2:   3.75000000
+   State   19 Energy:  -5.22926329 S2:   0.75000000
+   State   20 Energy:  -5.22892648 S2:   0.75000000
+   State   21 Energy:  -5.22841854 S2:   0.75000000
+   State   22 Energy:  -5.22671394 S2:   0.75000000
+   State   23 Energy:  -5.22042296 S2:   0.75000000
+   State   24 Energy:  -5.22011687 S2:   0.75000000
+   State   25 Energy:  -5.21886944 S2:   0.75000000
+   State   26 Energy:  -5.21567213 S2:   3.75000000
+   State   27 Energy:  -5.21547465 S2:   0.75000000
+   State   28 Energy:  -5.21302662 S2:   3.75000000
+   State   29 Energy:  -5.21292218 S2:   3.75000000
+   State   30 Energy:  -5.21180850 S2:   0.75000000
+   State   31 Energy:  -5.20818137 S2:   0.75000000
+   State   32 Energy:  -5.19627080 S2:   0.75000000
+   State   33 Energy:  -5.19595022 S2:   0.75000000
+   State   34 Energy:  -5.19574401 S2:   0.75000000
+   State   35 Energy:  -5.19332769 S2:   0.75000000
+   State   36 Energy:  -5.19196184 S2:   0.75000000
+   State   37 Energy:  -5.19082862 S2:   0.75000000
+   State   38 Energy:  -5.18373673 S2:   0.75000000
+   State   39 Energy:  -5.18349966 S2:   0.75000000
+   State   40 Energy:  -5.18264057 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 0  Dimension: 10       
+   State    1 Energy:  -4.41346274 S2:   2.00000000
+   State    2 Energy:  -4.41320122 S2:   2.00000000
+   State    3 Energy:  -4.39180263 S2:   2.00000000
+   State    4 Energy:  -4.29636493 S2:   2.00000000
+   State    5 Energy:  -4.29620088 S2:   2.00000000
+   State    6 Energy:  -4.27411233 S2:   2.00000000
+   State    7 Energy:  -4.26632809 S2:   2.00000000
+   State    8 Energy:  -4.19900648 S2:   2.00000000
+   State    9 Energy:  -4.19887646 S2:   2.00000000
+   State   10 Energy:  -4.15372875 S2:   2.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 4  #β = 1  Dimension: 25       
+   State    1 Energy:  -5.39340123 S2:   8.75000000
+   State    2 Energy:  -5.29038711 S2:   3.75000000
+   State    3 Energy:  -5.28992407 S2:   3.75000000
+   State    4 Energy:  -5.28692736 S2:   3.75000000
+   State    5 Energy:  -5.27679366 S2:   3.75000000
+   State    6 Energy:  -5.26544482 S2:   3.75000000
+   State    7 Energy:  -5.26486041 S2:   3.75000000
+   State    8 Energy:  -5.26464049 S2:   3.75000000
+   State    9 Energy:  -5.26292165 S2:   3.75000000
+   State   10 Energy:  -5.26221295 S2:   3.75000000
+   State   11 Energy:  -5.23918346 S2:   3.75000000
+   State   12 Energy:  -5.23545380 S2:   3.75000000
+   State   13 Energy:  -5.23520194 S2:   3.75000000
+   State   14 Energy:  -5.23205562 S2:   3.75000000
+   State   15 Energy:  -5.23168982 S2:   3.75000000
+   State   16 Energy:  -5.21567213 S2:   3.75000000
+   State   17 Energy:  -5.21302662 S2:   3.75000000
+   State   18 Energy:  -5.21292218 S2:   3.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 1  Dimension: 50       
+   State    1 Energy:  -5.51154704 S2:   3.75000000
+   State    2 Energy:  -5.42383167 S2:   0.75000000
+   State    3 Energy:  -5.42378049 S2:   0.75000000
+   State    4 Energy:  -5.42332621 S2:   0.75000000
+   State    5 Energy:  -5.42174023 S2:   0.75000000
+   State    6 Energy:  -5.41837469 S2:   0.75000000
+   State    7 Energy:  -5.41822592 S2:   3.75000000
+   State    8 Energy:  -5.41507144 S2:   3.75000000
+   State    9 Energy:  -5.41500214 S2:   3.75000000
+   State   10 Energy:  -5.37661739 S2:   0.75000000
+   State   11 Energy:  -5.37476482 S2:   0.75000000
+   State   12 Energy:  -5.37465321 S2:   0.75000000
+   State   13 Energy:  -5.37227167 S2:   3.75000000
+   State   14 Energy:  -5.37218891 S2:   3.75000000
+   State   15 Energy:  -5.34246353 S2:   3.75000000
+   State   16 Energy:  -5.34210730 S2:   0.75000000
+   State   17 Energy:  -5.34203584 S2:   0.75000000
+   State   18 Energy:  -5.33924685 S2:   0.75000000
+   State   19 Energy:  -5.33384771 S2:   0.75000000
+   State   20 Energy:  -5.32585584 S2:   0.75000000
+   State   21 Energy:  -5.31680341 S2:   0.75000000
+   State   22 Energy:  -5.31488374 S2:   0.75000000
+   State   23 Energy:  -5.31185792 S2:   0.75000000
+   State   24 Energy:  -5.31178088 S2:   0.75000000
+   State   25 Energy:  -5.30393890 S2:   0.75000000
+   State   26 Energy:  -5.30386783 S2:   0.75000000
+   State   27 Energy:  -5.28508982 S2:   3.75000000
+   State   28 Energy:  -5.27906683 S2:   3.75000000
+   State   29 Energy:  -5.27895966 S2:   3.75000000
+   State   30 Energy:  -5.26830774 S2:   0.75000000
+   State   31 Energy:  -5.26483359 S2:   0.75000000
+   State   32 Energy:  -5.26478358 S2:   0.75000000
+   State   33 Energy:  -5.24641757 S2:   0.75000000
+   State   34 Energy:  -5.23865239 S2:   0.75000000
+   State   35 Energy:  -5.23102314 S2:   0.75000000
+   State   36 Energy:  -5.23098617 S2:   0.75000000
+   State   37 Energy:  -5.22689612 S2:   0.75000000
+   State   38 Energy:  -5.21569395 S2:   0.75000000
+   State   39 Energy:  -5.21559224 S2:   0.75000000
+   State   40 Energy:  -5.20580298 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 5  Dimension: 1        
+   State    1 Energy:  -5.39340123 S2:   8.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 5  #β = 0  Dimension: 1        
+   State    1 Energy:  -5.39340123 S2:   8.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 2  Dimension: 100      
+   State    1 Energy:  -5.79621327 S2:   6.00000000
+   State    2 Energy:  -5.76551561 S2:   6.00000000
+   State    3 Energy:  -5.75011537 S2:   2.00000000
+   State    4 Energy:  -5.73801413 S2:   2.00000000
+   State    5 Energy:  -5.73769101 S2:   2.00000000
+   State    6 Energy:  -5.71273768 S2:   6.00000000
+   State    7 Energy:  -5.71249899 S2:   6.00000000
+   State    8 Energy:  -5.70163843 S2:   2.00000000
+   State    9 Energy:  -5.69956602 S2:  -0.00000000
+   State   10 Energy:  -5.69646588 S2:   6.00000000
+   State   11 Energy:  -5.69420496 S2:   0.00000000
+   State   12 Energy:  -5.68836658 S2:  -0.00000000
+   State   13 Energy:  -5.68807004 S2:   0.00000000
+   State   14 Energy:  -5.68656404 S2:   2.00000000
+   State   15 Energy:  -5.68642302 S2:   2.00000000
+   State   16 Energy:  -5.68637027 S2:   2.00000000
+   State   17 Energy:  -5.68560462 S2:   2.00000000
+   State   18 Energy:  -5.68001699 S2:  -0.00000000
+   State   19 Energy:  -5.67411693 S2:   2.00000000
+   State   20 Energy:  -5.67391716 S2:   2.00000000
+   State   21 Energy:  -5.67368290 S2:   2.00000000
+   State   22 Energy:  -5.67345757 S2:   2.00000000
+   State   23 Energy:  -5.66560940 S2:   2.00000000
+   State   24 Energy:  -5.65817925 S2:  -0.00000000
+   State   25 Energy:  -5.64985200 S2:  -0.00000000
+   State   26 Energy:  -5.64595018 S2:   2.00000000
+   State   27 Energy:  -5.64529505 S2:   2.00000000
+   State   28 Energy:  -5.64414646 S2:  -0.00000000
+   State   29 Energy:  -5.63612026 S2:   0.00000000
+   State   30 Energy:  -5.63591151 S2:  -0.00000000
+   State   31 Energy:  -5.63426500 S2:   2.00000000
+   State   32 Energy:  -5.63408731 S2:   2.00000000
+   State   33 Energy:  -5.63199147 S2:   0.00000000
+   State   34 Energy:  -5.63178209 S2:   0.00000000
+   State   35 Energy:  -5.62967715 S2:   2.00000000
+   State   36 Energy:  -5.62731288 S2:  -0.00000000
+   State   37 Energy:  -5.62188720 S2:   2.00000000
+   State   38 Energy:  -5.62166325 S2:   2.00000000
+   State   39 Energy:  -5.62061221 S2:   2.00000000
+   State   40 Energy:  -5.61763397 S2:   2.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 2  #β = 3  Dimension: 100      
+   State    1 Energy:  -5.39340123 S2:   8.75000000
+   State    2 Energy:  -5.29038711 S2:   3.75000000
+   State    3 Energy:  -5.28992407 S2:   3.75000000
+   State    4 Energy:  -5.28692736 S2:   3.75000000
+   State    5 Energy:  -5.27679366 S2:   3.75000000
+   State    6 Energy:  -5.26544482 S2:   3.75000000
+   State    7 Energy:  -5.26486041 S2:   3.75000000
+   State    8 Energy:  -5.26464049 S2:   3.75000000
+   State    9 Energy:  -5.26292165 S2:   3.75000000
+   State   10 Energy:  -5.26221295 S2:   3.75000000
+   State   11 Energy:  -5.25161570 S2:   0.75000000
+   State   12 Energy:  -5.25107908 S2:   0.75000000
+   State   13 Energy:  -5.24543508 S2:   0.75000000
+   State   14 Energy:  -5.23918346 S2:   3.75000000
+   State   15 Energy:  -5.23545380 S2:   3.75000000
+   State   16 Energy:  -5.23520194 S2:   3.75000000
+   State   17 Energy:  -5.23205562 S2:   3.75000000
+   State   18 Energy:  -5.23168982 S2:   3.75000000
+   State   19 Energy:  -5.22926329 S2:   0.75000000
+   State   20 Energy:  -5.22892648 S2:   0.75000000
+   State   21 Energy:  -5.22841854 S2:   0.75000000
+   State   22 Energy:  -5.22671394 S2:   0.75000000
+   State   23 Energy:  -5.22042296 S2:   0.75000000
+   State   24 Energy:  -5.22011687 S2:   0.75000000
+   State   25 Energy:  -5.21886944 S2:   0.75000000
+   State   26 Energy:  -5.21567213 S2:   3.75000000
+   State   27 Energy:  -5.21547465 S2:   0.75000000
+   State   28 Energy:  -5.21302662 S2:   3.75000000
+   State   29 Energy:  -5.21292218 S2:   3.75000000
+   State   30 Energy:  -5.21180850 S2:   0.75000000
+   State   31 Energy:  -5.20818137 S2:   0.75000000
+   State   32 Energy:  -5.19627080 S2:   0.75000000
+   State   33 Energy:  -5.19595022 S2:   0.75000000
+   State   34 Energy:  -5.19574401 S2:   0.75000000
+   State   35 Energy:  -5.19332769 S2:   0.75000000
+   State   36 Energy:  -5.19196184 S2:   0.75000000
+   State   37 Energy:  -5.19082862 S2:   0.75000000
+   State   38 Energy:  -5.18373673 S2:   0.75000000
+   State   39 Energy:  -5.18349966 S2:   0.75000000
+   State   40 Energy:  -5.18264057 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 0  Dimension: 5        
+   State    1 Energy:  -2.58294031 S2:   0.75000000
+   State    2 Energy:  -2.55509594 S2:   0.75000000
+   State    3 Energy:  -2.55468222 S2:   0.75000000
+   State    4 Energy:  -2.43827918 S2:   0.75000000
+   State    5 Energy:  -2.37223011 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 1  #β = 1  Dimension: 25       
+   State    1 Energy:  -4.41346274 S2:   2.00000000
+   State    2 Energy:  -4.41320122 S2:   2.00000000
+   State    3 Energy:  -4.39180263 S2:   2.00000000
+   State    4 Energy:  -4.35710261 S2:   0.00000000
+   State    5 Energy:  -4.34660960 S2:  -0.00000000
+   State    6 Energy:  -4.34641598 S2:  -0.00000000
+   State    7 Energy:  -4.32290442 S2:   0.00000000
+   State    8 Energy:  -4.32180974 S2:   0.00000000
+   State    9 Energy:  -4.29636493 S2:   2.00000000
+   State   10 Energy:  -4.29620088 S2:   2.00000000
+   State   11 Energy:  -4.27411233 S2:   2.00000000
+   State   12 Energy:  -4.26632809 S2:   2.00000000
+   State   13 Energy:  -4.25308908 S2:   0.00000000
+   State   14 Energy:  -4.23890193 S2:  -0.00000000
+   State   15 Energy:  -4.22860684 S2:   0.00000000
+   State   16 Energy:  -4.22843128 S2:  -0.00000000
+   State   17 Energy:  -4.20442728 S2:  -0.00000000
+   State   18 Energy:  -4.19900648 S2:   2.00000000
+   State   19 Energy:  -4.19887646 S2:   2.00000000
+   State   20 Energy:  -4.16543304 S2:   0.00000000
+   State   21 Energy:  -4.16525454 S2:  -0.00000000
+   State   22 Energy:  -4.15372875 S2:   2.00000000
+   State   23 Energy:  -4.10549807 S2:   0.00000000
+   State   24 Energy:  -4.08553585 S2:  -0.00000000
+   State   25 Energy:  -3.97379545 S2:   0.00000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 0  #β = 1  Dimension: 5        
+   State    1 Energy:  -2.58294031 S2:   0.75000000
+   State    2 Energy:  -2.55509594 S2:   0.75000000
+   State    3 Energy:  -2.55468222 S2:   0.75000000
+   State    4 Energy:  -2.43827918 S2:   0.75000000
+   State    5 Energy:  -2.37223011 S2:   0.75000000
+
+ FCIAnsatz:: #Orbs = 5   #α = 3  #β = 0  Dimension: 10       
+   State    1 Energy:  -5.51154704 S2:   3.75000000
+   State    2 Energy:  -5.41822592 S2:   3.75000000
+   State    3 Energy:  -5.41507144 S2:   3.75000000
+   State    4 Energy:  -5.41500214 S2:   3.75000000
+   State    5 Energy:  -5.37227167 S2:   3.75000000
+   State    6 Energy:  -5.37218891 S2:   3.75000000
+   State    7 Energy:  -5.34246353 S2:   3.75000000
+   State    8 Energy:  -5.28508982 S2:   3.75000000
+   State    9 Energy:  -5.27906683 S2:   3.75000000
+   State   10 Energy:  -5.27895966 S2:   3.75000000
+ Remove duplicates
+ Number of terms reduced from    62 to    34
+IDX001:DIM1024:001|002|003|004|005|
+IDX002:DIM1024:006|007|008|009|010|
+FockConfig{2}(((3, 0), (0, 3)))
+FockConfig{2}(((2, 1), (1, 2)))
+FockConfig{2}(((1, 2), (2, 1)))
+FockConfig{2}(((0, 3), (3, 0)))
+[tpsci] running TPSCI (nroots=4)
+ ci_vector     : (4, 4)
+ thresh_cipsi  : 0.0001
+ thresh_foi    : 1.0e-5
+ thresh_asci   : -1
+ thresh_var    : nothing
+ thresh_spin   : nothing
+ max_iter      : 10
+ conv_thresh   : 1.0e-7
+ nbody         : 4
+ incremental   : true
+ ci_conv       : 1.0e-8
+ ci_max_iter   : 50
+ ci_max_ss_vecs: 12
+ ci_lindep_thresh: 1.0e-12
+ davidson      : false
+ max_mem_ci    : 20.0
+ threaded      : true
+
+
+ ===================================================================
+     Selected CI Iteration:    1 epsilon:   0.00010000
+ ===================================================================
+ Memory needed to hold full CI matrix:   0.00000013 (Gb) Max allowed:  20.00000000 (Gb)
+
+ |== Tensor Product State CI =======================================
+ Hamiltonian matrix dimension =     4: 
+ Build full Hamiltonian matrix with dimension:       0.221955 seconds (455.31 k allocations: 23.173 MiB, 99.86% compilation time)
+ Now diagonalize
+ Diagonalization time:                               0.000053 seconds
+ Compute S2 expectation values:                      0.462566 seconds (299.30 k allocations: 15.064 MiB, 14.84% gc time, 99.85% compilation time)
+  Root       Energy           S2
+     1 -12.36741940  12.00000000
+     2 -12.36695557   6.00000000
+     3 -12.36664635   2.00000000
+     4 -12.36649174   0.00000000
+ ==================================================================|
+ Length of ASCI vector                                 4 →      4
+ Overlap between old and new eigenvectors:
+  0.000  0.000  0.000  0.000
+  0.000  0.000  0.000  0.000
+  0.000  0.000  0.000  0.000
+  0.000  0.000  0.000  0.000
+
+ Singular values of overlap:
+  0.000
+  0.000
+  0.000
+  0.000
+ Norm of new projection:
+   1.00000000
+   1.00000000
+   1.00000000
+   1.00000000
+
+ In open_matvec_thread
+ Setup threaded jobs:                                0.000019 seconds (110 allocations: 5.859 KiB)
+ Number of jobs:    14
+ Number of threads: 1
+ Compute matrix-vector:                              2.467348 seconds (15.03 M allocations: 716.251 MiB, 7.46% gc time, 99.95% compilation time)
+ Now collect thread results :                        0.003781 seconds (73 allocations: 3.281 KiB, 99.22% compilation time)
+ Length of FOIS vector: 852
+ Compute diagonal:                                   0.062640 seconds (37.44 k allocations: 1.905 MiB, 99.89% compilation time)
+
+
+  Root         E(0)         E(2)
+     1 -12.36741940 -12.36741954
+     2 -12.36695557 -12.36831951
+     3 -12.36664635 -12.36891918
+     4 -12.36649174 -12.36921941
+ Length of PT1  vector                               852 →    286
+ TPSCI Iter 1   Dim: 4      E(var):  -12.36741940  -12.36695557  -12.36664635  -12.36649174 
+
+
+ ===================================================================
+     Selected CI Iteration:    2 epsilon:   0.00010000
+ ===================================================================
+ Add pt vector to current space                        4 →    290
+ Memory needed to hold full CI matrix:   0.00067280 (Gb) Max allowed:  20.00000000 (Gb)
+
+ |== Tensor Product State CI =======================================
+ Hamiltonian matrix dimension =   290: 
+ Fill old/old Hamiltonian:                           0.000007 seconds (4 allocations: 192 bytes)
+ Build old/new Hamiltonian matrix with dimension:    0.002160 seconds (29.76 k allocations: 484.180 KiB)
+ Build new/new Hamiltonian matrix with dimension:    0.100862 seconds (873.66 k allocations: 14.634 MiB, 48.43% gc time, 4.11% compilation time)
+ Now diagonalize
+ Diagonalization time:                               0.011619 seconds
+ Compute S2 expectation values:                      0.006706 seconds (350.03 k allocations: 5.543 MiB)
+  Root       Energy           S2
+     1 -12.36980344   0.00000042
+     2 -12.36940587   2.00000018
+     3 -12.36861117   5.99999975
+     4 -12.36741949  11.99999993
+ ==================================================================|
+ Length of ASCI vector                               290 →    290
+ Overlap between old and new eigenvectors:
+  0.000 -0.000 -0.000  1.000
+ -0.000 -0.000 -0.999 -0.000
+  0.000  0.998 -0.000  0.000
+ -0.998  0.000  0.000  0.000
+
+ Singular values of overlap:
+  1.000
+  0.999
+  0.998
+  0.998
+ Norm of new projection:
+   0.06878430
+   0.06289035
+   0.04890685
+   0.00057096
+
+ In open_matvec_thread
+ Setup threaded jobs:                                0.000027 seconds (158 allocations: 7.359 KiB)
+ Number of jobs:    14
+ Number of threads: 1
+ Compute matrix-vector:                              0.039959 seconds (95.13 k allocations: 2.693 MiB)
+ Now collect thread results :                        0.000008 seconds (34 allocations: 1.656 KiB)
+ Length of FOIS vector: 1454
+ Compute diagonal:                                   0.000047 seconds (59 allocations: 18.414 KiB)
+
+
+  Root         E(0)         E(2)
+     1 -12.36980344 -12.36980885
+     2 -12.36940587 -12.36940987
+     3 -12.36861117 -12.36861211
+     4 -12.36741949 -12.36741952
+ Length of PT1  vector                              1454 →    166
+ TPSCI Iter 2   Dim: 290    E(var):  -12.36980344  -12.36940587  -12.36861117  -12.36741949 
+
+
+ ===================================================================
+     Selected CI Iteration:    3 epsilon:   0.00010000
+ ===================================================================
+ Add pt vector to current space                      290 →    456
+ Memory needed to hold full CI matrix:   0.00166349 (Gb) Max allowed:  20.00000000 (Gb)
+
+ |== Tensor Product State CI =======================================
+ Hamiltonian matrix dimension =   456: 
+ Fill old/old Hamiltonian:                           0.000398 seconds (6 allocations: 4.766 KiB)
+ Build old/new Hamiltonian matrix with dimension:    0.079817 seconds (1.49 M allocations: 23.506 MiB)
+ Build new/new Hamiltonian matrix with dimension:    0.027287 seconds (437.97 k allocations: 7.131 MiB)
+ Now diagonalize
+ Diagonalization time:                               0.032972 seconds
+ Compute S2 expectation values:                      0.041508 seconds (840.99 k allocations: 13.144 MiB, 50.54% gc time)
+  Root       Energy           S2
+     1 -12.36980679   0.00000070
+     2 -12.36940823   2.00000032
+     3 -12.36861154   5.99999960
+     4 -12.36741955  11.99999989
+ ==================================================================|
+ Length of ASCI vector                               456 →    456
+ Overlap between old and new eigenvectors:
+  1.000 -0.000  0.000  0.000
+ -0.000 -1.000  0.000  0.000
+  0.000 -0.000 -1.000  0.000
+ -0.000  0.000  0.000  1.000
+
+ Singular values of overlap:
+  1.000
+  1.000
+  1.000
+  1.000
+ Norm of new projection:
+   0.00257718
+   0.00224415
+   0.00119303
+   0.00052798
+
+ In open_matvec_thread
+ Setup threaded jobs:                                0.000027 seconds (190 allocations: 9.672 KiB)
+ Number of jobs:    14
+ Number of threads: 1
+ Compute matrix-vector:                              0.059664 seconds (154.15 k allocations: 4.210 MiB)
+ Now collect thread results :                        0.000009 seconds (34 allocations: 1.656 KiB)
+ Length of FOIS vector: 1288
+ Compute diagonal:                                   0.000042 seconds (59 allocations: 17.102 KiB)
+
+
+  Root         E(0)         E(2)
+     1 -12.36980679 -12.36980782
+     2 -12.36940823 -12.36940905
+     3 -12.36861154 -12.36861198
+     4 -12.36741955 -12.36741958
+ Length of PT1  vector                              1288 →      0
+ TPSCI Iter 3   Dim: 456    E(var):  -12.36980679  -12.36940823  -12.36861154  -12.36741955 
+
+
+ ===================================================================
+     Selected CI Iteration:    4 epsilon:   0.00010000
+ ===================================================================
+ Add pt vector to current space                      456 →    456
+ Memory needed to hold full CI matrix:   0.00166349 (Gb) Max allowed:  20.00000000 (Gb)
+
+ |== Tensor Product State CI =======================================
+ Hamiltonian matrix dimension =   456: 
+ Fill old/old Hamiltonian:                           0.000621 seconds (6 allocations: 7.266 KiB)
+ Build old/new Hamiltonian matrix with dimension:    0.000474 seconds (3.21 k allocations: 122.336 KiB)
+ Build new/new Hamiltonian matrix with dimension:    0.000010 seconds (14 allocations: 864 bytes)
+ Now diagonalize
+ Diagonalization time:                               0.029317 seconds
+ Compute S2 expectation values:                      0.016389 seconds (840.99 k allocations: 13.144 MiB)
+  Root       Energy           S2
+     1 -12.36980679   0.00000070
+     2 -12.36940823   2.00000032
+     3 -12.36861154   5.99999960
+     4 -12.36741955  11.99999989
+ ==================================================================|
+ Length of ASCI vector                               456 →    456
+ Overlap between old and new eigenvectors:
+  1.000  0.000  0.000  0.000
+  0.000  1.000 -0.000  0.000
+  0.000 -0.000  1.000  0.000
+  0.000  0.000  0.000  1.000
+
+ Singular values of overlap:
+  1.000
+  1.000
+  1.000
+  1.000
+ Norm of new projection:
+   0.00000000
+   0.00000000
+   0.00000000
+   0.00000000
+
+ In open_matvec_thread
+ Setup threaded jobs:                                0.000029 seconds (190 allocations: 9.672 KiB)
+ Number of jobs:    14
+ Number of threads: 1
+ Compute matrix-vector:                              0.058300 seconds (153.71 k allocations: 4.174 MiB)
+ Now collect thread results :                        0.000010 seconds (34 allocations: 1.656 KiB)
+ Length of FOIS vector: 1288
+ Compute diagonal:                                   0.000044 seconds (59 allocations: 17.102 KiB)
+
+
+  Root         E(0)         E(2)
+     1 -12.36980679 -12.36980782
+     2 -12.36940823 -12.36940905
+     3 -12.36861154 -12.36861198
+     4 -12.36741955 -12.36741958
+ Length of PT1  vector                              1288 →      0
+*TPSCI Iter 4   Dim: 456    E(var):  -12.36980679  -12.36940823  -12.36861154  -12.36741955 
+
+─────────────────────────────────────────────────────────────────────────
+                                Time                    Allocations      
+                       ───────────────────────   ────────────────────────
+   Tot / % measured:        10.1s /  87.0%           1.26GiB /  92.3%    
+
+Section        ncalls     time    %tot     avg     alloc    %tot      avg
+─────────────────────────────────────────────────────────────────────────
+ci                  4    4.98s   56.6%   1.24s    366MiB   30.7%  91.6MiB
+matvec              4    3.40s   38.6%   849ms    778MiB   65.2%   194MiB
+vec rotate          4    304ms    3.5%  76.1ms   42.0MiB    3.5%  10.5MiB
+diagonal            4   62.9ms    0.7%  15.7ms   1.96MiB    0.2%   503KiB
+project out         4   43.2ms    0.5%  10.8ms   2.56MiB    0.2%   656KiB
+sig rotate          4   10.4ms    0.1%  2.60ms   1.47MiB    0.1%   375KiB
+copy               12   1.23ms    0.0%   103μs   1.47MiB    0.1%   125KiB
+sig update          4    310μs    0.0%  77.6μs    118KiB    0.0%  29.5KiB
+s2 extension        4    548ns    0.0%   137ns     0.00B    0.0%    0.00B
+─────────────────────────────────────────────────────────────────────────
+
+ |..................................do batched PT2......................................
+ thresh_foi    :0.0001
+ prescreen     :true
+ H0            :Hcmf
+ nbody         :4
+ Norms of input states:
+   1.00000000
+   1.00000000
+   1.00000000
+   1.00000000
+ Compute <0|H0|0>:                                   0.006369 seconds (243.69 k allocations: 4.030 MiB)
+ Compute <0|H|0>:                                    0.464000 seconds (5.13 M allocations: 78.627 MiB, 6.58% gc time)
+ Number of jobs:    14
+ Number of threads: 1
+   |----------------------------------------------------------------------------------------------------|
+   |0%                                                                                              100%|
+   |--------------|
+ Time spent computing E2          0.6 (s)
+  Root         E(0)         E(2)
+     1 -12.36980679 -12.36980746
+     2 -12.36940823 -12.36940887
+     3 -12.36861154 -12.36861202
+     4 -12.36741955 -12.36741960
+ ......................................................................................|
+[tpsci] E(TPSCI)     = [-12.369806794286442, -12.369408228303596, -12.368611535566847, -12.367419549617647]
+[tpsci] E(TPSCI+PT2) = [-12.369807461453952, -12.369408873012206, -12.368612019247696, -12.36741959775256]
+[tpsci] <S²> = [6.961376222293703e-7, 2.0000003178338566, 5.999999597713571, 11.999999894361826]
+[tpsci] done → /tmp/claude-0/s/114072053949/scratchpad/cr2o.qcproj/export/tpsci_result.jld2

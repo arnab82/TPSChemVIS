@@ -49,8 +49,9 @@ META = {
     ),
     "h12": dict(
         title="H₁₂ chain", subtitle="Twelve H atoms, 1.8 Å apart · six H₂ clusters",
-        blurb="Twice as long, so the full CI space is far larger. TPSCI only keeps the "
-              "tensor-product states that matter and still converges to the FCI energy.",
+        blurb="Twice as long, so the full CI space is far larger (853,776 determinants). TPSCI "
+              "keeps only the tensor-product states that matter; the extrapolation step shows how "
+              "close that gets to FCI.",
         tags=["STO-3G", "RHF", "SPADE · 6 clusters", "12e, 12o"],
     ),
     "cr2o": dict(
@@ -60,6 +61,17 @@ META = {
               "spin ladder of the two coupled d³ centres.",
         tags=["def2-SVP", "high-spin ROHF", "SPADE · Cr 3d", "6e, 10o"],
     ),
+}
+
+# What the GUI was set to for each run (shown on the demo's settings cards).
+SETTINGS = {
+    "h6": dict(scf="RHF", cmf="Newton (cmf_oo_newton), gconv 1e-8", tpsci="thresh_cipsi 1e-3, thresh_foi 1e-4",
+               ansatz="FCI per cluster", spin_adapt=False),
+    "h12": dict(scf="RHF", cmf="Newton (cmf_oo_newton), gconv 1e-8", tpsci="thresh_cipsi 5e-4, thresh_foi 5e-5",
+                ansatz="FCI per cluster", spin_adapt=False),
+    "cr2o": dict(scf="ROHF, density fitting, second-order (Newton) solver", cmf="Newton (cmf_oo_newton), gconv 1e-8",
+                 tpsci="thresh_cipsi 1e-4, thresh_foi 1e-5, 4 roots, spin-adapted, broken-symmetry M_S = 0 reference",
+                 ansatz="FCI per cluster", spin_adapt=True),
 }
 
 FLOAT = r"[-+]?\d+\.\d+(?:[eE][-+]?\d+)?"
@@ -132,11 +144,72 @@ def parse_tpsci(text: str, h0: float) -> dict:
     return dict(iterations=iters, roots=roots, final_dim=iters[-1]["dim"] if iters else None)
 
 
+def parse_scf(text: str) -> dict:
+    """SCF iterations from a PySCF log (plain `cycle=` or second-order `macro=` lines)."""
+    cyc = [dict(n=int(m.group(2)), e=float(m.group(3)))
+           for m in re.finditer(rf"(cycle|macro)=\s*(\d+)\s+E=\s*({FLOAT})", text)]
+    if cyc and cyc[0]["n"] == 0:
+        cyc = [dict(n=c["n"] + 1, e=c["e"]) for c in cyc]
+    init = re.search(rf"Initial guess E=\s*({FLOAT})", text)
+    conv = re.search(rf"converged SCF energy = ({FLOAT})", text)
+    return dict(cycles=cyc, e_guess=float(init.group(1)) if init else None,
+                converged=conv is not None)
+
+
+def trim_scf_log(text: str) -> str:
+    """Drop the copy of the input script PySCF puts at the top of its log."""
+    i = text.find("System:")
+    return text[i:] if i >= 0 else text
+
+
+def parse_scan(scan_dir: Path, h0: float) -> list[dict]:
+    if not scan_dir.exists():
+        return []
+    out_text = (scan_dir / "scan.out").read_text() if (scan_dir / "scan.out").exists() else ""
+    segs = dict(re.findall(r"\[scan\] thresh_cipsi = (\S+)\n(.*?)(?=\[scan\] thresh_cipsi|\Z)", out_text, re.S))
+    rows = []
+    for d in sorted(scan_dir.glob("t_*"), key=lambda x: -float(x.name[2:])):
+        t = d.name[2:]
+        ef = d / "energies.txt"
+        if not ef.exists():
+            continue
+        txt = ef.read_text()
+        def arr(tag):
+            m = re.search(rf"{re.escape(tag)}:\s*\[([^\]]*)\]", txt)
+            return [float(x) + h0 for x in m.group(1).split(",")] if m else []
+        dims = [int(x) for x in re.findall(r"Length of ASCI vector\s+\d+\s+→\s+(\d+)", segs.get(t, ""))]
+        rows.append(dict(thresh=t, e_var=arr("E(TPSCI)"), e_tot=arr("E(total)"), dim=dims[-1] if dims else None))
+    return rows
+
+
+N_FIT = 4   # tightest scan points used in the linear fit (loose ones are not in the linear regime)
+
+
+def extrapolate(rows: list[dict], root: int = 0) -> dict | None:
+    """Linear fit E_var = a + b * dE_PT2 over the tightest scan points.
+
+    a is the dE_PT2 -> 0 limit. All points are returned, with `fit` marking
+    the ones used.
+    """
+    allpts = [(r["e_tot"][root] - r["e_var"][root], r["e_var"][root], r["thresh"]) for r in rows
+              if len(r["e_var"]) > root and len(r["e_tot"]) > root]
+    if len(allpts) < 3:
+        return None
+    used = allpts[-N_FIT:]
+    x = np.array([p[0] for p in used]); y = np.array([p[1] for p in used])
+    b, a = np.polyfit(x, y, 1)
+    resid = y - (a + b * x)
+    return dict(root=root, e_extrap=float(a), slope=float(b), rms=float(np.sqrt(np.mean(resid ** 2))),
+                points=[dict(de_pt2=float(px), e_var=float(py), thresh=t, fit=(px, py, t) in used)
+                        for px, py, t in allpts])
+
+
 def package(slug: str, proj: Path) -> dict:
     out = OUT / slug
-    if out.exists():
-        shutil.rmtree(out)
-    out.mkdir(parents=True)
+    out.mkdir(parents=True, exist_ok=True)
+    for f in out.iterdir():          # keep pre-rendered orbital pictures (render_demo_orbitals.js)
+        if f.name != "orbitals":
+            shutil.rmtree(f) if f.is_dir() else f.unlink()
 
     chk = load_chk(proj / "input.chk")
     mol = chk.mol
@@ -164,6 +237,17 @@ def package(slug: str, proj: Path) -> dict:
     cmf = parse_cmf(cmf_text)
     tpsci = parse_tpsci(exp_text, h0)
 
+    scf_text = (proj / "input.log").read_text() if (proj / "input.log").exists() else ""
+    scf = parse_scf(scf_text)
+    if scf_text:
+        (out / "scf.log").write_text(trim_scf_log(scf_text))
+    scan = parse_scan(proj / "export" / "scan", h0)
+    nroots = len(tpsci["roots"])
+    extrap = [e for e in (extrapolate(scan, r) for r in range(nroots)) if e]
+    shutil.copy(proj / "export" / "scan" / "scan.out", out / "scan.out") if (proj / "export" / "scan" / "scan.out").exists() else None
+
+    pics = sorted((out / "orbitals").glob("act_*.png"), key=lambda f: int(f.stem[4:])) if (out / "orbitals").exists() else []
+
     ref = proj / "reference.json"
     e_fci = json.loads(ref.read_text())["fci_e_tot"] if ref.exists() else None
     nalpha, nbeta = mol.nelec
@@ -184,8 +268,13 @@ def package(slug: str, proj: Path) -> dict:
         e_scf=float(chk.e_tot), e_cmf=cmf["e_cmf"], e_fci=e_fci,
         active=dict(n_orb=n_act, n_elec=int(sum(sum(c["fspace"]) for c in clusters))),
         clusters=clusters, cmf=cmf, tpsci=tpsci, orbitals=orb_table,
+        scf=scf, scan=scan, extrapolation=extrap,
+        frozen_docc=int((sum(mol.nelec) - sum(sum(c["fspace"]) for c in clusters)) // 2),
+        settings=SETTINGS.get(slug, {}),
+        orbital_pictures=[f"orbitals/{f.name}" for f in pics],
         files=dict(xyz="geometry.xyz", orbitals="orbitals.molden", active="Cact.molden",
-                   cmf_log="cmf.out", tpsci_log="export.out"),
+                   cmf_log="cmf.out", tpsci_log="export.out", scf_log="scf.log" if scf_text else None,
+                   scan_log="scan.out"),
     )
     (out / "summary.json").write_text(json.dumps(summary, indent=1, ensure_ascii=False))
     return summary

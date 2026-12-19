@@ -2,7 +2,7 @@
  "slug": "h12",
  "title": "H₁₂ chain",
  "subtitle": "Twelve H atoms, 1.8 Å apart · six H₂ clusters",
- "blurb": "Twice as long, so the full CI space is far larger. TPSCI only keeps the tensor-product states that matter and still converges to the FCI energy.",
+ "blurb": "Twice as long, so the full CI space is far larger (853,776 determinants). TPSCI keeps only the tensor-product states that matter; the extrapolation step shows how close that gets to FCI.",
  "tags": [
   "STO-3G",
   "RHF",
@@ -210,91 +210,103 @@
     ],
     "dim": 1,
     "e_pt2_total": [
-     -5.746482822182076
+     -5.746491842182076
     ]
    },
    {
     "roots": [
      {
-      "e": -5.763666952182076,
+      "e": -5.763942322182075,
       "s2": 0.0
      }
     ],
-    "dim": 189,
+    "dim": 284,
     "e_pt2_total": [
-     -5.768180122182075
+     -5.7686556221820755
     ]
    },
    {
     "roots": [
      {
-      "e": -5.769625692182075,
-      "s2": 0.00065114
+      "e": -5.772163812182075,
+      "s2": 0.00041397
      }
     ],
-    "dim": 1072,
+    "dim": 2129,
     "e_pt2_total": [
-     -5.772309872182076
+     -5.773872692182076
     ]
    },
    {
     "roots": [
      {
-      "e": -5.771287882182076,
-      "s2": 0.00047202
+      "e": -5.773888882182076,
+      "s2": 0.00157338
      }
     ],
-    "dim": 1441,
+    "dim": 3315,
     "e_pt2_total": [
-     -5.772610212182075
+     -5.774622362182075
     ]
    },
    {
     "roots": [
      {
-      "e": -5.771377092182075,
-      "s2": 0.00065333
+      "e": -5.774211022182076,
+      "s2": 0.00099681
      }
     ],
-    "dim": 1499,
+    "dim": 3753,
     "e_pt2_total": [
-     -5.772627292182076
+     -5.774817652182076
     ]
    },
    {
     "roots": [
      {
-      "e": -5.771386002182075,
-      "s2": 0.00071017
+      "e": -5.7742727621820755,
+      "s2": 0.00097243
      }
     ],
-    "dim": 1507,
+    "dim": 3883,
     "e_pt2_total": [
-     -5.772629052182076
+     -5.774840562182076
     ]
    },
    {
     "roots": [
      {
-      "e": -5.771386002182075,
-      "s2": 0.00071017
+      "e": -5.774274412182075,
+      "s2": 0.00096792
      }
     ],
-    "dim": 1507,
+    "dim": 3891,
     "e_pt2_total": [
-     -5.772629052182076
+     -5.774840122182075
+    ]
+   },
+   {
+    "roots": [
+     {
+      "e": -5.774274412182075,
+      "s2": 0.00096792
+     }
+    ],
+    "dim": 3891,
+    "e_pt2_total": [
+     -5.774840122182075
     ]
    }
   ],
   "roots": [
    {
-    "e_tpsci": -5.771386003140064,
-    "e_tpsci_pt2": -5.773020363410216,
-    "s2": 0.0007101713489758265,
+    "e_tpsci": -5.774274416574965,
+    "e_tpsci_pt2": -5.774923183934293,
+    "s2": 0.0009679151828144288,
     "s": 0.001
    }
   ],
-  "final_dim": 1507
+  "final_dim": 3891
  },
  "orbitals": [
   {
@@ -358,11 +370,177 @@
    "occ": 0.0
   }
  ],
+ "scf": {
+  "cycles": [
+   {
+    "n": 1,
+    "e": -5.00076226939659
+   },
+   {
+    "n": 2,
+    "e": -5.01604586004867
+   },
+   {
+    "n": 3,
+    "e": -5.02574461674321
+   },
+   {
+    "n": 4,
+    "e": -5.02653426343693
+   },
+   {
+    "n": 5,
+    "e": -5.02656223194699
+   },
+   {
+    "n": 6,
+    "e": -5.02657555260956
+   },
+   {
+    "n": 7,
+    "e": -5.02657574562926
+   },
+   {
+    "n": 8,
+    "e": -5.02657579444548
+   },
+   {
+    "n": 9,
+    "e": -5.02657579833246
+   },
+   {
+    "n": 10,
+    "e": -5.02657579968021
+   },
+   {
+    "n": 11,
+    "e": -5.02657579968029
+   }
+  ],
+  "e_guess": null,
+  "converged": true
+ },
+ "scan": [
+  {
+   "thresh": "1e-2",
+   "e_var": [
+    -5.763053922498058
+   ],
+   "e_tot": [
+    -5.768114342610701
+   ],
+   "dim": 119
+  },
+  {
+   "thresh": "5e-3",
+   "e_var": [
+    -5.763402558129062
+   ],
+   "e_tot": [
+    -5.768045273492259
+   ],
+   "dim": 113
+  },
+  {
+   "thresh": "2e-3",
+   "e_var": [
+    -5.766684689967452
+   ],
+   "e_tot": [
+    -5.7703242068518765
+   ],
+   "dim": 459
+  },
+  {
+   "thresh": "1e-3",
+   "e_var": [
+    -5.771386003140064
+   ],
+   "e_tot": [
+    -5.773020363410216
+   ],
+   "dim": 1507
+  },
+  {
+   "thresh": "5e-4",
+   "e_var": [
+    -5.774274416574965
+   ],
+   "e_tot": [
+    -5.774923183934293
+   ],
+   "dim": 3891
+  }
+ ],
+ "extrapolation": [
+  {
+   "root": 0,
+   "e_extrap": -5.775926553980169,
+   "slope": -2.6462466432139347,
+   "rms": 0.00025441213114320424,
+   "points": [
+    {
+     "de_pt2": -0.005060420112643627,
+     "e_var": -5.763053922498058,
+     "thresh": "1e-2",
+     "fit": false
+    },
+    {
+     "de_pt2": -0.004642715363196714,
+     "e_var": -5.763402558129062,
+     "thresh": "5e-3",
+     "fit": true
+    },
+    {
+     "de_pt2": -0.003639516884424765,
+     "e_var": -5.766684689967452,
+     "thresh": "2e-3",
+     "fit": true
+    },
+    {
+     "de_pt2": -0.0016343602701525128,
+     "e_var": -5.771386003140064,
+     "thresh": "1e-3",
+     "fit": true
+    },
+    {
+     "de_pt2": -0.0006487673593280618,
+     "e_var": -5.774274416574965,
+     "thresh": "5e-4",
+     "fit": true
+    }
+   ]
+  }
+ ],
+ "frozen_docc": 0,
+ "settings": {
+  "scf": "RHF",
+  "cmf": "Newton (cmf_oo_newton), gconv 1e-8",
+  "tpsci": "thresh_cipsi 5e-4, thresh_foi 5e-5",
+  "ansatz": "FCI per cluster",
+  "spin_adapt": false
+ },
+ "orbital_pictures": [
+  "orbitals/act_1.png",
+  "orbitals/act_2.png",
+  "orbitals/act_3.png",
+  "orbitals/act_4.png",
+  "orbitals/act_5.png",
+  "orbitals/act_6.png",
+  "orbitals/act_7.png",
+  "orbitals/act_8.png",
+  "orbitals/act_9.png",
+  "orbitals/act_10.png",
+  "orbitals/act_11.png",
+  "orbitals/act_12.png"
+ ],
  "files": {
   "xyz": "geometry.xyz",
   "orbitals": "orbitals.molden",
   "active": "Cact.molden",
   "cmf_log": "cmf.out",
-  "tpsci_log": "export.out"
+  "tpsci_log": "export.out",
+  "scf_log": "scf.log",
+  "scan_log": "scan.out"
  }
 }

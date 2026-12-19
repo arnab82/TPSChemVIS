@@ -32,7 +32,11 @@ def _nh3(cr: np.ndarray, n: np.ndarray, phase: float) -> list[tuple[str, np.ndar
 
 
 def cr2o_ammine(r_cro: float = 1.82, r_crn: float = 2.08, r_crn_ax: float = 2.10) -> str:
-    """Linear oxo-bridged [(NH3)5Cr-O-Cr(NH3)5]4+ (staggered equatorial ammines)."""
+    """Linear oxo-bridged [(NH3)5Cr-O-Cr(NH3)5]4+ (staggered equatorial ammines).
+
+    Atom order: Cr(A)=0, O=1, the 20 atoms of Cr(A)'s ammines, Cr(B)=22, then
+    Cr(B)'s ammines.
+    """
     atoms: list[tuple[str, np.ndarray]] = [("O", np.zeros(3))]
     for sign, rot in ((-1, 0.0), (+1, np.pi / 4)):
         cr = np.array([0.0, 0.0, sign * r_cro])

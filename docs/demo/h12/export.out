@@ -167,8 +167,8 @@ IDX005:DIM0016:009|010|
 IDX006:DIM0016:011|012|
 [tpsci] running TPSCI (nroots=1)
  ci_vector     : (1, 1)
- thresh_cipsi  : 0.001
- thresh_foi    : 0.0001
+ thresh_cipsi  : 0.0005
+ thresh_foi    : 5.0e-5
  thresh_asci   : -1
  thresh_var    : nothing
  thresh_spin   : nothing
@@ -186,16 +186,16 @@ IDX006:DIM0016:011|012|
 
 
  ===================================================================
-     Selected CI Iteration:    1 epsilon:   0.00100000
+     Selected CI Iteration:    1 epsilon:   0.00050000
  ===================================================================
  Memory needed to hold full CI matrix:   0.00000001 (Gb) Max allowed:  20.00000000 (Gb)
 
  |== Tensor Product State CI =======================================
  Hamiltonian matrix dimension =     1: 
- Build full Hamiltonian matrix with dimension:       0.321410 seconds (517.67 k allocations: 26.171 MiB, 99.85% compilation time)
+ Build full Hamiltonian matrix with dimension:       0.301496 seconds (517.67 k allocations: 26.171 MiB, 99.84% compilation time)
  Now diagonalize
- Diagonalization time:                               0.000016 seconds
- Compute S2 expectation values:                      0.392378 seconds (328.96 k allocations: 16.609 MiB, 99.83% compilation time)
+ Diagonalization time:                               0.000011 seconds
+ Compute S2 expectation values:                      0.367646 seconds (328.96 k allocations: 16.609 MiB, 99.86% compilation time)
   Root       Energy           S2
      1 -13.13852193   0.00000000
  ==================================================================|
@@ -209,321 +209,385 @@ IDX006:DIM0016:011|012|
    1.00000000
 
  In open_matvec_thread
- Setup threaded jobs:                                0.000606 seconds (5.73 k allocations: 408.242 KiB)
+ Setup threaded jobs:                                0.000478 seconds (5.73 k allocations: 408.242 KiB)
  Number of jobs:    1141
  Number of threads: 1
- Compute matrix-vector:                              7.139792 seconds (45.33 M allocations: 2.144 GiB, 11.97% gc time, 99.88% compilation time)
- Now collect thread results :                        0.004767 seconds (2.35 k allocations: 181.039 KiB, 92.47% compilation time)
- Length of FOIS vector: 983
- Compute diagonal:                                   0.067998 seconds (51.08 k allocations: 2.460 MiB, 99.05% compilation time)
+ Compute matrix-vector:                              6.654175 seconds (45.33 M allocations: 2.144 GiB, 11.88% gc time, 99.88% compilation time)
+ Now collect thread results :                        0.004059 seconds (2.35 k allocations: 181.039 KiB, 92.39% compilation time)
+ Length of FOIS vector: 1408
+ Compute diagonal:                                   0.061784 seconds (51.08 k allocations: 2.463 MiB, 99.05% compilation time)
 
 
   Root         E(0)         E(2)
-     1 -13.13852193 -13.16629056
- Length of PT1  vector                               983 →    188
+     1 -13.13852193 -13.16629958
+ Length of PT1  vector                              1408 →    283
  TPSCI Iter 1   Dim: 1      E(var):  -13.13852193 
 
 
  ===================================================================
-     Selected CI Iteration:    2 epsilon:   0.00100000
+     Selected CI Iteration:    2 epsilon:   0.00050000
  ===================================================================
- Add pt vector to current space                        1 →    189
- Memory needed to hold full CI matrix:   0.00028577 (Gb) Max allowed:  20.00000000 (Gb)
+ Add pt vector to current space                        1 →    284
+ Memory needed to hold full CI matrix:   0.00064525 (Gb) Max allowed:  20.00000000 (Gb)
 
  |== Tensor Product State CI =======================================
- Hamiltonian matrix dimension =   189: 
+ Hamiltonian matrix dimension =   284: 
  Fill old/old Hamiltonian:                           0.000005 seconds (4 allocations: 128 bytes)
- Build old/new Hamiltonian matrix with dimension:    0.131423 seconds (158.34 k allocations: 7.703 MiB, 98.91% compilation time)
- Build new/new Hamiltonian matrix with dimension:    0.187159 seconds (854.68 k allocations: 28.255 MiB, 89.22% compilation time)
+ Build old/new Hamiltonian matrix with dimension:    0.122465 seconds (169.86 k allocations: 8.031 MiB, 98.73% compilation time)
+ Build new/new Hamiltonian matrix with dimension:    0.193440 seconds (1.67 M allocations: 52.179 MiB, 80.27% compilation time)
  Now diagonalize
- Diagonalization time:                               0.004557 seconds
- Compute S2 expectation values:                      0.003496 seconds (127.71 k allocations: 3.793 MiB)
+ Diagonalization time:                               0.010879 seconds
+ Compute S2 expectation values:                      0.049594 seconds (278.49 k allocations: 8.315 MiB, 86.94% gc time)
   Root       Energy           S2
-     1 -13.18347469   0.00000000
+     1 -13.18375006   0.00000000
  ==================================================================|
- Length of ASCI vector                               189 →    189
+ Length of ASCI vector                               284 →    284
  Overlap between old and new eigenvectors:
- -0.925
+ -0.924
 
  Singular values of overlap:
-  0.925
+  0.924
  Norm of new projection:
-   0.38045252
+   0.38319631
 
  In open_matvec_thread
- Setup threaded jobs:                                0.018561 seconds (92.92 k allocations: 5.470 MiB)
- Number of jobs:    9315
+ Setup threaded jobs:                                0.024547 seconds (123.83 k allocations: 9.093 MiB)
+ Number of jobs:    11435
  Number of threads: 1
- Compute matrix-vector:                              0.360354 seconds (3.54 M allocations: 144.379 MiB, 14.87% gc time)
- Now collect thread results :                        0.002250 seconds (18.67 k allocations: 1.926 MiB)
- Length of FOIS vector: 5925
- Compute diagonal:                                   0.004305 seconds (111.78 k allocations: 4.261 MiB)
+ Compute matrix-vector:                              0.474824 seconds (5.32 M allocations: 214.765 MiB, 10.00% gc time)
+ Now collect thread results :                        0.003074 seconds (22.91 k allocations: 2.306 MiB)
+ Length of FOIS vector: 9571
+ Compute diagonal:                                   0.005237 seconds (137.22 k allocations: 5.196 MiB)
 
 
   Root         E(0)         E(2)
-     1 -13.18347469 -13.18798786
- Length of PT1  vector                              5925 →    883
- TPSCI Iter 2   Dim: 189    E(var):  -13.18347469 
+     1 -13.18375006 -13.18846336
+ Length of PT1  vector                              9571 →   1845
+ TPSCI Iter 2   Dim: 284    E(var):  -13.18375006 
 
 
  ===================================================================
-     Selected CI Iteration:    3 epsilon:   0.00100000
+     Selected CI Iteration:    3 epsilon:   0.00050000
  ===================================================================
- Add pt vector to current space                      189 →   1072
- Memory needed to hold full CI matrix:   0.00919347 (Gb) Max allowed:  20.00000000 (Gb)
+ Add pt vector to current space                      284 →   2129
+ Memory needed to hold full CI matrix:   0.03626113 (Gb) Max allowed:  20.00000000 (Gb)
 
  |== Tensor Product State CI =======================================
- Hamiltonian matrix dimension =  1072: 
- Fill old/old Hamiltonian:                           0.000450 seconds (4 allocations: 3.250 KiB)
- Build old/new Hamiltonian matrix with dimension:    0.104614 seconds (2.50 M allocations: 74.423 MiB, 39.81% gc time)
- Build new/new Hamiltonian matrix with dimension:    0.130238 seconds (3.84 M allocations: 120.758 MiB, 17.88% gc time)
+ Hamiltonian matrix dimension =  2129: 
+ Fill old/old Hamiltonian:                           0.000708 seconds (6 allocations: 4.641 KiB)
+ Build old/new Hamiltonian matrix with dimension:    0.203879 seconds (5.86 M allocations: 175.139 MiB, 26.17% gc time)
+ Build new/new Hamiltonian matrix with dimension:    0.653082 seconds (11.06 M allocations: 363.903 MiB, 50.23% gc time)
  Now diagonalize
- Iter:   1 SS: 1    E:  -13.18347469   R: 5.9e-02   LinDep: 8.9e-16* 
- Iter:   2 SS: 2    E:  -13.18787652   R: 1.7e-02   LinDep: 1.3e-15* 
- Iter:   3 SS: 3    E:  -13.18906401   R: 1.4e-02   LinDep: 4.4e-16* 
- Iter:   4 SS: 4    E:  -13.18940297   R: 4.9e-03   LinDep: 4.4e-16* 
- Iter:   5 SS: 5    E:  -13.18943039   R: 1.4e-03   LinDep: 2.7e-15* 
- Iter:   6 SS: 6    E:  -13.18943288   R: 4.3e-04   LinDep: 0.0e+00* 
- Iter:   7 SS: 7    E:  -13.18943328   R: 2.4e-04   LinDep: 1.6e-15* 
- Iter:   8 SS: 8    E:  -13.18943341   R: 1.0e-04   LinDep: 7.8e-16* 
- Iter:   9 SS: 9    E:  -13.18943343   R: 3.0e-05   LinDep: 6.7e-16* 
- Iter:  10 SS: 10   E:  -13.18943343   R: 1.2e-05   LinDep: 3.3e-15* 
- Iter:  11 SS: 11   E:  -13.18943343   R: 3.4e-06   LinDep: 1.1e-15* 
- Iter:  12 SS: 12   E:  -13.18943343   R: 1.6e-06   LinDep: 1.3e-15* 
- Iter:  13 SS: 12   E:  -13.18943343   R: 8.1e-07   LinDep: 5.6e-16* 
- Iter:  14 SS: 12   E:  -13.18943343   R: 3.2e-07   LinDep: 3.6e-15* 
- Iter:  15 SS: 12   E:  -13.18943343   R: 7.1e-08   LinDep: 5.9e-14* 
- Iter:  16 SS: 12   E:  -13.18943343   R: 2.9e-08   LinDep: 1.2e-14* 
- Iter:  17 SS: 12   E:  -13.18943343   R: 1.2e-08   LinDep: 1.6e-13* 
- Iter:  18 SS: 12   E:  -13.18943343*  R: 3.7e-09*  LinDep: 5.2e-14* 
- Diagonalization time:                               0.504216 seconds
- Compute S2 expectation values:                      0.033531 seconds (1.35 M allocations: 40.354 MiB)
+ Iter:   1 SS: 1    E:  -13.18375006   R: 6.7e-02   LinDep: 4.4e-16* 
+ Iter:   2 SS: 2    E:  -13.18924184   R: 2.3e-02   LinDep: 8.9e-16* 
+ Iter:   3 SS: 3    E:  -13.19125314   R: 1.9e-02   LinDep: 1.7e-15* 
+ Iter:   4 SS: 4    E:  -13.19191483   R: 6.8e-03   LinDep: 8.9e-16* 
+ Iter:   5 SS: 5    E:  -13.19196594   R: 1.8e-03   LinDep: 6.7e-16* 
+ Iter:   6 SS: 6    E:  -13.19197042   R: 6.1e-04   LinDep: 4.4e-16* 
+ Iter:   7 SS: 7    E:  -13.19197121   R: 3.8e-04   LinDep: 1.6e-15* 
+ Iter:   8 SS: 8    E:  -13.19197149   R: 1.8e-04   LinDep: 6.7e-16* 
+ Iter:   9 SS: 9    E:  -13.19197154   R: 6.0e-05   LinDep: 2.2e-16* 
+ Iter:  10 SS: 10   E:  -13.19197155   R: 2.6e-05   LinDep: 1.3e-15* 
+ Iter:  11 SS: 11   E:  -13.19197155   R: 8.6e-06   LinDep: 2.0e-15* 
+ Iter:  12 SS: 12   E:  -13.19197155   R: 3.0e-06   LinDep: 4.4e-16* 
+ Iter:  13 SS: 12   E:  -13.19197155   R: 1.9e-06   LinDep: 0.0e+00* 
+ Iter:  14 SS: 12   E:  -13.19197155   R: 9.4e-07   LinDep: 2.2e-14* 
+ Iter:  15 SS: 12   E:  -13.19197155   R: 3.0e-07   LinDep: 1.5e-14* 
+ Iter:  16 SS: 12   E:  -13.19197155   R: 1.3e-07   LinDep: 1.2e-14* 
+ Iter:  17 SS: 12   E:  -13.19197155   R: 5.2e-08   LinDep: 7.5e-15* 
+ Iter:  18 SS: 12   E:  -13.19197155   R: 1.8e-08   LinDep: 4.7e-14* 
+ Iter:  19 SS: 12   E:  -13.19197155*  R: 6.0e-09*  LinDep: 8.5e-14* 
+ Diagonalization time:                               0.506691 seconds
+ Compute S2 expectation values:                      0.124911 seconds (2.88 M allocations: 85.710 MiB, 28.62% gc time)
   Root       Energy           S2
-     1 -13.18943343   0.00065114
+     1 -13.19197155   0.00041397
  ==================================================================|
- Length of ASCI vector                              1072 →   1072
+ Length of ASCI vector                              2129 →   2129
  Overlap between old and new eigenvectors:
- -0.987
+ -0.978
 
  Singular values of overlap:
-  0.987
+  0.978
  Norm of new projection:
-   0.16298790
+   0.20655149
 
  In open_matvec_thread
- Setup threaded jobs:                                0.063487 seconds (217.61 k allocations: 14.880 MiB)
- Number of jobs:    15265
+ Setup threaded jobs:                                0.085664 seconds (298.50 k allocations: 20.221 MiB)
+ Number of jobs:    16129
  Number of threads: 1
- Compute matrix-vector:                              1.628027 seconds (15.90 M allocations: 600.536 MiB, 25.57% gc time)
- Now collect thread results :                        0.004206 seconds (30.57 k allocations: 2.539 MiB)
- Length of FOIS vector: 12137
- Compute diagonal:                                   0.006876 seconds (183.18 k allocations: 6.811 MiB)
+ Compute matrix-vector:                              2.310090 seconds (30.29 M allocations: 1.083 GiB, 9.87% gc time)
+ Now collect thread results :                        0.004577 seconds (32.30 k allocations: 2.592 MiB)
+ Length of FOIS vector: 25314
+ Compute diagonal:                                   0.007640 seconds (193.55 k allocations: 7.282 MiB)
 
 
   Root         E(0)         E(2)
-     1 -13.18943343 -13.19211761
- Length of PT1  vector                             12137 →    369
- TPSCI Iter 3   Dim: 1072   E(var):  -13.18943343 
+     1 -13.19197155 -13.19368043
+ Length of PT1  vector                             25314 →   1186
+ TPSCI Iter 3   Dim: 2129   E(var):  -13.19197155 
 
 
  ===================================================================
-     Selected CI Iteration:    4 epsilon:   0.00100000
+     Selected CI Iteration:    4 epsilon:   0.00050000
  ===================================================================
- Add pt vector to current space                     1072 →   1441
- Memory needed to hold full CI matrix:   0.01661185 (Gb) Max allowed:  20.00000000 (Gb)
+ Add pt vector to current space                     2129 →   3315
+ Memory needed to hold full CI matrix:   0.08791380 (Gb) Max allowed:  20.00000000 (Gb)
 
  |== Tensor Product State CI =======================================
- Hamiltonian matrix dimension =  1441: 
- Fill old/old Hamiltonian:                           0.006835 seconds (6 allocations: 16.891 KiB)
- Build old/new Hamiltonian matrix with dimension:    0.112394 seconds (4.15 M allocations: 127.268 MiB)
- Build new/new Hamiltonian matrix with dimension:    0.069991 seconds (978.35 k allocations: 29.915 MiB, 57.09% gc time)
+ Hamiltonian matrix dimension =  3315: 
+ Fill old/old Hamiltonian:                           0.052078 seconds (6 allocations: 33.516 KiB)
+ Build old/new Hamiltonian matrix with dimension:    0.609401 seconds (15.13 M allocations: 475.536 MiB, 11.72% gc time)
+ Build new/new Hamiltonian matrix with dimension:    0.261170 seconds (4.75 M allocations: 155.052 MiB, 34.94% gc time)
  Now diagonalize
- Iter:   1 SS: 1    E:  -13.18943343   R: 3.2e-02   LinDep: 8.9e-16* 
- Iter:   2 SS: 2    E:  -13.19070819   R: 1.1e-02   LinDep: 0.0e+00* 
- Iter:   3 SS: 3    E:  -13.19099045   R: 6.7e-03   LinDep: 5.6e-16* 
- Iter:   4 SS: 4    E:  -13.19107733   R: 3.2e-03   LinDep: 4.4e-16* 
- Iter:   5 SS: 5    E:  -13.19109258   R: 1.3e-03   LinDep: 2.1e-15* 
- Iter:   6 SS: 6    E:  -13.19109502   R: 4.9e-04   LinDep: 1.3e-15* 
- Iter:   7 SS: 7    E:  -13.19109549   R: 2.4e-04   LinDep: 2.2e-16* 
- Iter:   8 SS: 8    E:  -13.19109560   R: 9.1e-05   LinDep: 1.1e-15* 
- Iter:   9 SS: 9    E:  -13.19109561   R: 4.9e-05   LinDep: 4.4e-16* 
- Iter:  10 SS: 10   E:  -13.19109562   R: 2.2e-05   LinDep: 1.3e-15* 
- Iter:  11 SS: 11   E:  -13.19109562   R: 8.7e-06   LinDep: 1.0e-15* 
- Iter:  12 SS: 12   E:  -13.19109562   R: 2.7e-06   LinDep: 2.0e-15* 
- Iter:  13 SS: 12   E:  -13.19109562   R: 1.6e-06   LinDep: 1.8e-15* 
- Iter:  14 SS: 12   E:  -13.19109562   R: 7.5e-07   LinDep: 1.4e-14* 
- Iter:  15 SS: 12   E:  -13.19109562   R: 2.9e-07   LinDep: 8.9e-15* 
- Iter:  16 SS: 12   E:  -13.19109562   R: 1.1e-07   LinDep: 3.2e-14* 
- Iter:  17 SS: 12   E:  -13.19109562   R: 4.6e-08   LinDep: 2.3e-14* 
- Iter:  18 SS: 12   E:  -13.19109562   R: 1.4e-08   LinDep: 7.3e-15* 
- Iter:  19 SS: 12   E:  -13.19109562*  R: 6.1e-09*  LinDep: 2.3e-13* 
- Diagonalization time:                               0.022648 seconds
- Compute S2 expectation values:                      0.051277 seconds (2.42 M allocations: 72.218 MiB)
+ Iter:   1 SS: 1    E:  -13.19197155   R: 3.8e-02   LinDep: 4.4e-16* 
+ Iter:   2 SS: 2    E:  -13.19335912   R: 9.0e-03   LinDep: 2.2e-16* 
+ Iter:   3 SS: 3    E:  -13.19357105   R: 7.1e-03   LinDep: 4.4e-16* 
+ Iter:   4 SS: 4    E:  -13.19367462   R: 3.6e-03   LinDep: 1.1e-15* 
+ Iter:   5 SS: 5    E:  -13.19369314   R: 1.2e-03   LinDep: 8.9e-16* 
+ Iter:   6 SS: 6    E:  -13.19369563   R: 5.9e-04   LinDep: 6.7e-16* 
+ Iter:   7 SS: 7    E:  -13.19369635   R: 3.3e-04   LinDep: 2.2e-16* 
+ Iter:   8 SS: 8    E:  -13.19369656   R: 1.6e-04   LinDep: 1.6e-15* 
+ Iter:   9 SS: 9    E:  -13.19369661   R: 7.4e-05   LinDep: 2.2e-16* 
+ Iter:  10 SS: 10   E:  -13.19369662   R: 3.4e-05   LinDep: 0.0e+00* 
+ Iter:  11 SS: 11   E:  -13.19369662   R: 1.7e-05   LinDep: 1.3e-15* 
+ Iter:  12 SS: 12   E:  -13.19369662   R: 5.4e-06   LinDep: 0.0e+00* 
+ Iter:  13 SS: 12   E:  -13.19369662   R: 2.4e-06   LinDep: 2.1e-15* 
+ Iter:  14 SS: 12   E:  -13.19369662   R: 1.3e-06   LinDep: 1.6e-15* 
+ Iter:  15 SS: 12   E:  -13.19369662   R: 6.1e-07   LinDep: 1.2e-14* 
+ Iter:  16 SS: 12   E:  -13.19369662   R: 2.4e-07   LinDep: 1.8e-15* 
+ Iter:  17 SS: 12   E:  -13.19369662   R: 1.2e-07   LinDep: 2.6e-14* 
+ Iter:  18 SS: 12   E:  -13.19369662   R: 5.9e-08   LinDep: 6.1e-15* 
+ Iter:  19 SS: 12   E:  -13.19369662   R: 2.3e-08   LinDep: 2.4e-14* 
+ Iter:  20 SS: 12   E:  -13.19369662*  R: 9.6e-09*  LinDep: 1.2e-14* 
+ Diagonalization time:                               0.219489 seconds
+ Compute S2 expectation values:                      0.558425 seconds (6.15 M allocations: 183.698 MiB, 65.07% gc time)
   Root       Energy           S2
-     1 -13.19109562   0.00047202
+     1 -13.19369662   0.00157338
  ==================================================================|
- Length of ASCI vector                              1441 →   1441
+ Length of ASCI vector                              3315 →   3315
  Overlap between old and new eigenvectors:
+ -0.997
+
+ Singular values of overlap:
   0.997
-
- Singular values of overlap:
-  0.997
  Norm of new projection:
-   0.08300320
+   0.07577546
 
  In open_matvec_thread
- Setup threaded jobs:                                0.050155 seconds (220.77 k allocations: 15.079 MiB)
- Number of jobs:    15377
+ Setup threaded jobs:                                0.148205 seconds (359.29 k allocations: 23.959 MiB)
+ Number of jobs:    16975
  Number of threads: 1
- Compute matrix-vector:                              1.626949 seconds (20.84 M allocations: 760.077 MiB, 10.26% gc time)
- Now collect thread results :                        0.004753 seconds (30.80 k allocations: 2.546 MiB)
- Length of FOIS vector: 12884
- Compute diagonal:                                   0.007254 seconds (184.53 k allocations: 6.865 MiB)
+ Compute matrix-vector:                              4.426481 seconds (46.08 M allocations: 1.610 GiB, 9.05% gc time)
+ Now collect thread results :                        0.004901 seconds (33.99 k allocations: 2.644 MiB)
+ Length of FOIS vector: 27386
+ Compute diagonal:                                   0.008255 seconds (203.70 k allocations: 7.646 MiB)
 
 
   Root         E(0)         E(2)
-     1 -13.19109562 -13.19241795
- Length of PT1  vector                             12884 →     58
- TPSCI Iter 4   Dim: 1441   E(var):  -13.19109562 
+     1 -13.19369662 -13.19443010
+ Length of PT1  vector                             27386 →    438
+ TPSCI Iter 4   Dim: 3315   E(var):  -13.19369662 
 
 
  ===================================================================
-     Selected CI Iteration:    5 epsilon:   0.00100000
+     Selected CI Iteration:    5 epsilon:   0.00050000
  ===================================================================
- Add pt vector to current space                     1441 →   1499
- Memory needed to hold full CI matrix:   0.01797601 (Gb) Max allowed:  20.00000000 (Gb)
+ Add pt vector to current space                     3315 →   3753
+ Memory needed to hold full CI matrix:   0.11268007 (Gb) Max allowed:  20.00000000 (Gb)
 
  |== Tensor Product State CI =======================================
- Hamiltonian matrix dimension =  1499: 
- Fill old/old Hamiltonian:                           0.018718 seconds (6 allocations: 22.766 KiB)
- Build old/new Hamiltonian matrix with dimension:    0.076243 seconds (868.78 k allocations: 26.980 MiB, 67.24% gc time)
- Build new/new Hamiltonian matrix with dimension:    0.001958 seconds (59.05 k allocations: 1.667 MiB)
+ Hamiltonian matrix dimension =  3753: 
+ Fill old/old Hamiltonian:                           0.128497 seconds (6 allocations: 52.016 KiB)
+ Build old/new Hamiltonian matrix with dimension:    0.193705 seconds (6.77 M allocations: 220.570 MiB)
+ Build new/new Hamiltonian matrix with dimension:    0.026038 seconds (755.36 k allocations: 24.069 MiB)
  Now diagonalize
- Iter:   1 SS: 1    E:  -13.19109562   R: 8.3e-03   LinDep: 2.2e-16* 
- Iter:   2 SS: 2    E:  -13.19117612   R: 1.7e-03   LinDep: 6.7e-16* 
- Iter:   3 SS: 3    E:  -13.19118255   R: 9.4e-04   LinDep: 6.7e-16* 
- Iter:   4 SS: 4    E:  -13.19118422   R: 4.6e-04   LinDep: 8.9e-16* 
- Iter:   5 SS: 5    E:  -13.19118471   R: 2.4e-04   LinDep: 4.4e-16* 
- Iter:   6 SS: 6    E:  -13.19118480   R: 9.7e-05   LinDep: 4.4e-16* 
- Iter:   7 SS: 7    E:  -13.19118482   R: 5.9e-05   LinDep: 4.4e-16* 
- Iter:   8 SS: 8    E:  -13.19118482   R: 2.1e-05   LinDep: 1.1e-15* 
- Iter:   9 SS: 9    E:  -13.19118483   R: 8.5e-06   LinDep: 2.2e-16* 
- Iter:  10 SS: 10   E:  -13.19118483   R: 3.9e-06   LinDep: 2.7e-15* 
- Iter:  11 SS: 11   E:  -13.19118483   R: 1.5e-06   LinDep: 3.1e-15* 
- Iter:  12 SS: 12   E:  -13.19118483   R: 7.4e-07   LinDep: 2.7e-15* 
- Iter:  13 SS: 12   E:  -13.19118483   R: 2.7e-07   LinDep: 1.3e-15* 
- Iter:  14 SS: 12   E:  -13.19118483   R: 1.1e-07   LinDep: 5.7e-15* 
- Iter:  15 SS: 12   E:  -13.19118483   R: 5.5e-08   LinDep: 1.3e-14* 
- Iter:  16 SS: 12   E:  -13.19118483   R: 2.4e-08   LinDep: 1.4e-14* 
- Iter:  17 SS: 12   E:  -13.19118483*  R: 8.8e-09*  LinDep: 1.1e-13* 
- Diagonalization time:                               0.031109 seconds
- Compute S2 expectation values:                      0.055313 seconds (2.62 M allocations: 78.289 MiB)
+ Iter:   1 SS: 1    E:  -13.19369662   R: 1.7e-02   LinDep: 2.2e-16* 
+ Iter:   2 SS: 2    E:  -13.19397573   R: 3.5e-03   LinDep: 2.2e-16* 
+ Iter:   3 SS: 3    E:  -13.19400505   R: 2.2e-03   LinDep: 8.9e-16* 
+ Iter:   4 SS: 4    E:  -13.19401499   R: 1.1e-03   LinDep: 0.0e+00* 
+ Iter:   5 SS: 5    E:  -13.19401769   R: 6.7e-04   LinDep: 0.0e+00* 
+ Iter:   6 SS: 6    E:  -13.19401852   R: 3.2e-04   LinDep: 6.7e-16* 
+ Iter:   7 SS: 7    E:  -13.19401871   R: 1.4e-04   LinDep: 1.6e-15* 
+ Iter:   8 SS: 8    E:  -13.19401875   R: 8.1e-05   LinDep: 1.4e-15* 
+ Iter:   9 SS: 9    E:  -13.19401876   R: 3.7e-05   LinDep: 0.0e+00* 
+ Iter:  10 SS: 10   E:  -13.19401876   R: 1.6e-05   LinDep: 1.9e-15* 
+ Iter:  11 SS: 11   E:  -13.19401876   R: 8.2e-06   LinDep: 3.3e-15* 
+ Iter:  12 SS: 12   E:  -13.19401876   R: 3.6e-06   LinDep: 1.1e-16* 
+ Iter:  13 SS: 12   E:  -13.19401876   R: 1.6e-06   LinDep: 8.9e-16* 
+ Iter:  14 SS: 12   E:  -13.19401876   R: 7.7e-07   LinDep: 4.2e-15* 
+ Iter:  15 SS: 12   E:  -13.19401876   R: 3.5e-07   LinDep: 1.1e-14* 
+ Iter:  16 SS: 12   E:  -13.19401876   R: 1.5e-07   LinDep: 1.8e-14* 
+ Iter:  17 SS: 12   E:  -13.19401876   R: 6.7e-08   LinDep: 5.0e-14* 
+ Iter:  18 SS: 12   E:  -13.19401876   R: 3.4e-08   LinDep: 4.9e-14* 
+ Iter:  19 SS: 12   E:  -13.19401876   R: 1.7e-08   LinDep: 2.9e-14* 
+ Iter:  20 SS: 12   E:  -13.19401876*  R: 9.2e-09*  LinDep: 3.6e-15* 
+ Diagonalization time:                               0.189803 seconds
+ Compute S2 expectation values:                      0.223278 seconds (7.65 M allocations: 228.768 MiB, 19.82% gc time)
   Root       Energy           S2
-     1 -13.19118483   0.00065333
+     1 -13.19401876   0.00099681
  ==================================================================|
- Length of ASCI vector                              1499 →   1499
+ Length of ASCI vector                              3753 →   3753
+ Overlap between old and new eigenvectors:
+ -0.999
+
+ Singular values of overlap:
+  0.999
+ Norm of new projection:
+   0.03246650
+
+ In open_matvec_thread
+ Setup threaded jobs:                                0.115174 seconds (377.49 k allocations: 25.065 MiB)
+ Number of jobs:    17187
+ Number of threads: 1
+ Compute matrix-vector:                              3.925615 seconds (51.67 M allocations: 1.795 GiB, 16.13% gc time)
+ Now collect thread results :                        0.005213 seconds (34.42 k allocations: 2.657 MiB)
+ Length of FOIS vector: 28108
+ Compute diagonal:                                   0.008289 seconds (206.25 k allocations: 7.735 MiB)
+
+
+  Root         E(0)         E(2)
+     1 -13.19401876 -13.19462539
+ Length of PT1  vector                             28108 →    130
+ TPSCI Iter 5   Dim: 3753   E(var):  -13.19401876 
+
+
+ ===================================================================
+     Selected CI Iteration:    6 epsilon:   0.00050000
+ ===================================================================
+ Add pt vector to current space                     3753 →   3883
+ Memory needed to hold full CI matrix:   0.12062151 (Gb) Max allowed:  20.00000000 (Gb)
+
+ |== Tensor Product State CI =======================================
+ Hamiltonian matrix dimension =  3883: 
+ Fill old/old Hamiltonian:                           0.166404 seconds (6 allocations: 58.891 KiB)
+ Build old/new Hamiltonian matrix with dimension:    0.069175 seconds (2.14 M allocations: 70.183 MiB)
+ Build new/new Hamiltonian matrix with dimension:    0.004187 seconds (127.65 k allocations: 3.737 MiB)
+ Now diagonalize
+ Iter:   1 SS: 1    E:  -13.19401876   R: 8.6e-03   LinDep: 2.2e-16* 
+ Iter:   2 SS: 2    E:  -13.19407840   R: 8.1e-04   LinDep: 0.0e+00* 
+ Iter:   3 SS: 3    E:  -13.19407988   R: 4.9e-04   LinDep: 1.0e-15* 
+ Iter:   4 SS: 4    E:  -13.19408030   R: 2.6e-04   LinDep: 1.1e-16* 
+ Iter:   5 SS: 5    E:  -13.19408045   R: 1.4e-04   LinDep: 1.3e-15* 
+ Iter:   6 SS: 6    E:  -13.19408049   R: 6.3e-05   LinDep: 0.0e+00* 
+ Iter:   7 SS: 7    E:  -13.19408050   R: 4.1e-05   LinDep: 1.3e-15* 
+ Iter:   8 SS: 8    E:  -13.19408050   R: 1.6e-05   LinDep: 8.9e-16* 
+ Iter:   9 SS: 9    E:  -13.19408050   R: 9.8e-06   LinDep: 7.8e-16* 
+ Iter:  10 SS: 10   E:  -13.19408050   R: 4.3e-06   LinDep: 5.6e-16* 
+ Iter:  11 SS: 11   E:  -13.19408050   R: 1.9e-06   LinDep: 2.2e-16* 
+ Iter:  12 SS: 12   E:  -13.19408050   R: 9.3e-07   LinDep: 1.1e-15* 
+ Iter:  13 SS: 12   E:  -13.19408050   R: 4.7e-07   LinDep: 2.7e-15* 
+ Iter:  14 SS: 12   E:  -13.19408050   R: 2.0e-07   LinDep: 2.2e-16* 
+ Iter:  15 SS: 12   E:  -13.19408050   R: 8.8e-08   LinDep: 2.4e-14* 
+ Iter:  16 SS: 12   E:  -13.19408050   R: 4.1e-08   LinDep: 1.5e-14* 
+ Iter:  17 SS: 12   E:  -13.19408050   R: 1.9e-08   LinDep: 1.1e-13* 
+ Iter:  18 SS: 12   E:  -13.19408050*  R: 8.3e-09*  LinDep: 2.9e-14* 
+ Diagonalization time:                               0.187121 seconds
+ Compute S2 expectation values:                      0.250748 seconds (8.11 M allocations: 242.623 MiB, 19.43% gc time)
+  Root       Energy           S2
+     1 -13.19408050   0.00097243
+ ==================================================================|
+ Length of ASCI vector                              3883 →   3883
+ Overlap between old and new eigenvectors:
+  1.000
+
+ Singular values of overlap:
+  1.000
+ Norm of new projection:
+   0.00865362
+
+ In open_matvec_thread
+ Setup threaded jobs:                                0.118246 seconds (384.73 k allocations: 25.514 MiB)
+ Number of jobs:    17283
+ Number of threads: 1
+ Compute matrix-vector:                              4.139068 seconds (53.32 M allocations: 1.851 GiB, 16.63% gc time)
+ Now collect thread results :                        0.004831 seconds (34.61 k allocations: 2.663 MiB)
+ Length of FOIS vector: 28113
+ Compute diagonal:                                   0.008289 seconds (207.40 k allocations: 7.774 MiB)
+
+
+  Root         E(0)         E(2)
+     1 -13.19408050 -13.19464830
+ Length of PT1  vector                             28113 →      8
+ TPSCI Iter 6   Dim: 3883   E(var):  -13.19408050 
+
+
+ ===================================================================
+     Selected CI Iteration:    7 epsilon:   0.00050000
+ ===================================================================
+ Add pt vector to current space                     3883 →   3891
+ Memory needed to hold full CI matrix:   0.12111905 (Gb) Max allowed:  20.00000000 (Gb)
+
+ |== Tensor Product State CI =======================================
+ Hamiltonian matrix dimension =  3891: 
+ Fill old/old Hamiltonian:                           0.182220 seconds (6 allocations: 60.891 KiB)
+ Build old/new Hamiltonian matrix with dimension:    0.005304 seconds (71.84 k allocations: 2.672 MiB)
+ Build new/new Hamiltonian matrix with dimension:    0.000222 seconds (6.47 k allocations: 179.109 KiB)
+ Now diagonalize
+ Iter:   1 SS: 1    E:  -13.19408050   R: 1.3e-03   LinDep: 2.2e-16* 
+ Iter:   2 SS: 2    E:  -13.19408214   R: 7.8e-05   LinDep: 6.7e-16* 
+ Iter:   3 SS: 3    E:  -13.19408215   R: 2.9e-05   LinDep: 7.8e-16* 
+ Iter:   4 SS: 4    E:  -13.19408215   R: 1.2e-05   LinDep: 6.7e-16* 
+ Iter:   5 SS: 5    E:  -13.19408215   R: 8.4e-06   LinDep: 2.2e-16* 
+ Iter:   6 SS: 6    E:  -13.19408215   R: 3.6e-06   LinDep: 1.1e-16* 
+ Iter:   7 SS: 7    E:  -13.19408215   R: 2.5e-06   LinDep: 6.7e-16* 
+ Iter:   8 SS: 8    E:  -13.19408215   R: 9.4e-07   LinDep: 4.4e-16* 
+ Iter:   9 SS: 9    E:  -13.19408215   R: 6.3e-07   LinDep: 1.1e-16* 
+ Iter:  10 SS: 10   E:  -13.19408215   R: 2.6e-07   LinDep: 8.9e-16* 
+ Iter:  11 SS: 11   E:  -13.19408215   R: 1.1e-07   LinDep: 2.2e-16* 
+ Iter:  12 SS: 12   E:  -13.19408215   R: 4.2e-08   LinDep: 1.4e-15* 
+ Iter:  13 SS: 12   E:  -13.19408215   R: 2.1e-08   LinDep: 2.0e-15* 
+ Iter:  14 SS: 12   E:  -13.19408215*  R: 6.8e-09*  LinDep: 0.0e+00* 
+ Diagonalization time:                               0.128873 seconds
+ Compute S2 expectation values:                      0.192202 seconds (8.12 M allocations: 242.886 MiB)
+  Root       Energy           S2
+     1 -13.19408215   0.00096792
+ ==================================================================|
+ Length of ASCI vector                              3891 →   3891
  Overlap between old and new eigenvectors:
  -1.000
 
  Singular values of overlap:
   1.000
  Norm of new projection:
-   0.01362666
+   0.00127829
 
  In open_matvec_thread
- Setup threaded jobs:                                0.066442 seconds (229.35 k allocations: 15.607 MiB)
- Number of jobs:    15555
+ Setup threaded jobs:                                0.114914 seconds (384.73 k allocations: 25.514 MiB)
+ Number of jobs:    17283
  Number of threads: 1
- Compute matrix-vector:                              2.068386 seconds (21.69 M allocations: 791.539 MiB, 26.07% gc time)
- Now collect thread results :                        0.005340 seconds (31.15 k allocations: 2.557 MiB)
- Length of FOIS vector: 12906
- Compute diagonal:                                   0.007218 seconds (186.66 k allocations: 6.941 MiB)
+ Compute matrix-vector:                              3.993957 seconds (53.38 M allocations: 1.853 GiB, 16.32% gc time)
+ Now collect thread results :                        0.005058 seconds (34.61 k allocations: 2.663 MiB)
+ Length of FOIS vector: 28109
+ Compute diagonal:                                   0.008138 seconds (207.40 k allocations: 7.774 MiB)
 
 
   Root         E(0)         E(2)
-     1 -13.19118483 -13.19243503
- Length of PT1  vector                             12906 →      8
- TPSCI Iter 5   Dim: 1499   E(var):  -13.19118483 
+     1 -13.19408215 -13.19464786
+ Length of PT1  vector                             28109 →      0
+ TPSCI Iter 7   Dim: 3891   E(var):  -13.19408215 
 
 
  ===================================================================
-     Selected CI Iteration:    6 epsilon:   0.00100000
+     Selected CI Iteration:    8 epsilon:   0.00050000
  ===================================================================
- Add pt vector to current space                     1499 →   1507
- Memory needed to hold full CI matrix:   0.01816839 (Gb) Max allowed:  20.00000000 (Gb)
+ Add pt vector to current space                     3891 →   3891
+ Memory needed to hold full CI matrix:   0.12111905 (Gb) Max allowed:  20.00000000 (Gb)
 
  |== Tensor Product State CI =======================================
- Hamiltonian matrix dimension =  1507: 
- Fill old/old Hamiltonian:                           0.022146 seconds (6 allocations: 23.641 KiB)
- Build old/new Hamiltonian matrix with dimension:    0.003329 seconds (56.02 k allocations: 1.864 MiB)
- Build new/new Hamiltonian matrix with dimension:    0.000249 seconds (6.46 k allocations: 176.672 KiB)
+ Hamiltonian matrix dimension =  3891: 
+ Fill old/old Hamiltonian:                           0.179216 seconds (6 allocations: 61.016 KiB)
+ Build old/new Hamiltonian matrix with dimension:    0.003155 seconds (37.40 k allocations: 1.218 MiB)
+ Build new/new Hamiltonian matrix with dimension:    0.000016 seconds (14 allocations: 1008 bytes)
  Now diagonalize
- Iter:   1 SS: 1    E:  -13.19118483   R: 2.4e-03   LinDep: 0.0e+00* 
- Iter:   2 SS: 2    E:  -13.19119344   R: 2.7e-04   LinDep: 0.0e+00* 
- Iter:   3 SS: 3    E:  -13.19119369   R: 1.5e-04   LinDep: 6.7e-16* 
- Iter:   4 SS: 4    E:  -13.19119373   R: 5.9e-05   LinDep: 8.9e-16* 
- Iter:   5 SS: 5    E:  -13.19119374   R: 3.8e-05   LinDep: 3.3e-16* 
- Iter:   6 SS: 6    E:  -13.19119374   R: 1.4e-05   LinDep: 0.0e+00* 
- Iter:   7 SS: 7    E:  -13.19119374   R: 8.9e-06   LinDep: 0.0e+00* 
- Iter:   8 SS: 8    E:  -13.19119374   R: 3.5e-06   LinDep: 1.0e-15* 
- Iter:   9 SS: 9    E:  -13.19119374   R: 1.5e-06   LinDep: 8.9e-16* 
- Iter:  10 SS: 10   E:  -13.19119374   R: 6.1e-07   LinDep: 4.4e-16* 
- Iter:  11 SS: 11   E:  -13.19119374   R: 2.2e-07   LinDep: 3.8e-15* 
- Iter:  12 SS: 12   E:  -13.19119374   R: 1.2e-07   LinDep: 2.2e-16* 
- Iter:  13 SS: 12   E:  -13.19119374   R: 5.4e-08   LinDep: 2.6e-15* 
- Iter:  14 SS: 12   E:  -13.19119374   R: 1.9e-08   LinDep: 2.1e-14* 
- Iter:  15 SS: 12   E:  -13.19119374*  R: 7.7e-09*  LinDep: 4.0e-14* 
- Diagonalization time:                               0.030226 seconds
- Compute S2 expectation values:                      0.059501 seconds (2.63 M allocations: 78.658 MiB)
+ Iter:   1 SS: 1    E:  -13.19408215*  R: 6.8e-09*  LinDep: 2.2e-16* 
+ Diagonalization time:                               0.013885 seconds
+ Compute S2 expectation values:                      0.186718 seconds (8.12 M allocations: 242.886 MiB)
   Root       Energy           S2
-     1 -13.19119374   0.00071017
+     1 -13.19408215   0.00096792
  ==================================================================|
- Length of ASCI vector                              1507 →   1507
+ Length of ASCI vector                              3891 →   3891
  Overlap between old and new eigenvectors:
- -1.000
-
- Singular values of overlap:
   1.000
- Norm of new projection:
-   0.00404645
-
- In open_matvec_thread
- Setup threaded jobs:                                0.070527 seconds (229.35 k allocations: 15.607 MiB)
- Number of jobs:    15555
- Number of threads: 1
- Compute matrix-vector:                              1.795738 seconds (21.79 M allocations: 794.646 MiB, 13.51% gc time)
- Now collect thread results :                        0.005024 seconds (31.15 k allocations: 2.557 MiB)
- Length of FOIS vector: 12906
- Compute diagonal:                                   0.007176 seconds (186.66 k allocations: 6.941 MiB)
-
-
-  Root         E(0)         E(2)
-     1 -13.19119374 -13.19243679
- Length of PT1  vector                             12906 →      0
- TPSCI Iter 6   Dim: 1507   E(var):  -13.19119374 
-
-
- ===================================================================
-     Selected CI Iteration:    7 epsilon:   0.00100000
- ===================================================================
- Add pt vector to current space                     1507 →   1507
- Memory needed to hold full CI matrix:   0.01816839 (Gb) Max allowed:  20.00000000 (Gb)
-
- |== Tensor Product State CI =======================================
- Hamiltonian matrix dimension =  1507: 
- Fill old/old Hamiltonian:                           0.023353 seconds (6 allocations: 23.766 KiB)
- Build old/new Hamiltonian matrix with dimension:    0.001305 seconds (13.56 k allocations: 469.750 KiB)
- Build new/new Hamiltonian matrix with dimension:    0.000013 seconds (14 allocations: 1008 bytes)
- Now diagonalize
- Iter:   1 SS: 1    E:  -13.19119374*  R: 7.7e-09*  LinDep: 6.7e-16* 
- Diagonalization time:                               0.002777 seconds
- Compute S2 expectation values:                      0.056340 seconds (2.63 M allocations: 78.658 MiB)
-  Root       Energy           S2
-     1 -13.19119374   0.00071017
- ==================================================================|
- Length of ASCI vector                              1507 →   1507
- Overlap between old and new eigenvectors:
- -1.000
 
  Singular values of overlap:
   1.000
@@ -531,36 +595,36 @@ IDX006:DIM0016:011|012|
    0.00000000
 
  In open_matvec_thread
- Setup threaded jobs:                                0.069681 seconds (229.35 k allocations: 15.607 MiB)
- Number of jobs:    15555
+ Setup threaded jobs:                                0.105950 seconds (384.73 k allocations: 25.514 MiB)
+ Number of jobs:    17283
  Number of threads: 1
- Compute matrix-vector:                              1.814025 seconds (21.79 M allocations: 794.637 MiB, 16.36% gc time)
- Now collect thread results :                        0.005056 seconds (31.15 k allocations: 2.557 MiB)
- Length of FOIS vector: 12906
- Compute diagonal:                                   0.007223 seconds (186.66 k allocations: 6.941 MiB)
+ Compute matrix-vector:                              4.276915 seconds (53.38 M allocations: 1.853 GiB, 16.98% gc time)
+ Now collect thread results :                        0.005082 seconds (34.61 k allocations: 2.663 MiB)
+ Length of FOIS vector: 28109
+ Compute diagonal:                                   0.009195 seconds (207.40 k allocations: 7.774 MiB)
 
 
   Root         E(0)         E(2)
-     1 -13.19119374 -13.19243679
- Length of PT1  vector                             12906 →      0
-*TPSCI Iter 7   Dim: 1507   E(var):  -13.19119374 
+     1 -13.19408215 -13.19464786
+ Length of PT1  vector                             28109 →      0
+*TPSCI Iter 8   Dim: 3891   E(var):  -13.19408215 
 
 ─────────────────────────────────────────────────────────────────────────
                                 Time                    Allocations      
                        ───────────────────────   ────────────────────────
-   Tot / % measured:        26.4s /  94.9%           7.58GiB /  97.6%    
+   Tot / % measured:        45.3s /  96.3%           17.0GiB /  97.6%    
 
 Section        ncalls     time    %tot     avg     alloc    %tot      avg
 ─────────────────────────────────────────────────────────────────────────
-matvec              7    17.7s   70.6%   2.53s   6.09GiB   82.3%   891MiB
-ci                  7    6.68s   26.6%   954ms   1.15GiB   15.5%   168MiB
-vec rotate          7    414ms    1.7%  59.1ms   51.3MiB    0.7%  7.32MiB
-diagonal            7    109ms    0.4%  15.6ms   41.2MiB    0.5%  5.89MiB
-sig update          7   75.2ms    0.3%  10.7ms   29.8MiB    0.4%  4.26MiB
-project out         7   50.4ms    0.2%  7.20ms   3.80MiB    0.1%   556KiB
-sig rotate          7   24.4ms    0.1%  3.49ms   16.1MiB    0.2%  2.30MiB
-copy               21   20.8ms    0.1%   990μs   23.5MiB    0.3%  1.12MiB
-s2 extension        7    261ns    0.0%  37.3ns     0.00B    0.0%    0.00B
+matvec              8    31.7s   72.7%   3.97s   12.6GiB   76.2%  1.58GiB
+ci                  8    11.2s   25.6%   1.40s   3.70GiB   22.3%   473MiB
+vec rotate          8    386ms    0.9%  48.2ms   56.4MiB    0.3%  7.05MiB
+diagonal            8    117ms    0.3%  14.7ms   53.7MiB    0.3%  6.71MiB
+sig update          8   95.1ms    0.2%  11.9ms   37.4MiB    0.2%  4.68MiB
+project out         8   53.9ms    0.1%  6.74ms   6.72MiB    0.0%   861KiB
+sig rotate          8   50.0ms    0.1%  6.24ms   41.9MiB    0.2%  5.24MiB
+copy               24   44.6ms    0.1%  1.86ms   58.5MiB    0.3%  2.44MiB
+s2 extension        8   1.43μs    0.0%   179ns     0.00B    0.0%    0.00B
 ─────────────────────────────────────────────────────────────────────────
 
  |..................................do batched PT2......................................
@@ -570,18 +634,18 @@ s2 extension        7    261ns    0.0%  37.3ns     0.00B    0.0%    0.00B
  nbody         :4
  Norms of input states:
    1.00000000
- Compute <0|H0|0>:                                   0.022723 seconds (639.27 k allocations: 19.749 MiB)
- Compute <0|H|0>:                                    0.985021 seconds (24.17 M allocations: 711.265 MiB, 39.54% gc time)
- Number of jobs:    15555
+ Compute <0|H0|0>:                                   0.088149 seconds (1.91 M allocations: 58.683 MiB)
+ Compute <0|H|0>:                                    2.475102 seconds (88.72 M allocations: 2.549 GiB, 14.77% gc time)
+ Number of jobs:    17283
  Number of threads: 1
    |----------------------------------------------------------------------------------------------------|
    |0%                                                                                              100%|
    |---------------------------------------------------------------------------------------------------|
- Time spent computing E2          2.4 (s)
+ Time spent computing E2          5.0 (s)
   Root         E(0)         E(2)
-     1 -13.19119374 -13.19282810
+     1 -13.19408215 -13.19473092
  ......................................................................................|
-[tpsci] E(TPSCI)     = [-13.191193740957988]
-[tpsci] E(TPSCI+PT2) = [-13.192828101228141]
-[tpsci] <S²> = [0.0007101713489758265]
+[tpsci] E(TPSCI)     = [-13.19408215439289]
+[tpsci] E(TPSCI+PT2) = [-13.194730921752218]
+[tpsci] <S²> = [0.0009679151828144288]
 [tpsci] done → /tmp/claude-0/s/114072053949/scratchpad/h12.qcproj/export/tpsci_result.jld2
