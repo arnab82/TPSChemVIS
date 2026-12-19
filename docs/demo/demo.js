@@ -754,7 +754,7 @@
   R.pt2 = {
     describe: function (s) {
       $('wzText').textContent = 'Second-order perturbation theory estimates the energy of everything TPSCI left out. Adding it to the variational energy gives the TPSCI+PT2 result.';
-      settings([['Correction', 'Epstein–Nesbet PT2 (batched)'], ['Applied to', s.tpsci.roots.length + ' root' + (s.tpsci.roots.length > 1 ? 's' : '')]]);
+      settings([['Correction', 'PT2, H₀ = cluster mean-field Hamiltonian'], ['PT2 FOI', '1e-8'], ['Applied to', s.tpsci.roots.length + ' root' + (s.tpsci.roots.length > 1 ? 's' : '')]]);
       clear($('wzExtra'));
     },
     run: function (s) { return replay(s.files.tpsci_log, /PT2|E\(0\)|E\(2\)|^\s+\d+\s+-\d/); },

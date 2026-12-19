@@ -63,7 +63,7 @@ SYSTEMS = {
         xyz=lambda: h_chain(12, 1.8), basis="sto-3g", method="RHF", charge=0, spin=0,
         clusters=[(f"H{2 * i + 1}H{2 * i + 2}", [2 * i, 2 * i + 1], []) for i in range(6)],
         fci=True, nroots=1, spin_adapt=False, auto_flip=False, delta_elec=3, max_roots=20,
-        thresh_cipsi="5e-5", thresh_foi="5e-5", pt2_thresh_foi="1e-8", foi_floor="5e-5",
+        thresh_cipsi="1e-4", thresh_foi="5e-5", pt2_thresh_foi="1e-8", foi_floor="5e-5",
         scan=["1e-3", "5e-4", "2e-4", "1e-4", "5e-5"],
     ),
     "cr2o": dict(
