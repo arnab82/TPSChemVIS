@@ -200,7 +200,7 @@ def extrapolate(rows: list[dict], root: int = 0) -> dict | None:
     b, a = np.polyfit(x, y, 1)
     resid = y - (a + b * x)
     return dict(root=root, e_extrap=float(a), slope=float(b), rms=float(np.sqrt(np.mean(resid ** 2))),
-                points=[dict(de_pt2=float(px), e_var=float(py), thresh=t, fit=(px, py, t) in used)
+                points=[dict(de_pt2=float(px), e_var=float(py), e_tot=float(py + px), thresh=t, fit=(px, py, t) in used)
                         for px, py, t in allpts])
 
 
