@@ -65,7 +65,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.61209204
  MOCluster   3 E = -2.25813993
  CMF-CI Curr: Elec  -5.39408252 Total  -2.83639266
- CMF-CI Energy:  -2.83639266 | Change: RDM: 3.6e-08 Energy -1.3e-15
+ CMF-CI Energy:  -2.83639266 | Change: RDM: 3.6e-08 Energy -2.7e-15
 
 
  ------------------------------------------ 
@@ -78,7 +78,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.61209204
  MOCluster   3 E = -2.25813993
  CMF-CI Curr: Elec  -5.39408252 Total  -2.83639266
- CMF-CI Energy:  -2.83639266 | Change: RDM: 1.1e-10 Energy -1.8e-15
+ CMF-CI Energy:  -2.83639266 | Change: RDM: 1.1e-10 Energy 1.3e-15
 
 *CMF-CI: Elec  -5.39408252 Total  -2.83639266
  Energy per Iteration:
@@ -139,7 +139,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60686069
  MOCluster   3 E = -2.23602536
  CMF-CI Curr: Elec  -5.42196400 Total  -2.86427415
- CMF-CI Energy:  -2.86427415 | Change: RDM: 1.7e-08 Energy -2.2e-15
+ CMF-CI Energy:  -2.86427415 | Change: RDM: 1.7e-08 Energy -4.0e-15
 
 
  ------------------------------------------ 
@@ -199,7 +199,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60704238
  MOCluster   3 E = -2.23677622
  CMF-CI Curr: Elec  -5.42207319 Total  -2.86438334
- CMF-CI Energy:  -2.86438334 | Change: RDM: 1.8e-07 Energy -2.0e-14
+ CMF-CI Energy:  -2.86438334 | Change: RDM: 1.8e-07 Energy -2.4e-14
 
 
  ------------------------------------------ 
@@ -212,7 +212,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60704238
  MOCluster   3 E = -2.23677622
  CMF-CI Curr: Elec  -5.42207319 Total  -2.86438334
- CMF-CI Energy:  -2.86438334 | Change: RDM: 2.2e-09 Energy -8.9e-16
+ CMF-CI Energy:  -2.86438334 | Change: RDM: 2.2e-09 Energy 8.9e-16
 
 
  ------------------------------------------ 
@@ -225,7 +225,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60704238
  MOCluster   3 E = -2.23677622
  CMF-CI Curr: Elec  -5.42207319 Total  -2.86438334
- CMF-CI Energy:  -2.86438334 | Change: RDM: 4.1e-12 Energy 0.0e+00
+ CMF-CI Energy:  -2.86438334 | Change: RDM: 4.1e-12 Energy 1.3e-15
 
 *CMF-CI: Elec  -5.42207319 Total  -2.86438334
  Energy per Iteration:
@@ -272,7 +272,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60703547
  MOCluster   3 E = -2.23680884
  CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
- CMF-CI Energy:  -2.86438374 | Change: RDM: 8.4e-09 Energy -1.8e-15
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 8.4e-09 Energy 2.7e-15
 
 
  ------------------------------------------ 
@@ -285,7 +285,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60703547
  MOCluster   3 E = -2.23680884
  CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
- CMF-CI Energy:  -2.86438374 | Change: RDM: 3.5e-11 Energy 1.3e-15
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 3.5e-11 Energy -8.9e-16
 
 *CMF-CI: Elec  -5.42207359 Total  -2.86438374
  Energy per Iteration:
@@ -318,7 +318,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60703338
  MOCluster   3 E = -2.23680981
  CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
- CMF-CI Energy:  -2.86438374 | Change: RDM: 1.3e-07 Energy -1.8e-15
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 1.3e-07 Energy 8.9e-16
 
 
  ------------------------------------------ 
@@ -331,7 +331,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60703338
  MOCluster   3 E = -2.23680981
  CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
- CMF-CI Energy:  -2.86438374 | Change: RDM: 7.6e-10 Energy -2.2e-15
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 7.6e-10 Energy -5.3e-15
 
 *CMF-CI: Elec  -5.42207359 Total  -2.86438374
  Energy per Iteration:
@@ -363,7 +363,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60703307
  MOCluster   3 E = -2.23680980
  CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
- CMF-CI Energy:  -2.86438374 | Change: RDM: 1.6e-08 Energy -3.1e-15
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 1.6e-08 Energy -1.3e-15
 
 
  ------------------------------------------ 
@@ -376,7 +376,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60703307
  MOCluster   3 E = -2.23680980
  CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
- CMF-CI Energy:  -2.86438374 | Change: RDM: 7.9e-11 Energy 1.8e-15
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 7.9e-11 Energy -1.8e-15
 
 *CMF-CI: Elec  -5.42207359 Total  -2.86438374
  Energy per Iteration:
@@ -408,7 +408,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60703304
  MOCluster   3 E = -2.23680979
  CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
- CMF-CI Energy:  -2.86438374 | Change: RDM: 1.9e-09 Energy 2.2e-15
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 1.9e-09 Energy 4.4e-16
 
 
  ------------------------------------------ 
@@ -421,7 +421,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60703304
  MOCluster   3 E = -2.23680979
  CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
- CMF-CI Energy:  -2.86438374 | Change: RDM: 8.8e-12 Energy -2.7e-15
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 8.8e-12 Energy 0.0e+00
 
 *CMF-CI: Elec  -5.42207359 Total  -2.86438374
  Energy per Iteration:
@@ -453,7 +453,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60703303
  MOCluster   3 E = -2.23680979
  CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
- CMF-CI Energy:  -2.86438374 | Change: RDM: 2.3e-10 Energy -2.2e-15
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 2.3e-10 Energy 1.8e-15
 
 *CMF-CI: Elec  -5.42207359 Total  -2.86438374
  Energy per Iteration:
@@ -484,7 +484,7 @@ Overwritten attributes  conv_tol_residual  of <class 'pyscf.fci.direct_spin1.FCI
  MOCluster   2 E = -2.60703303
  MOCluster   3 E = -2.23680979
  CMF-CI Curr: Elec  -5.42207359 Total  -2.86438374
- CMF-CI Energy:  -2.86438374 | Change: RDM: 2.7e-11 Energy -4.4e-16
+ CMF-CI Energy:  -2.86438374 | Change: RDM: 2.7e-11 Energy 0.0e+00
 
 *CMF-CI: Elec  -5.42207359 Total  -2.86438374
  Energy per Iteration:

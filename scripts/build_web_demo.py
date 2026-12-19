@@ -57,7 +57,7 @@ SYSTEMS = {
         clusters=[("H1H2", [0, 1], []), ("H3H4", [2, 3], []), ("H5H6", [4, 5], [])],
         fci=True, nroots=1, spin_adapt=False, auto_flip=False, delta_elec=3, max_roots=20,
         thresh_cipsi="1e-3", thresh_foi="1e-4",
-        scan=["3e-2", "1e-2", "5e-3", "2e-3", "1e-3"],
+        scan=["1e-2", "5e-3", "2e-3", "1e-3", "5e-4", "2e-4"],
     ),
     "h12": dict(
         xyz=lambda: h_chain(12, 1.8), basis="sto-3g", method="RHF", charge=0, spin=0,
