@@ -41,12 +41,17 @@ body{
 nav{
   position:fixed;top:0;left:0;right:0;
   z-index:100;
-  display:flex;align-items:center;justify-content:space-between;
-  padding:0 2rem;
   height:52px;
   background:rgba(8,12,16,0.85);
   backdrop-filter:blur(12px);
   border-bottom:1px solid var(--border);
+}
+.nav-inner{
+  max-width:calc(var(--max) + 4rem);
+  height:100%;
+  margin:0 auto;
+  padding:0 2rem;
+  display:flex;align-items:center;justify-content:space-between;
 }
 .nav-logo{
   font-family:var(--mono);
@@ -80,11 +85,10 @@ nav{
 /* ── HERO ── */
 .hero{
   position:relative;
-  min-height:100vh;
   display:flex;
   flex-direction:column;
   justify-content:center;
-  padding:8rem 2rem 6rem;
+  padding:clamp(6rem,12vh,9rem) 2rem clamp(3.5rem,8vh,6rem);
   overflow:hidden;
 }
 .orb{
@@ -134,7 +138,7 @@ nav{
 }
 .hero-title{
   font-family:var(--mono);
-  font-size:clamp(2.6rem, 7vw, 5.5rem);
+  font-size:clamp(2rem, 3.8vw, 3.1rem);
   font-weight:700;
   line-height:1.05;
   letter-spacing:-.01em;
@@ -626,11 +630,53 @@ footer{
 }
 @media(max-width:560px){
   .pipeline{grid-template-columns:repeat(2,1fr)}
+  .nav-inner{padding:0 1.1rem}
+  .nav-links{gap:1rem}
+  .nav-links a.nav-opt{display:none}
   .step{grid-template-columns:1.8rem 1fr;gap:1rem}
 }
 @media(prefers-reduced-motion:reduce){
   .orb-1,.orb-2,.orb-3{animation:none}
 }
+
+
+/* ── LIGHT HERO + CARTOONS ── */
+.hero.light{
+  --text:#1b2a3a; --text-2:#4f6072; --text-muted:#8a99a7;
+  --pos:#0e8fa3; --neg:#c95a50; --border:#cfdae4; --surface:#ffffff;
+  background:
+    radial-gradient(ellipse at 85% 10%, rgba(14,143,163,.07) 0, transparent 45%),
+    linear-gradient(180deg,#f7f9fb 0%,#eef2f6 100%);
+  color:var(--text);
+}
+.hero.light .orb{display:none}
+.hero.light .btn-primary{color:#fff}
+.hero.light .install-snippet{box-shadow:0 2px 0 #cfdae4}
+.hero-grid{display:grid;grid-template-columns:1.05fr 1fr;gap:2.5rem;align-items:center}
+.hero-art{width:100%;height:auto;display:block}
+.hero-art .bob{animation:bob 4s ease-in-out infinite alternate;transform-box:fill-box;transform-origin:center}
+.hero-art .bob2{animation-delay:-1.3s}.hero-art .bob3{animation-delay:-2.6s}
+@keyframes bob{to{transform:translateY(-3px)}}
+.cartoon-strip{
+  background:#eef2f6;color:#1b2a3a;
+  border-top:1px solid #dde5ec;
+  padding:3rem 2rem 3.5rem;
+}
+.cartoon-inner{max-width:var(--max);margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1.5rem}
+.toon{
+  background:#fff;border:1px solid #dde5ec;border-radius:10px;
+  box-shadow:0 1px 2px rgba(27,42,58,.05),0 10px 28px rgba(27,42,58,.06);padding:1.2rem 1.3rem 1.4rem;
+}
+.toon svg{width:100%;height:auto;display:block;margin-bottom:.8rem}
+.toon-n{font-family:var(--mono);font-size:.68rem;letter-spacing:.14em;color:#0e8fa3;text-transform:uppercase}
+.toon h3{font-family:var(--mono);font-size:1.02rem;margin:.2rem 0 .35rem}
+.toon p{font-size:.88rem;color:#4f6072;line-height:1.55}
+@media(max-width:900px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-art{max-width:460px}
+  .cartoon-inner{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){.hero-art .bob{animation:none}}
 
 /* ── FOCUS ── */
 a:focus-visible{outline:2px solid var(--pos);outline-offset:3px}
@@ -639,24 +685,27 @@ a:focus-visible{outline:2px solid var(--pos);outline-offset:3px}
 <body>
 
 <nav>
+ <div class="nav-inner">
   <a class="nav-logo" href="#"><span class="pos">TPS</span><span class="neg">Chem</span>VIS</a>
   <div class="nav-links">
-    <a href="#pipeline">Pipeline</a>
+    <a href="#pipeline" class="nav-opt">Pipeline</a>
     <a href="#demo">Demo</a>
-    <a href="#install">Install</a>
+    <a href="#install" class="nav-opt">Install</a>
     <a href="https://github.com/arnab82/TPSChemVIS" class="gh-btn">
       <svg width="14" height="14" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
       GitHub
     </a>
   </div>
+ </div>
 </nav>
 
 <!-- HERO -->
-<section class="hero">
+<section class="hero light">
   <div class="orb orb-1"></div>
   <div class="orb orb-2"></div>
   <div class="orb orb-3"></div>
-  <div class="hero-inner">
+  <div class="hero-inner hero-grid">
+   <div class="hero-text">
     <p class="hero-eyebrow">Tensor Product State Quantum Chemistry</p>
     <h1 class="hero-title">
       Build active spaces.<br>
@@ -676,8 +725,55 @@ a:focus-visible{outline:2px solid var(--pos);outline-offset:3px}
       <span class="prompt">$</span>
       <span class="cmd">pip install -e . &amp;&amp; asbuilder</span>
     </div>
+   </div>
+   <svg class="hero-art" viewBox="0 0 520 470" role="img" aria-label="Diagram: a hydrogen chain is partitioned into three clusters; CMF gives each cluster a set of states; TPSCI couples their tensor products until the energy tends to the FCI energy">
+  <defs>
+    <pattern id="hgrid" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#dbe3ea" stroke-width=".6"/></pattern>
+    <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 1L9 5L0 9" fill="none" stroke="#1b2a3a" stroke-width="1.6"/></marker>
+  </defs>
+  <rect x="8" y="8" width="504" height="454" rx="14" fill="url(#hgrid)" opacity=".7"/>
+  <text x="40" y="36" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#5b6b7b" letter-spacing=".12em">MOLECULE → CLUSTERS</text>
+  <g class="bob bob1"><rect x="40" y="54" width="130" height="64" rx="32" fill="#0e8fa3" fill-opacity=".08" stroke="#0e8fa3" stroke-width="1.4" stroke-dasharray="4 4"/><line x1="82" y1="86" x2="128" y2="86" stroke="#1b2a3a" stroke-width="1.6"/><circle cx="82" cy="86" r="11" fill="#fff" stroke="#1b2a3a" stroke-width="1.4"/><circle cx="128" cy="86" r="11" fill="#fff" stroke="#1b2a3a" stroke-width="1.4"/><text x="105" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#0e8fa3" text-anchor="middle" letter-spacing=".08em">CLUSTER 1</text></g><g class="bob bob2"><rect x="190" y="54" width="130" height="64" rx="32" fill="#4c62a8" fill-opacity=".08" stroke="#4c62a8" stroke-width="1.4" stroke-dasharray="4 4"/><line x1="232" y1="86" x2="278" y2="86" stroke="#1b2a3a" stroke-width="1.6"/><circle cx="232" cy="86" r="11" fill="#fff" stroke="#1b2a3a" stroke-width="1.4"/><circle cx="278" cy="86" r="11" fill="#fff" stroke="#1b2a3a" stroke-width="1.4"/><text x="255" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#4c62a8" text-anchor="middle" letter-spacing=".08em">CLUSTER 2</text></g><g class="bob bob3"><rect x="340" y="54" width="130" height="64" rx="32" fill="#c95a50" fill-opacity=".08" stroke="#c95a50" stroke-width="1.4" stroke-dasharray="4 4"/><line x1="382" y1="86" x2="428" y2="86" stroke="#1b2a3a" stroke-width="1.6"/><circle cx="382" cy="86" r="11" fill="#fff" stroke="#1b2a3a" stroke-width="1.4"/><circle cx="428" cy="86" r="11" fill="#fff" stroke="#1b2a3a" stroke-width="1.4"/><text x="405" y="140" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" fill="#c95a50" text-anchor="middle" letter-spacing=".08em">CLUSTER 3</text></g>
+  <line x1="260" y1="158" x2="260" y2="226" stroke="#1b2a3a" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text x="272" y="197" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#0e8fa3" letter-spacing=".06em">CMF · cluster states</text>
+  <g class="bob bob1"><rect x="72" y="242" width="92" height="92" rx="8" fill="#fff" stroke="#0e8fa3" stroke-width="1.4"/><rect x="82" y="252" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.75"/><rect x="100" y="252" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.3"/><rect x="118" y="252" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.3"/><rect x="136" y="252" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.07"/><rect x="82" y="270" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.07"/><rect x="100" y="270" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.75"/><rect x="118" y="270" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.07"/><rect x="136" y="270" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.07"/><rect x="82" y="288" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.07"/><rect x="100" y="288" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.07"/><rect x="118" y="288" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.75"/><rect x="136" y="288" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.07"/><rect x="82" y="306" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.07"/><rect x="100" y="306" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.07"/><rect x="118" y="306" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.07"/><rect x="136" y="306" width="14" height="14" rx="2" fill="#0e8fa3" fill-opacity="0.75"/></g><text x="188" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#5b6b7b" text-anchor="middle">⊗</text><g class="bob bob2"><rect x="212" y="242" width="92" height="92" rx="8" fill="#fff" stroke="#4c62a8" stroke-width="1.4"/><rect x="222" y="252" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.75"/><rect x="240" y="252" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.07"/><rect x="258" y="252" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.07"/><rect x="276" y="252" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.3"/><rect x="222" y="270" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.07"/><rect x="240" y="270" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.75"/><rect x="258" y="270" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.3"/><rect x="276" y="270" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.07"/><rect x="222" y="288" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.07"/><rect x="240" y="288" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.3"/><rect x="258" y="288" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.75"/><rect x="276" y="288" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.07"/><rect x="222" y="306" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.3"/><rect x="240" y="306" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.07"/><rect x="258" y="306" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.07"/><rect x="276" y="306" width="14" height="14" rx="2" fill="#4c62a8" fill-opacity="0.75"/></g><text x="328" y="296" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="22" fill="#5b6b7b" text-anchor="middle">⊗</text><g class="bob bob3"><rect x="352" y="242" width="92" height="92" rx="8" fill="#fff" stroke="#c95a50" stroke-width="1.4"/><rect x="362" y="252" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.75"/><rect x="380" y="252" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.3"/><rect x="398" y="252" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.3"/><rect x="416" y="252" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.07"/><rect x="362" y="270" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.07"/><rect x="380" y="270" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.75"/><rect x="398" y="270" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.07"/><rect x="416" y="270" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.07"/><rect x="362" y="288" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.07"/><rect x="380" y="288" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.07"/><rect x="398" y="288" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.75"/><rect x="416" y="288" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.07"/><rect x="362" y="306" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.07"/><rect x="380" y="306" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.07"/><rect x="398" y="306" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.07"/><rect x="416" y="306" width="14" height="14" rx="2" fill="#c95a50" fill-opacity="0.75"/></g>
+  <line x1="260" y1="346" x2="260" y2="392" stroke="#1b2a3a" stroke-width="1.4" marker-end="url(#ah)"/>
+  <text x="272" y="374" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" fill="#c95a50" letter-spacing=".06em">TPSCI · select products</text>
+  <rect x="160" y="404" width="200" height="42" rx="21" fill="#fff" stroke="#1b2a3a" stroke-width="1.4"/>
+  <text x="260" y="430" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="15" fill="#1b2a3a" text-anchor="middle">E → E<tspan font-size="11" dy="4">FCI</tspan></text>
+</svg>
   </div>
 </section>
+
+<!-- CARTOON STRIP -->
+<div class="cartoon-strip">
+  <div class="cartoon-inner">
+    <div class="toon"><svg viewBox="0 0 260 124" aria-hidden="true">
+<ellipse cx="70" cy="58" rx="58" ry="40" fill="#0e8fa3" fill-opacity=".08" stroke="#0e8fa3" stroke-width="1.3" stroke-dasharray="4 4"/>
+<ellipse cx="190" cy="58" rx="58" ry="40" fill="#c95a50" fill-opacity=".08" stroke="#c95a50" stroke-width="1.3" stroke-dasharray="4 4"/>
+<line x1="70" y1="58" x2="190" y2="58" stroke="#1b2a3a" stroke-width="1.6"/>
+<circle cx="70" cy="58" r="17" fill="#eef2f6" stroke="#1b2a3a" stroke-width="1.4"/><circle cx="190" cy="58" r="17" fill="#eef2f6" stroke="#1b2a3a" stroke-width="1.4"/><circle cx="130" cy="58" r="8" fill="#fff" stroke="#1b2a3a" stroke-width="1.4"/>
+<text x="70" y="63" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" text-anchor="middle" fill="#1b2a3a">Cr</text>
+<text x="190" y="63" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="12" text-anchor="middle" fill="#1b2a3a">Cr</text>
+<text x="130" y="84" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" text-anchor="middle" fill="#5b6b7b">O</text>
+<text x="70" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" text-anchor="middle" fill="#0e8fa3">3d (A)</text>
+<text x="190" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" text-anchor="middle" fill="#c95a50">3d (B)</text></svg><p class="toon-n">Step 1 · Clusters</p><h3>Partition the molecule</h3><p>Choose atoms or orbitals for each cluster. In a bimetallic complex, each metal's 3d shell becomes its own cluster.</p></div>
+    <div class="toon"><svg viewBox="0 0 260 124" aria-hidden="true">
+<defs><marker id="ah2" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 1L9 5L0 9" fill="none" stroke="#1b2a3a" stroke-width="1.6"/></marker></defs>
+<g class="bob"><line x1="48" y1="92" x2="92" y2="92" stroke="#0e8fa3" stroke-width="1.6"/><path d="M70 97 V85" stroke="#1b2a3a" stroke-width="1.2" marker-end="url(#ah2)"/><line x1="48" y1="80" x2="92" y2="80" stroke="#0e8fa3" stroke-width="1.6"/><path d="M70 85 V73" stroke="#1b2a3a" stroke-width="1.2" marker-end="url(#ah2)"/><line x1="48" y1="68" x2="92" y2="68" stroke="#0e8fa3" stroke-width="1.6"/><path d="M70 73 V61" stroke="#1b2a3a" stroke-width="1.2" marker-end="url(#ah2)"/><line x1="48" y1="40" x2="92" y2="40" stroke="#0e8fa3" stroke-width="1.6"/><line x1="48" y1="30" x2="92" y2="30" stroke="#0e8fa3" stroke-width="1.6"/></g><g class="bob bob2"><line x1="168" y1="92" x2="212" y2="92" stroke="#c95a50" stroke-width="1.6"/><path d="M190 97 V85" stroke="#1b2a3a" stroke-width="1.2" marker-end="url(#ah2)"/><line x1="168" y1="80" x2="212" y2="80" stroke="#c95a50" stroke-width="1.6"/><path d="M190 85 V73" stroke="#1b2a3a" stroke-width="1.2" marker-end="url(#ah2)"/><line x1="168" y1="68" x2="212" y2="68" stroke="#c95a50" stroke-width="1.6"/><path d="M190 73 V61" stroke="#1b2a3a" stroke-width="1.2" marker-end="url(#ah2)"/><line x1="168" y1="40" x2="212" y2="40" stroke="#c95a50" stroke-width="1.6"/><line x1="168" y1="30" x2="212" y2="30" stroke="#c95a50" stroke-width="1.6"/></g>
+<path d="M100 60 C120 44 140 44 160 60" fill="none" stroke="#5b6b7b" stroke-width="1.2" stroke-dasharray="3 3"/>
+<path d="M100 66 C120 82 140 82 160 66" fill="none" stroke="#5b6b7b" stroke-width="1.2" stroke-dasharray="3 3"/>
+<text x="130" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" text-anchor="middle" fill="#5b6b7b">each cluster in the others' mean field</text></svg><p class="toon-n">Step 2 · CMF</p><h3>Optimize cluster by cluster</h3><p>Cluster mean-field solves every cluster exactly and relaxes the orbitals in the field of the others.</p></div>
+    <div class="toon"><svg viewBox="0 0 260 124" aria-hidden="true">
+<line x1="70" y1="14" x2="70" y2="100" stroke="#a9b7c4" stroke-width="1"/><line x1="70" y1="100" x2="248" y2="100" stroke="#a9b7c4" stroke-width="1"/>
+<line x1="70" y1="91" x2="248" y2="91" stroke="#c95a50" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="76" y="86" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#c95a50">E(FCI)</text>
+<polyline points="84,30 110,58 136,74 162,82 188,86 214,88 240,89" fill="none" stroke="#0e8fa3" stroke-width="1.8"/>
+<circle cx="84" cy="30" r="2.6" fill="#fff" stroke="#0e8fa3" stroke-width="1.4"/><circle cx="110" cy="58" r="2.6" fill="#fff" stroke="#0e8fa3" stroke-width="1.4"/><circle cx="136" cy="74" r="2.6" fill="#fff" stroke="#0e8fa3" stroke-width="1.4"/><circle cx="162" cy="82" r="2.6" fill="#fff" stroke="#0e8fa3" stroke-width="1.4"/><circle cx="188" cy="86" r="2.6" fill="#fff" stroke="#0e8fa3" stroke-width="1.4"/><circle cx="214" cy="88" r="2.6" fill="#fff" stroke="#0e8fa3" stroke-width="1.4"/><circle cx="240" cy="89" r="2.6" fill="#fff" stroke="#0e8fa3" stroke-width="1.4"/>
+<text x="58" y="57" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="10" fill="#5b6b7b" text-anchor="middle" transform="rotate(-90 58 57)">energy</text>
+<text x="159" y="116" font-family="ui-monospace,SFMono-Regular,Menlo,Consolas,monospace" font-size="11" text-anchor="middle" fill="#5b6b7b">add products until converged</text></svg><p class="toon-n">Step 3 · TPSCI</p><h3>Couple the clusters</h3><p>Tensor products of cluster states are added until the energy converges; PT2 recovers the remainder.</p></div>
+  </div>
+</div>
 
 <!-- PIPELINE -->
 <div class="section" id="pipeline">
